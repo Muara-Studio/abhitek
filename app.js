@@ -267,7 +267,7 @@
   const finderEl = document.querySelector('[data-finder]')
   if (finderEl) {
     const KINDS = [['', 'Semua', 'All'], ['harness', 'Harness', 'Harnesses'], ['helm', 'Helm', 'Helmets'], ['konektor', 'Karabiner & konektor', 'Carabiners & connectors'], ['descender', 'Descender & ascender', 'Descenders & ascenders'],
-      ['tali', 'Tali', 'Rope'], ['lanyard', 'Lanyard', 'Lanyards'], ['anchor', 'Anchor & sling', 'Anchors & slings'], ['pulley', 'Pulley', 'Pulleys'], ['penahan-jatuh', 'Penahan jatuh', 'Fall arresters'], ['peredam', 'Peredam', 'Absorbers'], ['rescue', 'Rescue', 'Rescue']]
+      ['tali', 'Tali', 'Rope'], ['lanyard', 'Lanyard', 'Lanyards'], ['anchor', 'Anchor & sling', 'Anchors & slings'], ['pulley', 'Pulley', 'Pulleys'], ['penahan-jatuh', 'Penahan jatuh', 'Fall arresters'], ['peredam', 'Peredam', 'Absorbers'], ['rescue', 'Rescue', 'Rescue'], ['sarung-tangan', 'Sarung tangan', 'Gloves'], ['lain', 'Lainnya', 'Other']]
     const OFFICE_KINDS = [['laptop', 'Laptop', 'Laptops'], ['desktop', 'Desktop', 'Desktops'], ['monitor', 'Monitor', 'Monitors'], ['ponsel', 'Ponsel', 'Phones'], ['tablet', 'Tablet', 'Tablets'], ['printer', 'Printer', 'Printers'],
       ['pemindai', 'Pemindai', 'Scanners'], ['proyektor', 'Proyektor', 'Projectors'], ['periferal', 'Periferal', 'Peripherals'], ['kursi', 'Kursi', 'Chairs'], ['meja', 'Meja', 'Desks'], ['lemari', 'Lemari', 'Cabinets']]
     const q = document.querySelector('#fq'), brand = document.querySelector('#fb'), chips = document.querySelector('#ft'), out = document.querySelector('#fr'), count = document.querySelector('#fc'), moreBtn = document.querySelector('#fm')
@@ -293,7 +293,7 @@
       const words = q.value.toLowerCase().split(/\s+/).filter(Boolean)
       const pool = rows.filter((r) => inGrp(r))
       for (const g of ['k', 'o']) { const part = rows.filter((r) => inGrp(r, g)); document.querySelector(`#fg-${g}-n`).textContent = tf('{n} model, {b} merek', '{n} models, {b} brands', { n: num(part.length), b: new Set(part.map((r) => r[0])).size }) }
-      const hit = pool.filter((r) => (!kind || r[3] === kind) && (!brand.value || r[0] === brand.value) && words.every((w) => (r[0] + ' ' + r[1] + ' ' + r[2]).toLowerCase().includes(w)))
+      const hit = pool.filter((r) => (!kind || r[3] === kind) && (!brand.value || r[0] === brand.value || r[5] === brand.value) && words.every((w) => (r[0] + ' ' + r[1] + ' ' + r[2] + ' ' + (r[5] ?? '')).toLowerCase().includes(w)))
         // Models with a picture first, each part still in the order of the list: a page of empty tiles tells nothing.
         .sort((x, y) => (y[4] ? 1 : 0) - (x[4] ? 1 : 0))
       const n = num(hit.length), all = num(pool.length), what = grp === 'o' ? t('alat kantor', 'office equipment') : t('alat keselamatan', 'safety equipment')
@@ -302,7 +302,20 @@
       // The fifth field of a row names its picture in assets/katalog/ (360 px WebP); the browser loads it when the card
       // comes near the screen.
       const pic = (r) => `<div class="mpic">${r[4] ? `<img src="/assets/katalog/${r[4]}.webp" alt="${esc(r[0])} ${esc(r[1])}" width="360" height="270" loading="lazy" decoding="async">` : '<svg width="28" height="28" aria-hidden="true"><use href="/assets/icons.svg#package"/></svg>'}</div>`
-      out.innerHTML = hit.slice(0, shown).map((r) => `<article class="model">${pic(r)}<p class="b"><span>${esc(r[0])}</span><em>${r[3] === 'lain' ? '' : label(r[3])}</em></p><h3>${esc(r[1])}</h3><p class="std">${r[2] ? r[2].split(', ').slice(0, 3).map((x) => `<span>${esc(x)}</span>`).join('') : ''}</p></article>`).join('')
+      // The card (owner, 29 Nov 2026): the picture, a row of two cells (type, maker), the name, a line, the standards.
+      // A model that two makers list (sixth field) is one card: it shows the maker the visitor picked, and names the other.
+      const stds = (r) => {
+        const s = r[2] ? r[2].split(', ') : [], cut = s.length > 4 ? 3 : 4
+        if (!s.length) return `<em>${t('Standar belum tercatat', 'Standard not recorded')}</em>`
+        return s.slice(0, cut).map((x) => `<span>${esc(x)}</span>`).join('') + (s.length > cut ? `<span title="${esc(s.slice(cut).join(', '))}">+${s.length - cut}</span>` : '')
+      }
+      const card = (r) => {
+        const second = r[5] && brand.value === r[5], maker = second ? r[5] : r[0], other = second ? r[0] : r[5]
+        return `<article class="model">${pic(r)}<p class="mcells"><span>${label(r[3])}</span><b>${esc(maker)}</b></p>`
+          + `<div class="mname"><h3>${esc(r[1])}</h3>${other ? `<p>${tf('Juga di katalog {b}', 'Also in the {b} catalogue', { b: esc(other) })}</p>` : ''}</div>`
+          + `<p class="std"${!r[2] && OFFICE_SET.has(r[3]) ? ' hidden' : ''}>${stds(r)}</p></article>`
+      }
+      out.innerHTML = hit.slice(0, shown).map(card).join('')
       moreBtn.hidden = hit.length <= shown
     }
     chips.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; kind = b.dataset.k; shown = 24; draw() })
