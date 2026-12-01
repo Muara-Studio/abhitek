@@ -1270,3 +1270,9 @@ footer .wrap { display: block; }
   .model .std { gap: 5px; padding: 8px 4px 4px; }
   .model .std span { padding: 1px 7px; }
 }
+
+/* Product cards (owner, 1 Dec 2026): a second picture shows the chip in use while the pointer is on the card. It
+   covers the tile whole, so it is a plain photo: no padding and no multiply. A touch shows it too. */
+.gear .shot { position: relative; overflow: hidden; }
+.gear .shot .use { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: normal; opacity: 0; transition: opacity 260ms ease; }
+.gear article:hover .use, .gear article:focus-within .use, .gear article:active .use { opacity: 1; }

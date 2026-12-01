@@ -9,7 +9,7 @@ Demo with sample data, no sign-up: https://app.abhitek.co/
 - [Home](https://abhitek.co/en/): Each tool gets one locked NFC chip. Tap a phone on it to see its holder, its inspections and whether it is fit for use. Free up to 100 items per organisation.
 - [Tool Catalogue](https://abhitek.co/en/katalog.html): Search 2,808 models of harnesses, helmets, carabiners, rope, laptops and printers from 29 brands. Pick a model when you register an item, so nobody types the specification again.
 - [The App](https://abhitek.co/en/aplikasi.html): A web app for admins and HSE managers, a phone app for inspectors and technicians. Inspections, handovers and damage reports in six languages.
-- [Chips & Pricing](https://abhitek.co/en/harga.html): No subscription fee. Free up to 100 items per organisation, NFC chips from Rp12,000, a USB reader for Rp850,000 and a Pilot Pack at Rp1,750,000 for your first 50 tools.
+- [Chips & Pricing](https://abhitek.co/en/harga.html): No subscription fee. Free up to 100 items per organisation, NFC chips from Rp20,000, a laptop NFC reader for Rp1,000,000 and a Pilot Pack at Rp1,750,000 for your first 50 tools.
 - [An inspection app for PPE and work-at-height equipment](https://abhitek.co/en/inspeksi-apd.html): Record inspections of harnesses, helmets, carabiners and rope from a phone. One NFC chip per tool, a checklist per type, and damaged tools held back until repaired.
 - [An office asset inventory app for General Affairs](https://abhitek.co/en/inventaris-kantor.html): Record office laptops, phones, printers, desks and chairs: who holds each one, in which room, and its condition. Free up to 100 items per organisation.
 - [NFC chip, QR code or barcode: which one fits your equipment?](https://abhitek.co/en/nfc-vs-qr-barcode.html): A barcode or a QR code holds a number that can be copied. An NFC chip has a factory number that cannot be changed. See the comparison and when each one is enough.
@@ -21,15 +21,15 @@ Demo with sample data, no sign-up: https://app.abhitek.co/
 - Who it is for: safety and rope access teams (harnesses, helmets, carabiners, rope) and General Affairs teams (laptops, phones, printers, desks, chairs). One person with their own gear can use it too.
 - Chips: one NFC chip per item, locked for good. A chip cannot be moved to another item; a damaged chip is replaced, the reason is recorded and the old chip number is blocked.
 - Apps: a desk app in the browser for admins and safety managers, and a phone app for inspectors and technicians. The inspection checklist works without a signal.
-- Phones: an Android phone with NFC reads a chip from the Chrome browser. On an iPhone the record opens when the item code is typed. A USB reader reads chips at a desk.
+- Phones: an Android phone with NFC reads a chip from the Chrome browser. On an iPhone the record opens when the item code is typed. A laptop NFC reader reads chips at a desk.
 - Catalogue: 2,808 equipment models from 29 makers, ready to pick when an item is registered. Makers' names and logos belong to their owners; ABHITEK is not affiliated with them.
 - Records: every change is recorded and kept at least 5 years. Deleting an item needs approval in two levels. Records can be exported to Excel.
 - Privacy: the ABHITEK platform admin sees account data and chip orders only, not a customer's items, inspections or reports.
 
 ## Pricing (Indonesian rupiah)
 - No subscription fee. Free up to 100 active items per organisation and 75 for a personal account.
-- NFC chips from Rp12,000 each. USB reader Rp850,000.
-- Pilot Pack Rp1,750,000: 50 chips (25 anti-metal stickers, 15 rope labels, 10 carabiner chips), 1 USB reader and a fitting guide.
+- NFC chips from Rp20,000 each. laptop NFC reader Rp1,000,000.
+- Pilot Pack Rp1,750,000: 50 chips (25 anti-metal stickers, 15 rope labels, 10 carabiner chips), 1 laptop NFC reader and a fitting guide.
 - Extra quota is bought once for 6, 12 or 24 months, from 50 items. Price per item for the whole pack: 50 to 199 items Rp2,000 / Rp3,400 / Rp5,600; 200 to 499 items Rp1,700 / Rp2,800 / Rp4,600; 500 to 999 items Rp1,400 / Rp2,300 / Rp3,800; 1,000 items and more Rp1,150 / Rp1,900 / Rp3,000. A pack does not renew by itself; when it ends the data stays and only adding new items is held back.
 - Chip fitting at the customer's location: Rp10,000 per item, minimum Rp2,000,000 per visit.
 
@@ -72,7 +72,7 @@ Q: What happens when a tool fails its inspection?
 A: The tool is held back. A damaged tool cannot be handed to anyone until its repair is done and recorded.
 
 Q: Which phones can read the chip?
-A: An Android phone with NFC reads the chip straight from the Chrome browser. On an iPhone, the app opens the record of an item when you type its item code. At a desk, a USB reader reads the chip.
+A: An Android phone with NFC reads the chip straight from the Chrome browser. On an iPhone, the app opens the record of an item when you type its item code. At a desk, a laptop NFC reader reads the chip.
 
 
 ## An office asset inventory app for General Affairs
@@ -97,7 +97,7 @@ ABHITEK records office items one by one. Each laptop, phone, monitor, printer, d
 
 ### Questions about office inventory
 Q: What does it cost for a small office?
-A: Up to 100 items the app is free. You buy only the chips, from Rp12,000 each, and one USB reader for Rp850,000 if you want to read chips at a desk.
+A: Up to 100 items the app is free. You buy only the chips, from Rp20,000 each, and one laptop NFC reader for Rp1,000,000 if you want to read chips at a desk.
 
 Q: Can an item be recorded before its chip is fitted?
 A: Yes. Register the item first with its internal code, then fit the chip at any time. Without a chip, the record of the item opens when you type its code.
@@ -117,10 +117,10 @@ A barcode or a QR code holds a number that can be copied or printed again. An NF
 | Point | Barcode or QR sticker | NFC chip |
 | --- | --- | --- |
 | Identity | A printed number. It can be copied and printed again. | A UID from the chip factory. It cannot be changed or copied to another sticker. |
-| How it is read | A phone camera or a scanner. | A phone with NFC held against it, or a USB reader at a desk. |
+| How it is read | A phone camera or a scanner. | A phone with NFC held against it, or a laptop NFC reader at a desk. |
 | When it is damaged | The same number is printed again. | The chip is replaced, the reason is recorded, and the old UID is blocked. |
 | Difficult surfaces | A sticker can fade or come off on rope, metal and equipment that is washed often. | There are chips made for metal, for rope and for high temperature. |
-| Cost | Very low per sticker. | From Rp12,000 per chip. |
+| Cost | Very low per sticker. | From Rp20,000 per chip. |
 
 ### When a barcode or a QR code is enough
 For items that are cheap, are not safety items and need no one-by-one proof in an audit. Examples are consumables and warehouse stock that is counted by quantity.
@@ -129,14 +129,14 @@ For items that are cheap, are not safety items and need no one-by-one proof in a
 For equipment whose history must stay with one unit: fall protection, equipment with periodic inspections, and items that change hands. Because the UID cannot be copied, the record of one tool cannot be claimed by another.
 
 ### How ABHITEK uses it
-Each item has an internal code that can be typed and one locked NFC chip. The internal code and the serial number of the maker are kept in two separate fields. The chip is read by an Android phone with NFC or a USB reader; on an iPhone, the record of the item opens with its code.
+Each item has an internal code that can be typed and one locked NFC chip. The internal code and the serial number of the maker are kept in two separate fields. The chip is read by an Android phone with NFC or a laptop NFC reader; on an iPhone, the record of the item opens with its code.
 
 ### Questions about chips
 Q: Can a chip be moved to another tool?
 A: No. A chip is locked to one tool for good. A damaged chip is replaced with a new one, the reason is recorded, and the number of the old chip goes on the block list.
 
 Q: Which phones can read the chip?
-A: An Android phone with NFC reads the chip straight from the Chrome browser. On an iPhone, the app opens the record of an item when you type its item code. At a desk, a USB reader reads the chip.
+A: An Android phone with NFC reads the chip straight from the Chrome browser. On an iPhone, the app opens the record of an item when you type its item code. At a desk, a laptop NFC reader reads the chip.
 
 Q: Can an item be recorded before its chip is fitted?
 A: Yes. Register the item first with its internal code, then fit the chip at any time. Without a chip, the record of the item opens when you type its code.
@@ -174,7 +174,7 @@ Q: What happens when an extra quota pack ends?
 A: Your data stays. The limit returns to the free quota, so only adding new items is held back until you buy a pack again. History, reports and export stay open.
 
 Q: What does it cost for a small office?
-A: Up to 100 items the app is free. You buy only the chips, from Rp12,000 each, and one USB reader for Rp850,000 if you want to read chips at a desk.
+A: Up to 100 items the app is free. You buy only the chips, from Rp20,000 each, and one laptop NFC reader for Rp1,000,000 if you want to read chips at a desk.
 
 
 ### Chips and phones
@@ -182,7 +182,7 @@ Q: Can a chip be moved to another tool?
 A: No. A chip is locked to one tool for good. A damaged chip is replaced with a new one, the reason is recorded, and the number of the old chip goes on the block list.
 
 Q: Which phones can read the chip?
-A: An Android phone with NFC reads the chip straight from the Chrome browser. On an iPhone, the app opens the record of an item when you type its item code. At a desk, a USB reader reads the chip.
+A: An Android phone with NFC reads the chip straight from the Chrome browser. On an iPhone, the app opens the record of an item when you type its item code. At a desk, a laptop NFC reader reads the chip.
 
 Q: Can an item be recorded before its chip is fitted?
 A: Yes. Register the item first with its internal code, then fit the chip at any time. Without a chip, the record of the item opens when you type its code.
