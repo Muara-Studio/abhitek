@@ -1276,3 +1276,43 @@ footer .wrap { display: block; }
 .gear .shot { position: relative; overflow: hidden; }
 .gear .shot .use { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: normal; opacity: 0; transition: opacity 260ms ease; }
 .gear article:hover .use, .gear article:focus-within .use, .gear article:active .use { opacity: 1; }
+
+/* Product detail (owner, 1 Dec 2026): the whole card is the "See details" button (its hit area spans the card). It
+   lifts under the pointer and sinks on a press; the picture then moves into the dialog (app.js, view transition). */
+.gear article { position: relative; transition: transform 220ms cubic-bezier(0.22, 0.75, 0.2, 1); }
+.gear .shot { transition: box-shadow 220ms ease; }
+.gear article:hover { transform: translateY(-4px); }
+.gear article:hover .shot { box-shadow: inset 0 0 0 1px var(--hair), 0 18px 40px -22px rgb(0 0 0 / 0.55); }
+.gear article:active, .gear article.go { transform: scale(0.97); }
+.gear .more { align-self: start; display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; padding: 6px 0; border: 0; background: none; color: var(--ink); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.gear .more::after { content: ''; position: absolute; inset: 0; border-radius: 16px; }
+.gear .more svg { transition: transform 220ms ease; }
+.gear article:hover .more svg { transform: translateX(3px); }
+.gear .more:focus-visible { outline: 0; }
+.gear .more:focus-visible::after { outline: 2px solid var(--gold); outline-offset: 4px; }
+[data-theme='light'] .gear .more:focus-visible::after { outline-color: var(--ink); }
+.item-dlg .modal-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: clamp(18px, 3vw, 32px); }
+.item-dlg form { display: contents; }
+.item-dlg .modal-x { right: auto; inset-inline-end: 18px; }
+.item-shots { display: grid; gap: 10px; border-radius: 18px; }
+.item-shots > div { aspect-ratio: 1; padding: 9%; overflow: hidden; border-radius: 18px; background: var(--tile); }
+.item-shots img { width: 100%; height: 100%; object-fit: contain; margin: 0; mix-blend-mode: multiply; }
+.item-shots > .use { padding: 0; }
+.item-shots .use img { object-fit: cover; mix-blend-mode: normal; }
+.item-shots:has(div + div) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.item-t { display: grid; gap: 14px; align-content: start; padding-top: 6px; }
+.item-t h2 { padding-inline-end: 56px; font-size: clamp(24px, 2.6vw, 32px); }
+.item-spec { display: grid; gap: 0; border-radius: 18px; padding: 4px 18px; background: var(--surface); }
+.item-spec > div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; }
+.item-spec > div + div { border-top: 1px solid var(--hair); }
+.item-spec dt { color: var(--grey); }
+.item-spec dd { font-weight: 600; text-align: end; }
+::view-transition-group(item-shot) { animation-duration: 380ms; animation-timing-function: cubic-bezier(0.22, 0.75, 0.2, 1); }
+@media (max-width: 760px) {
+  .item-dlg .modal-in { grid-template-columns: minmax(0, 1fr); }
+  .item-shots { padding-inline-end: 56px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gear article, .gear .shot, .gear .more svg { transition: none; }
+  .gear article:hover, .gear article:active { transform: none; }
+}

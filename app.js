@@ -335,6 +335,36 @@
   for (const b of $$('[data-dialog]')) b.addEventListener('click', () => { const d = document.getElementById(b.dataset.dialog); if (d && d.showModal) d.showModal() })
   for (const d of $$('dialog.modal')) d.addEventListener('click', (e) => { if (e.target === d) d.close() })
 
+  // ---- product cards: a press sinks the card, then its picture moves into one shared detail dialog, filled from
+  // the card itself so every language page already carries its own words (owner, 1 Dec 2026) ----
+  const itemDlg = $('#dlg-item')
+  if (itemDlg) {
+    let from = null
+    const fill = (card) => {
+      $('.item-shots', itemDlg).replaceChildren(...$$('.shot img', card).map((i) => { const c = i.cloneNode(), f = document.createElement('div'); c.loading = 'eager'; f.className = c.className; f.append(c); return f }))
+      $('#dlg-item-t').textContent = $('h3', card).textContent
+      $('.lead', itemDlg).textContent = $('p:not(.p)', card).textContent
+      $('.item-p', itemDlg).textContent = $('p.p', card).textContent
+      $$('.item-spec > div:not(:last-child), .item-t > .note', itemDlg).forEach((n) => n.remove())
+      const spec = $('.spec', card).cloneNode(true)
+      $('.item-spec', itemDlg).prepend(...$$('dl > div', spec))
+      const note = $('.note', spec); if (note) $('.item-spec', itemDlg).after(note)
+    }
+    for (const card of $$('.gear article')) $('.more', card)?.addEventListener('click', () => {
+      from = card
+      const open = () => { fill(card); itemDlg.showModal() }
+      if (calm || !document.startViewTransition) return open()
+      // The card's picture and the dialog's picture share one name for the frame of the change, so it moves between them.
+      card.classList.add('go'); $('.shot', card).style.viewTransitionName = 'item-shot'
+      document.startViewTransition(() => {
+        $('.shot', card).style.viewTransitionName = ''
+        open(); $('.item-shots', itemDlg).style.viewTransitionName = 'item-shot'
+      }).finished.finally(() => { $('.item-shots', itemDlg).style.viewTransitionName = ''; card.classList.remove('go') })
+    })
+    itemDlg.addEventListener('close', () => { $('.more', from)?.focus() })
+    $('a[href^="#"]', itemDlg).addEventListener('click', () => itemDlg.close())
+  }
+
   // ---- the closing band: a light that moves like liquid (owner, 21 Nov 2026: the glow that follows was too stiff) ----
   // The lead light follows the pointer on a spring, so it lags, overshoots a little and settles; a softer light trails
   // it, and the lead stretches along its travel. The pointer is read on the whole section, so the light turns towards
