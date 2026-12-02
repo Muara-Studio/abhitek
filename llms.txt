@@ -6,16 +6,16 @@ Site: https://abhitek.co/ (Indonesian at the root; English under https://abhitek
 Demo with sample data, no sign-up: https://app.abhitek.co/
 
 ## Pages
-- [Home](https://abhitek.co/en/): Each tool gets one locked NFC chip. Tap a phone on it to see its holder, its inspections and whether it is fit for use. Free up to 100 items per organisation.
-- [Tool Catalogue](https://abhitek.co/en/katalog.html): Search 3,515 models of harnesses, helmets, carabiners, rope, laptops and printers from 36 brands. Pick a model when you register an item, so nobody types the specification again.
-- [The App](https://abhitek.co/en/aplikasi.html): A web app for admins and HSE managers, a phone app for inspectors and technicians. Inspections, handovers and damage reports in six languages.
-- [Chips & Pricing](https://abhitek.co/en/harga.html): No subscription fee. Free up to 100 items per organisation, NFC chips from Rp20,000, a laptop NFC reader for Rp1,000,000 and a Pilot Pack at Rp1,750,000 for your first 50 tools.
-- [An inspection app for PPE and work-at-height equipment](https://abhitek.co/en/inspeksi-apd.html): Record inspections of harnesses, helmets, carabiners and rope from a phone. One NFC chip per tool, a checklist per type, and damaged tools held back until repaired.
-- [An office asset inventory app for General Affairs](https://abhitek.co/en/inventaris-kantor.html): Record office laptops, phones, printers, desks and chairs: who holds each one, in which room, and its condition. Free up to 100 items per organisation.
-- [NFC chip, QR code or barcode: which one fits your equipment?](https://abhitek.co/en/nfc-vs-qr-barcode.html): A barcode or a QR code holds a number that can be copied. An NFC chip has a factory number that cannot be changed. See the comparison and when each one is enough.
-- [Frequently asked questions about ABHITEK](https://abhitek.co/en/faq.html): Short answers about ABHITEK: what it is, who it is for, cost, supported phones, inspections without a signal, who sees the data and how to try the demo.
-- [Terms used in equipment records](https://abhitek.co/en/istilah.html): What the terms of equipment records mean: PPE, periodic inspection, handover, NFC chip, UID, internal code, audit trail and more.
-- [ABHITEK updates](https://abhitek.co/en/pembaruan.html): Dated notes on changes to the ABHITEK app, the tool catalogue and the abhitek.co site.
+- [Home](https://abhitek.co/): Each tool gets one locked NFC chip. Tap a phone on it to see its holder, its inspections and whether it is fit for use. Free up to 100 items per organisation.
+- [Tool Catalogue](https://abhitek.co/katalog.html): Search 3,515 models of harnesses, helmets, carabiners, rope, laptops and printers from 36 brands. Pick a model when you register an item, so nobody types the specification again.
+- [The App](https://abhitek.co/aplikasi.html): A web app for admins and HSE managers, a phone app for inspectors and technicians. Inspections, handovers and damage reports in six languages.
+- [Chips & Pricing](https://abhitek.co/harga.html): No subscription fee. Free up to 100 items per organisation, NFC chips from Rp20,000, a laptop NFC reader for Rp1,000,000 and a Pilot Pack at Rp1,750,000 for your first 50 tools.
+- [An inspection app for PPE and work-at-height equipment](https://abhitek.co/inspeksi-apd.html): Record inspections of harnesses, helmets, carabiners and rope from a phone. One NFC chip per tool, a checklist per type, and damaged tools held back until repaired.
+- [An office asset inventory app for General Affairs](https://abhitek.co/inventaris-kantor.html): Record office laptops, phones, printers, desks and chairs: who holds each one, in which room, and its condition. Free up to 100 items per organisation.
+- [NFC chip, QR code or barcode: which one fits your equipment?](https://abhitek.co/nfc-vs-qr-barcode.html): A barcode or a QR code holds a number that can be copied. An NFC chip has a factory number that cannot be changed. See the comparison and when each one is enough.
+- [Frequently asked questions about ABHITEK](https://abhitek.co/faq.html): Short answers about ABHITEK: what it is, who it is for, cost, supported phones, inspections without a signal, who sees the data and how to try the demo.
+- [Terms used in equipment records](https://abhitek.co/istilah.html): What the terms of equipment records mean: PPE, periodic inspection, handover, NFC chip, UID, internal code, audit trail and more.
+- [ABHITEK updates](https://abhitek.co/pembaruan.html): Dated notes on changes to the ABHITEK app, the tool catalogue and the abhitek.co site.
 
 ## Key facts
 - Who it is for: safety and rope access teams (harnesses, helmets, carabiners, rope) and General Affairs teams (laptops, phones, printers, desks, chairs). One person with their own gear can use it too.
