@@ -4,6 +4,8 @@
 
 Site: https://abhitek.co/ (English at the root; Indonesian under https://abhitek.co/id/, Korean under https://abhitek.co/ko/, Japanese under https://abhitek.co/ja/, Arabic under https://abhitek.co/ar/)
 App (free sign-up): https://app.abhitek.net/
+Contact: hello@abhitek.co
+Updated: 2026-12-03
 
 ## Pages
 - [Home](https://abhitek.co/): Each tool gets one locked NFC chip. Tap a phone on it to see its holder, its inspections and whether it is fit for use. Free up to 100 items per organisation.
@@ -28,7 +30,7 @@ App (free sign-up): https://app.abhitek.net/
 
 ## Pricing (Indonesian rupiah)
 - No subscription fee. Free up to 100 active items per organisation and 75 for a personal account.
-- NFC chips from Rp20,000 each. laptop NFC reader Rp1,000,000.
+- NFC chips from Rp20,000 each. A laptop NFC reader is Rp1,000,000.
 - Pilot Pack Rp1,750,000: 50 chips (25 anti-metal stickers, 15 rope labels, 10 carabiner chips), 1 laptop NFC reader and a fitting guide.
 - Extra quota is bought once for 6, 12 or 24 months, from 50 items. Price per item for the whole pack: 50 to 199 items Rp2,000 / Rp3,400 / Rp5,600; 200 to 499 items Rp1,700 / Rp2,800 / Rp4,600; 500 to 999 items Rp1,400 / Rp2,300 / Rp3,800; 1,000 items and more Rp1,150 / Rp1,900 / Rp3,000. A pack does not renew by itself; when it ends the data stays and only adding new items is held back.
 - Chip fitting at the customer's location: Rp10,000 per item, minimum Rp2,000,000 per visit.
