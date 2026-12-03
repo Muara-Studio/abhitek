@@ -1,4 +1,5 @@
-// ABHITEK company profile: language switch and the four small demonstrations. No tracking, no network calls.
+// ABHITEK company profile: language switch and the four small demonstrations. No tracking. One network call: the
+// Pilot Pack request form posts to the app's API, which mails the request to the ABHITEK team.
 (() => {
   const $ = (s, el = document) => el.querySelector(s)
   const $$ = (s, el = document) => [...el.querySelectorAll(s)]
@@ -199,9 +200,13 @@
     })
   }
 
-  // ---- pilot request: opens the visitor's own mail app, or copies the text; nothing is sent from this page ----
+  // ---- pilot request: the form posts to the app's API, which mails the ABHITEK team (internal/pilot). When that
+  // fails, the visitor's own mail app or the copy button still carry the text. This page keeps nothing. ----
   const form = $('#pilot-form')
   if (form) {
+    const API = 'https://app.abhitek.net/v1/public/pilot-requests'
+    const box = $('#pilot-sent'), status = $('#pilot-status'), pre = $('#pilot-text'), mail = $('#pilot-mail'), note = $('#pilot-note')
+    const send = $('button[type="submit"]', form), sendLabel = $('span', send)
     const text = () => {
       const f = new FormData(form)
       return [
@@ -210,18 +215,52 @@
       ].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n')
     }
     const subject = () => t('Permintaan Paket Pilot ABHITEK', 'ABHITEK Pilot Pack request')
-    form.addEventListener('submit', (e) => {
+    /** The other way out: the request as text, and a button that opens the visitor's own mail app with it. */
+    const fallback = (on) => {
+      pre.hidden = mail.hidden = !on
+      if (on) { pre.textContent = text(); mail.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(subject())}&body=${encodeURIComponent(text())}` }
+      box.hidden = false
+    }
+    const say = (bold, rest) => {
+      const b = document.createElement('b'); b.textContent = bold
+      status.replaceChildren(b, ` ${rest}`); status.hidden = false
+    }
+    // The fields may change after a failed send, so the mail app gets the text as it is at the click.
+    mail.addEventListener('click', () => fallback(true))
+    form.addEventListener('submit', async (e) => {
       e.preventDefault()
-      $('#pilot-text').textContent = text(); $('#pilot-sent').hidden = false
-      location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(subject())}&body=${encodeURIComponent(text())}`
+      if (send.disabled) return
+      const f = new FormData(form), idle = sendLabel.textContent
+      // The API takes no control character: a pasted tab or line break becomes a space (the note keeps its lines).
+      const one = (k) => String(f.get(k) ?? '').replace(/\s+/g, ' ').trim()
+      send.disabled = true; sendLabel.textContent = t('Mengirim...', 'Sending...')
+      let ok = false
+      try {
+        // A "simple" request (text/plain, no custom header): the browser sends no preflight to the other origin.
+        const res = await fetch(API, {
+          method: 'POST', headers: { 'Content-Type': 'text/plain' }, signal: AbortSignal.timeout?.(30000),
+          body: JSON.stringify({ name: one('nama'), organisation: one('org'), contact: one('kontak'), quantity: one('jumlah'), note: String(f.get('catatan') ?? '').replace(/\t/g, ' '), language: lang, website: String(f.get('website') ?? '') }),
+        })
+        ok = res.status === 204
+      } catch { /* no network, a timeout, or an answer the browser may not read: the same as a refusal */ }
+      send.disabled = false; sendLabel.textContent = idle
+      if (ok) {
+        form.reset(); fallback(false)
+        say(t('Permintaan terkirim.', 'Your request was sent.'), t('Tim ABHITEK membalas ke kontak Anda.', 'The ABHITEK team answers to your contact.'))
+      } else {
+        fallback(true)
+        say(t('Permintaan belum terkirim.', 'Your request could not be sent.'), t('Buka aplikasi email dengan teks ini, atau salin teksnya dan kirim ke alamat di atas.', 'Open your mail app with this text, or copy the text and send it to the address above.'))
+      }
+      box.focus()
     })
     $('#pilot-copy').addEventListener('click', async () => {
       if (!form.reportValidity()) return
-      const note = $('#pilot-note')
       try {
         await navigator.clipboard.writeText(`${subject()}\n${t('Kepada', 'To')}: ${form.dataset.to}\n\n${text()}`)
         note.textContent = tf('Tersalin. Tempel di email atau WhatsApp, lalu kirim ke {to}.', 'Copied. Paste it into an email or a chat and send it to {to}.', { to: form.dataset.to })
       } catch {
+        // The email button is the one the fallback shows.
+        fallback(true)
         note.textContent = t('Browser ini tidak mengizinkan salin otomatis. Pakai tombol email.', 'This browser does not allow copying. Use the email button.')
       }
     })

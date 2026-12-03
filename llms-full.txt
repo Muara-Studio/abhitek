@@ -2,8 +2,8 @@
 
 > ABHITEK keeps the records of safety equipment and office inventory. Each item gets one NFC chip that is locked to it; a tap of a phone on the chip opens the record of the item: its holder, inspections, maintenance and condition. It is built for teams in Indonesia and comes in six languages.
 
-Site: https://abhitek.co/ (Indonesian at the root; English under https://abhitek.co/en/, Korean under https://abhitek.co/ko/, Japanese under https://abhitek.co/ja/, Arabic under https://abhitek.co/ar/)
-Demo with sample data, no sign-up: https://app.abhitek.co/
+Site: https://abhitek.co/ (English at the root; Indonesian under https://abhitek.co/id/, Korean under https://abhitek.co/ko/, Japanese under https://abhitek.co/ja/, Arabic under https://abhitek.co/ar/)
+App (free sign-up): https://app.abhitek.net/
 
 ## Pages
 - [Home](https://abhitek.co/): Each tool gets one locked NFC chip. Tap a phone on it to see its holder, its inspections and whether it is fit for use. Free up to 100 items per organisation.
@@ -13,7 +13,7 @@ Demo with sample data, no sign-up: https://app.abhitek.co/
 - [An inspection app for PPE and work-at-height equipment](https://abhitek.co/inspeksi-apd.html): Record inspections of harnesses, helmets, carabiners and rope from a phone. One NFC chip per tool, a checklist per type, and damaged tools held back until repaired.
 - [An office asset inventory app for General Affairs](https://abhitek.co/inventaris-kantor.html): Record office laptops, phones, printers, desks and chairs: who holds each one, in which room, and its condition. Free up to 100 items per organisation.
 - [NFC chip, QR code or barcode: which one fits your equipment?](https://abhitek.co/nfc-vs-qr-barcode.html): A barcode or a QR code holds a number that can be copied. An NFC chip has a factory number that cannot be changed. See the comparison and when each one is enough.
-- [Frequently asked questions about ABHITEK](https://abhitek.co/faq.html): Short answers about ABHITEK: what it is, who it is for, cost, supported phones, inspections without a signal, who sees the data and how to try the demo.
+- [Frequently asked questions about ABHITEK](https://abhitek.co/faq.html): Short answers about ABHITEK: what it is, who it is for, cost, supported phones, inspections without a signal, who sees the data and how to start.
 - [Terms used in equipment records](https://abhitek.co/istilah.html): What the terms of equipment records mean: PPE, periodic inspection, handover, NFC chip, UID, internal code, audit trail and more.
 - [ABHITEK updates](https://abhitek.co/pembaruan.html): Dated notes on changes to the ABHITEK app, the tool catalogue and the abhitek.co site.
 
@@ -36,7 +36,6 @@ Demo with sample data, no sign-up: https://app.abhitek.co/
 ## What ABHITEK does not claim
 - No customer names, ratings or certifications are published. ABHITEK is opening its first pilots.
 - No measured speed or durability figures are published.
-- The public demo holds sample data only.
 
 ## An inspection app for PPE and work-at-height equipment
 
@@ -157,7 +156,7 @@ Q: Who is ABHITEK for?
 A: For safety and rope access teams that manage harnesses, helmets, carabiners and rope, and for General Affairs teams that manage office laptops, phones, printers, desks and chairs. One person with their own gear can use it too.
 
 Q: How can we try ABHITEK?
-A: Open the demo at app.abhitek.co. It runs in the browser with sample data and needs no sign-up. When it fits, start with a Pilot Pack: chips and a reader for your first 50 tools.
+A: Sign up free at app.abhitek.net with your email. The app is free for up to 100 active items per organisation. When it fits, start with a Pilot Pack: chips and a reader for your first 50 tools.
 
 Q: Which languages does the app come in?
 A: Six languages: Indonesian, English, Chinese, Japanese, Korean and Arabic. Each person picks their own language.
@@ -241,6 +240,9 @@ Short meanings of the terms used in ABHITEK and in the records of safety equipme
 ## ABHITEK updates
 
 Short notes on what changed in the app, the catalogue and the site. The newest is on top.
+
+### December 2026
+- 2026-12-03: The demo is closed. The demo at app.abhitek.co is closed. Its links now open the app at app.abhitek.net, where you can sign up free.
 
 ### November 2026
 - 2026-11-24: New addresses. The site moved to abhitek.co and the app demo to app.abhitek.co. Old links are forwarded to the new addresses.
