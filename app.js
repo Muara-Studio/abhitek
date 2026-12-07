@@ -301,6 +301,8 @@
   // ---- the demo follows the device: a phone opens the field app, a computer opens the desk dashboard ----
   const onPhone = matchMedia('(max-width: 760px)').matches || (matchMedia('(pointer: coarse)').matches && matchMedia('(max-width: 1024px)').matches)
   if (onPhone) for (const a of document.querySelectorAll('a[data-demo]')) a.href = a.href + 'lapangan/'
+  // An Android phone is offered the Android app itself (owner, 5 Dec 2026); the APK is served beside the app.
+  if (/Android/.test(navigator.userAgent)) for (const p of document.querySelectorAll('[data-android]')) p.hidden = false
 
   // ---- catalogue finder: every model of the main catalogue, filtered in the browser (assets/katalog.json) ----
   const finderEl = document.querySelector('[data-finder]')

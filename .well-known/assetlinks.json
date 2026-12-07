@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "net.abhitek.lapangan",
+      "sha256_cert_fingerprints": [
+        "FE:3D:6A:30:F7:8A:CD:FB:19:F4:04:04:0D:E7:D4:E8:D5:3C:2F:A1:6B:36:57:44:6A:67:DE:2A:0E:06:DF:2B"
+      ]
+    }
+  }
+]

@@ -666,6 +666,8 @@ h2 { font-size: clamp(26px, 2.9vw, 38px); }
 .hs-actions span { padding: 6px 2px; border-radius: 999px; color: rgb(255 255 255 / 0.7); }
 .hs-actions .on { background: #F7C531; color: #0B0B0C; }
 .devnote { display: none; max-width: 40ch; }
+.apknote[hidden] { display: none; }
+.apknote .link { display: inline-flex; align-items: center; gap: 6px; }
 
 .aud { padding-top: 0; }
 .audtabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
