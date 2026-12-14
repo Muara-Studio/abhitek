@@ -5,9 +5,9 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "net.abhitek.lapangan",
+      "package_name": "net.abhitek.app",
       "sha256_cert_fingerprints": [
-        "FE:3D:6A:30:F7:8A:CD:FB:19:F4:04:04:0D:E7:D4:E8:D5:3C:2F:A1:6B:36:57:44:6A:67:DE:2A:0E:06:DF:2B"
+        "46:F4:43:04:5C:D1:E4:99:CB:FB:69:20:69:31:1A:05:95:5C:DC:89:ED:D5:D3:A1:E5:4B:56:A2:72:2A:C5:30"
       ]
     }
   }
