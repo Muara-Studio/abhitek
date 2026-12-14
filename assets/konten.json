@@ -1,0 +1,2212 @@
+{"hash":"5f08d2b0cdc0",
+"pages":[
+ {
+  "id": "situs",
+  "file": "index.html",
+  "label": {
+   "id": "Seluruh situs",
+   "en": "Whole site"
+  },
+  "sections": [
+   {
+    "id": "pengumuman",
+    "label": {
+     "id": "Pengumuman",
+     "en": "Announcement"
+    },
+    "fixed": false,
+    "hidden": true,
+    "links": 0,
+    "slots": [
+     "situs/pengumuman.teks",
+     "situs/pengumuman.tombol"
+    ]
+   },
+   {
+    "id": "kontak",
+    "label": {
+     "id": "Kontak",
+     "en": "Contact"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "situs/kontak.surel"
+    ]
+   },
+   {
+    "id": "menu",
+    "label": {
+     "id": "Menu atas",
+     "en": "Top menu"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "situs/menu.menu-1",
+     "situs/menu.menu-2",
+     "situs/menu.menu-3",
+     "situs/menu.menu-1-keterangan",
+     "situs/menu.menu-2-keterangan",
+     "situs/menu.menu-3-keterangan"
+    ]
+   },
+   {
+    "id": "kaki",
+    "label": {
+     "id": "Kaki halaman",
+     "en": "Footer"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "situs/kaki.paragraf-1",
+     "situs/kaki.paragraf-2",
+     "situs/kaki.tombol-1",
+     "situs/kaki.tombol-2",
+     "situs/kaki.tombol-3",
+     "situs/kaki.tombol-4",
+     "situs/kaki.tombol-5",
+     "situs/kaki.paragraf-3",
+     "situs/kaki.ke-inspeksi-apd",
+     "situs/kaki.ke-inventaris-kantor",
+     "situs/kaki.paragraf-4",
+     "situs/kaki.ke-nfc-vs-qr-barcode",
+     "situs/kaki.ke-faq",
+     "situs/kaki.ke-istilah",
+     "situs/kaki.ke-pembaruan",
+     "situs/kaki.paragraf-5",
+     "situs/kaki.tombol-6",
+     "situs/kaki.teks-1",
+     "situs/kaki.tombol-7"
+    ]
+   },
+   {
+    "id": "tombol",
+    "label": {
+     "id": "Tombol utama",
+     "en": "Main buttons"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "situs/tombol.coba",
+     "situs/tombol.pilot",
+     "situs/tombol.coba-keterangan"
+    ]
+   },
+   {
+    "id": "penutup",
+    "label": {
+     "id": "Ajakan penutup",
+     "en": "Closing call"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "situs/penutup.judul",
+     "situs/penutup.paragraf"
+    ]
+   },
+   {
+    "id": "harga",
+    "label": {
+     "id": "Harga dan kuota",
+     "en": "Prices and quota"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "situs/harga.kuota-organisasi",
+     "situs/harga.kuota-perorangan",
+     "situs/harga.paket-pilot"
+    ]
+   },
+   {
+    "id": "tanya",
+    "label": {
+     "id": "Tanya jawab",
+     "en": "Questions"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "situs/tanya.langganan",
+     "situs/tanya.langganan-jawaban",
+     "situs/tanya.kuota",
+     "situs/tanya.kuota-jawaban",
+     "situs/tanya.pindah",
+     "situs/tanya.pindah-jawaban",
+     "situs/tanya.data",
+     "situs/tanya.data-jawaban",
+     "situs/tanya.pasang",
+     "situs/tanya.pasang-jawaban",
+     "situs/tanya.jadwal",
+     "situs/tanya.jadwal-jawaban",
+     "situs/tanya.sinyal",
+     "situs/tanya.sinyal-jawaban",
+     "situs/tanya.gagal",
+     "situs/tanya.gagal-jawaban",
+     "situs/tanya.ponsel",
+     "situs/tanya.ponsel-jawaban",
+     "situs/tanya.kantorkecil",
+     "situs/tanya.kantorkecil-jawaban",
+     "situs/tanya.tanpachip",
+     "situs/tanya.tanpachip-jawaban",
+     "situs/tanya.ekspor",
+     "situs/tanya.ekspor-jawaban",
+     "situs/tanya.apa",
+     "situs/tanya.apa-jawaban",
+     "situs/tanya.siapa",
+     "situs/tanya.siapa-jawaban",
+     "situs/tanya.demo",
+     "situs/tanya.demo-jawaban",
+     "situs/tanya.bahasa",
+     "situs/tanya.bahasa-jawaban",
+     "situs/tanya.pasangapp",
+     "situs/tanya.pasangapp-jawaban"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "index",
+  "file": "index.html",
+  "label": {
+   "id": "Beranda",
+   "en": "Home"
+  },
+  "sections": [
+   {
+    "id": "hero",
+    "label": {
+     "id": "Pembuka",
+     "en": "Opening"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "index/hero.gambar-1",
+     "index/hero.teks-1",
+     "index/hero.judul-1",
+     "index/hero.paragraf-1",
+     "situs/tombol.coba",
+     "situs/tombol.pilot",
+     "index/hero.paragraf-2",
+     "index/hero.tombol-1",
+     "index/hero.sering-dicari",
+     "index/hero.cari-harness",
+     "index/hero.cari-konektor",
+     "index/hero.cari-descender",
+     "index/hero.cari-tali",
+     "index/hero.cari-helm",
+     "index/hero.paragraf-3"
+    ]
+   },
+   {
+    "id": "kebutuhan",
+    "label": {
+     "id": "Pilihan kebutuhan",
+     "en": "Choice of need"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "index/kebutuhan.tombol-1",
+     "index/kebutuhan.tombol-2",
+     "index/kebutuhan.tombol-3",
+     "index/kebutuhan.tombol-4",
+     "index/kebutuhan.teks-1",
+     "index/kebutuhan.teks-2",
+     "index/kebutuhan.teks-3",
+     "index/kebutuhan.teks-4",
+     "index/kebutuhan.teks-5",
+     "index/kebutuhan.teks-6",
+     "index/kebutuhan.tombol-5",
+     "index/kebutuhan.paragraf-1",
+     "index/kebutuhan.teks-7",
+     "index/kebutuhan.teks-8",
+     "index/kebutuhan.teks-9",
+     "index/kebutuhan.teks-10",
+     "index/kebutuhan.teks-11",
+     "index/kebutuhan.teks-12",
+     "index/kebutuhan.tombol-6",
+     "index/kebutuhan.paragraf-2",
+     "index/kebutuhan.paragraf-3"
+    ]
+   },
+   {
+    "id": "jenis",
+    "label": {
+     "id": "Jenis alat",
+     "en": "Equipment types"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "index/jenis.judul-1",
+     "index/jenis.foto-konektor",
+     "index/jenis.jenis-konektor",
+     "index/jenis.foto-descender",
+     "index/jenis.jenis-descender",
+     "index/jenis.foto-harness",
+     "index/jenis.jenis-harness",
+     "index/jenis.foto-pulley",
+     "index/jenis.jenis-pulley",
+     "index/jenis.foto-tali",
+     "index/jenis.jenis-tali",
+     "index/jenis.foto-lanyard",
+     "index/jenis.jenis-lanyard",
+     "index/jenis.tombol-1"
+    ]
+   },
+   {
+    "id": "langkah",
+    "label": {
+     "id": "Empat langkah",
+     "en": "Four steps"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "index/langkah.judul-1",
+     "index/langkah.paragraf-1",
+     "index/langkah.judul-2",
+     "index/langkah.paragraf-2",
+     "index/langkah.judul-3",
+     "index/langkah.paragraf-3",
+     "index/langkah.judul-4",
+     "index/langkah.paragraf-4",
+     "index/langkah.judul-5",
+     "index/langkah.paragraf-5"
+    ]
+   },
+   {
+    "id": "rekam",
+    "label": {
+     "id": "Rekam alat",
+     "en": "The record"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "index/rekam.judul",
+     "index/rekam.paragraf",
+     "index/rekam.tombol-1",
+     "index/rekam.tombol-2",
+     "index/rekam.tombol-3",
+     "index/rekam.tombol-4",
+     "index/rekam.tombol-5",
+     "index/rekam.tombol-6",
+     "index/rekam.tombol-7",
+     "index/rekam.paragraf-1"
+    ]
+   },
+   {
+    "id": "tugas",
+    "label": {
+     "id": "Lima tugas aplikasi",
+     "en": "Five jobs of the app"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "index/tugas.butir-1",
+     "index/tugas.butir-2",
+     "index/tugas.butir-3",
+     "index/tugas.butir-4",
+     "index/tugas.butir-5",
+     "index/tugas.butir-6",
+     "index/tugas.butir-7",
+     "index/tugas.butir-8",
+     "index/tugas.butir-9",
+     "index/tugas.butir-10"
+    ]
+   },
+   {
+    "id": "penutup",
+    "label": {
+     "id": "Ajakan penutup",
+     "en": "Closing call"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "situs/penutup.judul",
+     "situs/penutup.paragraf",
+     "situs/tombol.coba",
+     "situs/tombol.pilot"
+    ]
+   },
+   {
+    "id": "meta",
+    "label": {
+     "id": "Judul dan deskripsi di Google",
+     "en": "Title and description on Google"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "index/meta.judul",
+     "index/meta.deskripsi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "katalog",
+  "file": "katalog.html",
+  "label": {
+   "id": "Katalog Alat",
+   "en": "Tool Catalogue"
+  },
+  "sections": [
+   {
+    "id": "pembuka",
+    "label": {
+     "id": "Pembuka",
+     "en": "Opening"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "katalog/pembuka.judul-1",
+     "katalog/pembuka.paragraf-1",
+     "katalog/pembuka.teks-1",
+     "katalog/pembuka.teks-2"
+    ]
+   },
+   {
+    "id": "pencarian",
+    "label": {
+     "id": "Pencarian katalog",
+     "en": "Catalogue search"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "katalog/pencarian.tombol-1",
+     "katalog/pencarian.tombol-2",
+     "katalog/pencarian.tombol-3",
+     "katalog/pencarian.tombol-4",
+     "katalog/pencarian.tombol-5"
+    ]
+   },
+   {
+    "id": "katalog",
+    "label": {
+     "id": "Katalog",
+     "en": "Catalogue"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "katalog/katalog.judul-1",
+     "katalog/katalog.paragraf-1",
+     "katalog/katalog.paragraf-2",
+     "katalog/katalog.paragraf-3",
+     "katalog/katalog.paragraf-4",
+     "katalog/katalog.butir-1",
+     "katalog/katalog.butir-2",
+     "katalog/katalog.butir-3",
+     "katalog/katalog.paragraf-5",
+     "katalog/katalog.paragraf-6",
+     "katalog/katalog.paragraf-7"
+    ]
+   },
+   {
+    "id": "asal-data",
+    "label": {
+     "id": "Asal data katalog",
+     "en": "Source of the catalogue"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "katalog/asal-data.teks-1",
+     "katalog/asal-data.butir-1",
+     "katalog/asal-data.butir-2",
+     "katalog/asal-data.butir-3",
+     "katalog/asal-data.butir-4",
+     "katalog/asal-data.butir-5",
+     "katalog/asal-data.butir-6",
+     "katalog/asal-data.paragraf-1",
+     "katalog/asal-data.teks-2",
+     "katalog/asal-data.butir-7",
+     "katalog/asal-data.butir-8",
+     "katalog/asal-data.butir-9",
+     "katalog/asal-data.butir-10",
+     "katalog/asal-data.butir-11",
+     "katalog/asal-data.butir-12"
+    ]
+   },
+   {
+    "id": "penutup",
+    "label": {
+     "id": "Ajakan penutup",
+     "en": "Closing call"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "situs/penutup.judul",
+     "situs/penutup.paragraf",
+     "situs/tombol.coba",
+     "situs/tombol.pilot"
+    ]
+   },
+   {
+    "id": "meta",
+    "label": {
+     "id": "Judul dan deskripsi di Google",
+     "en": "Title and description on Google"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "katalog/meta.judul",
+     "katalog/meta.deskripsi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aplikasi",
+  "file": "aplikasi.html",
+  "label": {
+   "id": "Aplikasi",
+   "en": "The App"
+  },
+  "sections": [
+   {
+    "id": "pembuka",
+    "label": {
+     "id": "Pembuka",
+     "en": "Opening"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "aplikasi/pembuka.judul-1",
+     "aplikasi/pembuka.paragraf-1",
+     "aplikasi/pembuka.gambar-1"
+    ]
+   },
+   {
+    "id": "aplikasi",
+    "label": {
+     "id": "Meja kerja dan ponsel",
+     "en": "Desk and phone"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "aplikasi/aplikasi.judul-1",
+     "aplikasi/aplikasi.paragraf-1",
+     "aplikasi/aplikasi.layar-1",
+     "aplikasi/aplikasi.tombol-1",
+     "aplikasi/aplikasi.layar-2",
+     "aplikasi/aplikasi.tombol-2",
+     "aplikasi/aplikasi.gambar-1",
+     "aplikasi/aplikasi.teks-1",
+     "aplikasi/aplikasi.tombol-3"
+    ]
+   },
+   {
+    "id": "ringkasan",
+    "label": {
+     "id": "Ringkasan aplikasi",
+     "en": "App summary"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "aplikasi/ringkasan.teks-1",
+     "aplikasi/ringkasan.butir-1",
+     "aplikasi/ringkasan.butir-2",
+     "aplikasi/ringkasan.butir-3",
+     "aplikasi/ringkasan.butir-4",
+     "aplikasi/ringkasan.butir-5",
+     "aplikasi/ringkasan.butir-6",
+     "aplikasi/ringkasan.butir-7",
+     "aplikasi/ringkasan.butir-8",
+     "aplikasi/ringkasan.teks-2",
+     "aplikasi/ringkasan.butir-9",
+     "aplikasi/ringkasan.butir-10",
+     "aplikasi/ringkasan.butir-11",
+     "aplikasi/ringkasan.butir-12",
+     "aplikasi/ringkasan.butir-13",
+     "aplikasi/ringkasan.butir-14",
+     "aplikasi/ringkasan.butir-15",
+     "aplikasi/ringkasan.butir-16"
+    ]
+   },
+   {
+    "id": "penutup",
+    "label": {
+     "id": "Ajakan penutup",
+     "en": "Closing call"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "situs/penutup.judul",
+     "situs/penutup.paragraf",
+     "situs/tombol.coba",
+     "situs/tombol.pilot"
+    ]
+   },
+   {
+    "id": "meta",
+    "label": {
+     "id": "Judul dan deskripsi di Google",
+     "en": "Title and description on Google"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "aplikasi/meta.judul",
+     "aplikasi/meta.deskripsi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "harga",
+  "file": "harga.html",
+  "label": {
+   "id": "Chip & Harga",
+   "en": "Chips & Pricing"
+  },
+  "sections": [
+   {
+    "id": "pembuka",
+    "label": {
+     "id": "Pembuka",
+     "en": "Opening"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "harga/pembuka.judul-1",
+     "harga/pembuka.paragraf-1",
+     "situs/harga.kuota-organisasi",
+     "harga/pembuka.teks-1"
+    ]
+   },
+   {
+    "id": "harga",
+    "label": {
+     "id": "Harga",
+     "en": "Prices"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "harga/harga.judul-1",
+     "harga/harga.paragraf-1",
+     "harga/harga.judul-2",
+     "harga/harga.paragraf-2",
+     "situs/harga.kuota-perorangan",
+     "harga/harga.teks-1",
+     "harga/harga.paragraf-3",
+     "harga/harga.teks-2",
+     "harga/harga.teks-3",
+     "harga/harga.teks-4",
+     "harga/harga.teks-5",
+     "harga/harga.tombol-1",
+     "harga/harga.judul-3",
+     "harga/harga.paragraf-4",
+     "situs/harga.kuota-organisasi",
+     "harga/harga.teks-6",
+     "harga/harga.paragraf-5",
+     "harga/harga.teks-7",
+     "harga/harga.teks-8",
+     "harga/harga.teks-9",
+     "harga/harga.teks-10",
+     "harga/harga.teks-11",
+     "harga/harga.tombol-2",
+     "harga/harga.judul-4",
+     "harga/harga.paragraf-6",
+     "harga/harga.harga-1",
+     "harga/harga.teks-12",
+     "harga/harga.paragraf-7",
+     "harga/harga.teks-13",
+     "harga/harga.teks-14",
+     "harga/harga.teks-15",
+     "harga/harga.teks-16",
+     "harga/harga.tombol-3",
+     "harga/harga.tombol-4"
+    ]
+   },
+   {
+    "id": "chip",
+    "label": {
+     "id": "Pilihan chip",
+     "en": "Choice of chip"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "harga/chip.judul-1",
+     "harga/chip.paragraf-1",
+     "harga/chip.gambar-1",
+     "harga/chip.gambar-2",
+     "harga/chip.judul-2",
+     "harga/chip.paragraf-2",
+     "harga/chip.harga-1",
+     "harga/chip.lihat-detail",
+     "harga/chip.butir-1",
+     "harga/chip.gambar-3",
+     "harga/chip.gambar-4",
+     "harga/chip.judul-3",
+     "harga/chip.paragraf-3",
+     "harga/chip.harga-2",
+     "harga/chip.butir-2",
+     "harga/chip.gambar-5",
+     "harga/chip.gambar-6",
+     "harga/chip.judul-4",
+     "harga/chip.paragraf-4",
+     "harga/chip.harga-3",
+     "harga/chip.butir-3",
+     "harga/chip.gambar-7",
+     "harga/chip.gambar-8",
+     "harga/chip.judul-5",
+     "harga/chip.paragraf-5",
+     "harga/chip.harga-4",
+     "harga/chip.butir-4",
+     "harga/chip.gambar-9",
+     "harga/chip.gambar-10",
+     "harga/chip.judul-6",
+     "harga/chip.paragraf-6",
+     "harga/chip.harga-5",
+     "harga/chip.butir-5",
+     "harga/chip.butir-6",
+     "harga/chip.gambar-11",
+     "harga/chip.judul-7",
+     "harga/chip.paragraf-7",
+     "harga/chip.harga-6",
+     "harga/chip.butir-7",
+     "harga/chip.paragraf-8",
+     "harga/chip.teks-1",
+     "harga/chip.teks-2",
+     "harga/chip.gambar-12",
+     "harga/chip.judul-8",
+     "harga/chip.paragraf-9",
+     "harga/chip.teks-3",
+     "harga/chip.teks-4",
+     "harga/chip.teks-5",
+     "harga/chip.teks-6",
+     "situs/harga.paket-pilot",
+     "harga/chip.tombol-1"
+    ]
+   },
+   {
+    "id": "kuota",
+    "label": {
+     "id": "Kuota tambahan",
+     "en": "Extra quota"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "harga/kuota.judul-1",
+     "harga/kuota.paragraf-1",
+     "harga/kuota.teks-1",
+     "harga/kuota.teks-2",
+     "harga/kuota.teks-3",
+     "harga/kuota.teks-4",
+     "harga/kuota.teks-5",
+     "harga/kuota.harga-1",
+     "harga/kuota.harga-2",
+     "harga/kuota.harga-3",
+     "harga/kuota.teks-6",
+     "harga/kuota.harga-4",
+     "harga/kuota.harga-5",
+     "harga/kuota.harga-6",
+     "harga/kuota.teks-7",
+     "harga/kuota.harga-7",
+     "harga/kuota.harga-8",
+     "harga/kuota.harga-9",
+     "harga/kuota.teks-8",
+     "harga/kuota.harga-10",
+     "harga/kuota.harga-11",
+     "harga/kuota.harga-12",
+     "harga/kuota.paragraf-2"
+    ]
+   },
+   {
+    "id": "tanya",
+    "label": {
+     "id": "Pertanyaan",
+     "en": "Questions"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "harga/tanya.judul-1",
+     "situs/tanya.langganan",
+     "situs/tanya.langganan-jawaban",
+     "situs/tanya.kuota",
+     "situs/tanya.kuota-jawaban",
+     "situs/tanya.pindah",
+     "situs/tanya.pindah-jawaban",
+     "situs/tanya.data",
+     "situs/tanya.data-jawaban",
+     "situs/tanya.pasang",
+     "situs/tanya.pasang-jawaban",
+     "harga/tanya.tombol-1"
+    ]
+   },
+   {
+    "id": "pilot",
+    "label": {
+     "id": "Formulir Paket Pilot",
+     "en": "Pilot Pack form"
+    },
+    "group": 0,
+    "links": 3,
+    "slots": [
+     "harga/pilot.judul-1",
+     "harga/pilot.paragraf-1",
+     "harga/pilot.gambar-1",
+     "harga/pilot.teks-1",
+     "harga/pilot.teks-2",
+     "situs/harga.paket-pilot",
+     "harga/pilot.paragraf-2",
+     "harga/pilot.teks-3",
+     "harga/pilot.teks-4",
+     "harga/pilot.teks-5",
+     "harga/pilot.teks-6",
+     "harga/pilot.teks-7",
+     "harga/pilot.teks-8",
+     "harga/pilot.teks-9",
+     "harga/pilot.teks-10",
+     "harga/pilot.teks-11",
+     "harga/pilot.tombol-1",
+     "harga/pilot.tombol-2",
+     "harga/pilot.teks-12",
+     "harga/pilot.tombol-3",
+     "harga/pilot.paragraf-3"
+    ]
+   },
+   {
+    "id": "meta",
+    "label": {
+     "id": "Judul dan deskripsi di Google",
+     "en": "Title and description on Google"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "harga/meta.judul",
+     "harga/meta.deskripsi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "inspeksi-apd",
+  "file": "inspeksi-apd.html",
+  "label": {
+   "id": "Inspeksi APD",
+   "en": "PPE Inspections"
+  },
+  "sections": [
+   {
+    "id": "pembuka",
+    "label": {
+     "id": "Pembuka",
+     "en": "Opening"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "inspeksi-apd/pembuka.judul-1",
+     "inspeksi-apd/pembuka.paragraf-1"
+    ]
+   },
+   {
+    "id": "masalah",
+    "label": {
+     "id": "Masalah yang diselesaikan",
+     "en": "The problems it solves"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "inspeksi-apd/masalah.judul-1",
+     "inspeksi-apd/masalah.butir-1",
+     "inspeksi-apd/masalah.butir-2",
+     "inspeksi-apd/masalah.butir-3",
+     "inspeksi-apd/masalah.butir-4"
+    ]
+   },
+   {
+    "id": "cara-kerja",
+    "label": {
+     "id": "Cara kerjanya",
+     "en": "How it works"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "inspeksi-apd/cara-kerja.judul-1",
+     "inspeksi-apd/cara-kerja.teks-1",
+     "inspeksi-apd/cara-kerja.paragraf-1",
+     "inspeksi-apd/cara-kerja.teks-2",
+     "inspeksi-apd/cara-kerja.paragraf-2",
+     "inspeksi-apd/cara-kerja.teks-3",
+     "inspeksi-apd/cara-kerja.paragraf-3",
+     "inspeksi-apd/cara-kerja.teks-4",
+     "inspeksi-apd/cara-kerja.paragraf-4"
+    ]
+   },
+   {
+    "id": "yang-tercatat",
+    "label": {
+     "id": "Yang tercatat untuk tiap alat",
+     "en": "What is recorded for each tool"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "inspeksi-apd/yang-tercatat.judul-1",
+     "inspeksi-apd/yang-tercatat.butir-1",
+     "inspeksi-apd/yang-tercatat.butir-2",
+     "inspeksi-apd/yang-tercatat.butir-3",
+     "inspeksi-apd/yang-tercatat.butir-4",
+     "inspeksi-apd/yang-tercatat.butir-5",
+     "inspeksi-apd/yang-tercatat.butir-6",
+     "inspeksi-apd/yang-tercatat.butir-7",
+     "inspeksi-apd/yang-tercatat.butir-8",
+     "inspeksi-apd/yang-tercatat.butir-9",
+     "inspeksi-apd/yang-tercatat.butir-10"
+    ]
+   },
+   {
+    "id": "tanya",
+    "label": {
+     "id": "Pertanyaan",
+     "en": "Questions"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "inspeksi-apd/tanya.judul-1",
+     "situs/tanya.jadwal",
+     "situs/tanya.jadwal-jawaban",
+     "situs/tanya.sinyal",
+     "situs/tanya.sinyal-jawaban",
+     "situs/tanya.gagal",
+     "situs/tanya.gagal-jawaban",
+     "situs/tanya.ponsel",
+     "situs/tanya.ponsel-jawaban"
+    ]
+   },
+   {
+    "id": "baca-juga",
+    "label": {
+     "id": "Baca juga",
+     "en": "Read next"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "inspeksi-apd/baca-juga.paragraf-1",
+     "inspeksi-apd/baca-juga.ke-inventaris-kantor",
+     "inspeksi-apd/baca-juga.ke-nfc-vs-qr-barcode",
+     "inspeksi-apd/baca-juga.ke-faq",
+     "inspeksi-apd/baca-juga.ke-istilah",
+     "inspeksi-apd/baca-juga.ke-pembaruan",
+     "inspeksi-apd/baca-juga.tombol-1"
+    ]
+   },
+   {
+    "id": "penutup",
+    "label": {
+     "id": "Ajakan penutup",
+     "en": "Closing call"
+    },
+    "group": 1,
+    "links": 0,
+    "slots": [
+     "situs/penutup.judul",
+     "situs/penutup.paragraf",
+     "situs/tombol.coba",
+     "situs/tombol.pilot"
+    ]
+   },
+   {
+    "id": "meta",
+    "label": {
+     "id": "Judul dan deskripsi di Google",
+     "en": "Title and description on Google"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "inspeksi-apd/meta.judul",
+     "inspeksi-apd/meta.deskripsi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "inventaris-kantor",
+  "file": "inventaris-kantor.html",
+  "label": {
+   "id": "Inventaris Kantor",
+   "en": "Office Inventory"
+  },
+  "sections": [
+   {
+    "id": "pembuka",
+    "label": {
+     "id": "Pembuka",
+     "en": "Opening"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "inventaris-kantor/pembuka.judul-1",
+     "inventaris-kantor/pembuka.paragraf-1"
+    ]
+   },
+   {
+    "id": "masalah",
+    "label": {
+     "id": "Masalah yang diselesaikan",
+     "en": "The problems it solves"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "inventaris-kantor/masalah.judul-1",
+     "inventaris-kantor/masalah.butir-1",
+     "inventaris-kantor/masalah.butir-2",
+     "inventaris-kantor/masalah.butir-3"
+    ]
+   },
+   {
+    "id": "cara-kerja",
+    "label": {
+     "id": "Cara kerjanya",
+     "en": "How it works"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "inventaris-kantor/cara-kerja.judul-1",
+     "inventaris-kantor/cara-kerja.teks-1",
+     "inventaris-kantor/cara-kerja.paragraf-1",
+     "inventaris-kantor/cara-kerja.teks-2",
+     "inventaris-kantor/cara-kerja.paragraf-2",
+     "inventaris-kantor/cara-kerja.teks-3",
+     "inventaris-kantor/cara-kerja.paragraf-3",
+     "inventaris-kantor/cara-kerja.teks-4",
+     "inventaris-kantor/cara-kerja.paragraf-4"
+    ]
+   },
+   {
+    "id": "untuk-siapa",
+    "label": {
+     "id": "Untuk kantor seperti apa",
+     "en": "What kind of office it suits"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "inventaris-kantor/untuk-siapa.judul-1",
+     "inventaris-kantor/untuk-siapa.butir-1",
+     "inventaris-kantor/untuk-siapa.butir-2",
+     "inventaris-kantor/untuk-siapa.butir-3"
+    ]
+   },
+   {
+    "id": "tanya",
+    "label": {
+     "id": "Pertanyaan",
+     "en": "Questions"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "inventaris-kantor/tanya.judul-1",
+     "situs/tanya.kantorkecil",
+     "situs/tanya.kantorkecil-jawaban",
+     "situs/tanya.tanpachip",
+     "situs/tanya.tanpachip-jawaban",
+     "situs/tanya.ekspor",
+     "situs/tanya.ekspor-jawaban",
+     "situs/tanya.data",
+     "situs/tanya.data-jawaban"
+    ]
+   },
+   {
+    "id": "baca-juga",
+    "label": {
+     "id": "Baca juga",
+     "en": "Read next"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "inventaris-kantor/baca-juga.paragraf-1",
+     "inventaris-kantor/baca-juga.ke-inspeksi-apd",
+     "inventaris-kantor/baca-juga.ke-nfc-vs-qr-barcode",
+     "inventaris-kantor/baca-juga.ke-faq",
+     "inventaris-kantor/baca-juga.ke-istilah",
+     "inventaris-kantor/baca-juga.ke-pembaruan",
+     "inventaris-kantor/baca-juga.tombol-1"
+    ]
+   },
+   {
+    "id": "penutup",
+    "label": {
+     "id": "Ajakan penutup",
+     "en": "Closing call"
+    },
+    "group": 1,
+    "links": 0,
+    "slots": [
+     "situs/penutup.judul",
+     "situs/penutup.paragraf",
+     "situs/tombol.coba",
+     "situs/tombol.pilot"
+    ]
+   },
+   {
+    "id": "meta",
+    "label": {
+     "id": "Judul dan deskripsi di Google",
+     "en": "Title and description on Google"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "inventaris-kantor/meta.judul",
+     "inventaris-kantor/meta.deskripsi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nfc-vs-qr-barcode",
+  "file": "nfc-vs-qr-barcode.html",
+  "label": {
+   "id": "NFC, QR, atau Barcode",
+   "en": "NFC, QR or Barcode"
+  },
+  "sections": [
+   {
+    "id": "pembuka",
+    "label": {
+     "id": "Pembuka",
+     "en": "Opening"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "nfc-vs-qr-barcode/pembuka.judul-1",
+     "nfc-vs-qr-barcode/pembuka.paragraf-1"
+    ]
+   },
+   {
+    "id": "perbandingan",
+    "label": {
+     "id": "Perbandingan singkat",
+     "en": "A short comparison"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "nfc-vs-qr-barcode/perbandingan.judul-1",
+     "nfc-vs-qr-barcode/perbandingan.butir-1",
+     "nfc-vs-qr-barcode/perbandingan.butir-2",
+     "nfc-vs-qr-barcode/perbandingan.butir-3",
+     "nfc-vs-qr-barcode/perbandingan.butir-4",
+     "nfc-vs-qr-barcode/perbandingan.butir-5",
+     "nfc-vs-qr-barcode/perbandingan.butir-6",
+     "nfc-vs-qr-barcode/perbandingan.butir-7",
+     "nfc-vs-qr-barcode/perbandingan.butir-8",
+     "nfc-vs-qr-barcode/perbandingan.butir-9",
+     "nfc-vs-qr-barcode/perbandingan.butir-10",
+     "nfc-vs-qr-barcode/perbandingan.butir-11",
+     "nfc-vs-qr-barcode/perbandingan.butir-12",
+     "nfc-vs-qr-barcode/perbandingan.butir-13",
+     "nfc-vs-qr-barcode/perbandingan.butir-14",
+     "nfc-vs-qr-barcode/perbandingan.butir-15",
+     "nfc-vs-qr-barcode/perbandingan.butir-16",
+     "nfc-vs-qr-barcode/perbandingan.butir-17",
+     "nfc-vs-qr-barcode/perbandingan.butir-18"
+    ]
+   },
+   {
+    "id": "cukup-barcode",
+    "label": {
+     "id": "Kapan barcode atau QR sudah cukup",
+     "en": "When a barcode or a QR code is enough"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "nfc-vs-qr-barcode/cukup-barcode.judul-1",
+     "nfc-vs-qr-barcode/cukup-barcode.paragraf-1"
+    ]
+   },
+   {
+    "id": "lebih-tepat-nfc",
+    "label": {
+     "id": "Kapan chip NFC lebih tepat",
+     "en": "When an NFC chip fits better"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "nfc-vs-qr-barcode/lebih-tepat-nfc.judul-1",
+     "nfc-vs-qr-barcode/lebih-tepat-nfc.paragraf-1"
+    ]
+   },
+   {
+    "id": "cara-abhitek",
+    "label": {
+     "id": "Cara ABHITEK memakainya",
+     "en": "How ABHITEK uses it"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "nfc-vs-qr-barcode/cara-abhitek.judul-1",
+     "nfc-vs-qr-barcode/cara-abhitek.paragraf-1"
+    ]
+   },
+   {
+    "id": "tanya",
+    "label": {
+     "id": "Pertanyaan",
+     "en": "Questions"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "nfc-vs-qr-barcode/tanya.judul-1",
+     "situs/tanya.pindah",
+     "situs/tanya.pindah-jawaban",
+     "situs/tanya.ponsel",
+     "situs/tanya.ponsel-jawaban",
+     "situs/tanya.tanpachip",
+     "situs/tanya.tanpachip-jawaban",
+     "situs/tanya.pasang",
+     "situs/tanya.pasang-jawaban"
+    ]
+   },
+   {
+    "id": "baca-juga",
+    "label": {
+     "id": "Baca juga",
+     "en": "Read next"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "nfc-vs-qr-barcode/baca-juga.paragraf-1",
+     "nfc-vs-qr-barcode/baca-juga.ke-inspeksi-apd",
+     "nfc-vs-qr-barcode/baca-juga.ke-inventaris-kantor",
+     "nfc-vs-qr-barcode/baca-juga.ke-faq",
+     "nfc-vs-qr-barcode/baca-juga.ke-istilah",
+     "nfc-vs-qr-barcode/baca-juga.ke-pembaruan",
+     "nfc-vs-qr-barcode/baca-juga.tombol-1"
+    ]
+   },
+   {
+    "id": "penutup",
+    "label": {
+     "id": "Ajakan penutup",
+     "en": "Closing call"
+    },
+    "group": 1,
+    "links": 0,
+    "slots": [
+     "situs/penutup.judul",
+     "situs/penutup.paragraf",
+     "situs/tombol.coba",
+     "situs/tombol.pilot"
+    ]
+   },
+   {
+    "id": "meta",
+    "label": {
+     "id": "Judul dan deskripsi di Google",
+     "en": "Title and description on Google"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "nfc-vs-qr-barcode/meta.judul",
+     "nfc-vs-qr-barcode/meta.deskripsi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "faq",
+  "file": "faq.html",
+  "label": {
+   "id": "Pertanyaan Umum",
+   "en": "FAQ"
+  },
+  "sections": [
+   {
+    "id": "pembuka",
+    "label": {
+     "id": "Pembuka",
+     "en": "Opening"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "faq/pembuka.judul-1",
+     "faq/pembuka.paragraf-1"
+    ]
+   },
+   {
+    "id": "tentang",
+    "label": {
+     "id": "Tentang ABHITEK",
+     "en": "About ABHITEK"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "faq/tentang.judul-1",
+     "situs/tanya.apa",
+     "situs/tanya.apa-jawaban",
+     "situs/tanya.siapa",
+     "situs/tanya.siapa-jawaban",
+     "situs/tanya.demo",
+     "situs/tanya.demo-jawaban",
+     "situs/tanya.bahasa",
+     "situs/tanya.bahasa-jawaban",
+     "situs/tanya.pasangapp",
+     "situs/tanya.pasangapp-jawaban"
+    ]
+   },
+   {
+    "id": "harga-kuota",
+    "label": {
+     "id": "Harga dan kuota",
+     "en": "Pricing and quota"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "faq/harga-kuota.judul-1",
+     "situs/tanya.langganan",
+     "situs/tanya.langganan-jawaban",
+     "situs/tanya.kuota",
+     "situs/tanya.kuota-jawaban",
+     "situs/tanya.kantorkecil",
+     "situs/tanya.kantorkecil-jawaban"
+    ]
+   },
+   {
+    "id": "chip-ponsel",
+    "label": {
+     "id": "Chip dan ponsel",
+     "en": "Chips and phones"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "faq/chip-ponsel.judul-1",
+     "situs/tanya.pindah",
+     "situs/tanya.pindah-jawaban",
+     "situs/tanya.ponsel",
+     "situs/tanya.ponsel-jawaban",
+     "situs/tanya.tanpachip",
+     "situs/tanya.tanpachip-jawaban",
+     "situs/tanya.pasang",
+     "situs/tanya.pasang-jawaban"
+    ]
+   },
+   {
+    "id": "inspeksi",
+    "label": {
+     "id": "Inspeksi",
+     "en": "Inspections"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "faq/inspeksi.judul-1",
+     "situs/tanya.jadwal",
+     "situs/tanya.jadwal-jawaban",
+     "situs/tanya.sinyal",
+     "situs/tanya.sinyal-jawaban",
+     "situs/tanya.gagal",
+     "situs/tanya.gagal-jawaban"
+    ]
+   },
+   {
+    "id": "data",
+    "label": {
+     "id": "Data Anda",
+     "en": "Your data"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "faq/data.judul-1",
+     "situs/tanya.data",
+     "situs/tanya.data-jawaban",
+     "situs/tanya.ekspor",
+     "situs/tanya.ekspor-jawaban"
+    ]
+   },
+   {
+    "id": "baca-juga",
+    "label": {
+     "id": "Baca juga",
+     "en": "Read next"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "faq/baca-juga.paragraf-1",
+     "faq/baca-juga.ke-inspeksi-apd",
+     "faq/baca-juga.ke-inventaris-kantor",
+     "faq/baca-juga.ke-nfc-vs-qr-barcode",
+     "faq/baca-juga.ke-istilah",
+     "faq/baca-juga.ke-pembaruan",
+     "faq/baca-juga.tombol-1"
+    ]
+   },
+   {
+    "id": "penutup",
+    "label": {
+     "id": "Ajakan penutup",
+     "en": "Closing call"
+    },
+    "group": 1,
+    "links": 0,
+    "slots": [
+     "situs/penutup.judul",
+     "situs/penutup.paragraf",
+     "situs/tombol.coba",
+     "situs/tombol.pilot"
+    ]
+   },
+   {
+    "id": "meta",
+    "label": {
+     "id": "Judul dan deskripsi di Google",
+     "en": "Title and description on Google"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "faq/meta.judul",
+     "faq/meta.deskripsi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "istilah",
+  "file": "istilah.html",
+  "label": {
+   "id": "Istilah",
+   "en": "Glossary"
+  },
+  "sections": [
+   {
+    "id": "pembuka",
+    "label": {
+     "id": "Pembuka",
+     "en": "Opening"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "istilah/pembuka.judul-1",
+     "istilah/pembuka.paragraf-1"
+    ]
+   },
+   {
+    "id": "alat",
+    "label": {
+     "id": "Alat dan pemeriksaannya",
+     "en": "Equipment and its checks"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "istilah/alat.judul-1",
+     "istilah/alat.butir-1",
+     "istilah/alat.butir-2",
+     "istilah/alat.butir-3",
+     "istilah/alat.butir-4",
+     "istilah/alat.butir-5",
+     "istilah/alat.butir-6",
+     "istilah/alat.butir-7",
+     "istilah/alat.butir-8",
+     "istilah/alat.butir-9",
+     "istilah/alat.butir-10",
+     "istilah/alat.butir-11",
+     "istilah/alat.butir-12"
+    ]
+   },
+   {
+    "id": "rekam",
+    "label": {
+     "id": "Rekam dan identitas",
+     "en": "Records and identity"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "istilah/rekam.judul-1",
+     "istilah/rekam.butir-1",
+     "istilah/rekam.butir-2",
+     "istilah/rekam.butir-3",
+     "istilah/rekam.butir-4",
+     "istilah/rekam.butir-5",
+     "istilah/rekam.butir-6",
+     "istilah/rekam.butir-7",
+     "istilah/rekam.butir-8",
+     "istilah/rekam.butir-9",
+     "istilah/rekam.butir-10",
+     "istilah/rekam.butir-11",
+     "istilah/rekam.butir-12"
+    ]
+   },
+   {
+    "id": "proses",
+    "label": {
+     "id": "Orang dan proses",
+     "en": "People and process"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "istilah/proses.judul-1",
+     "istilah/proses.butir-1",
+     "istilah/proses.butir-2",
+     "istilah/proses.butir-3",
+     "istilah/proses.butir-4",
+     "istilah/proses.butir-5",
+     "istilah/proses.butir-6",
+     "istilah/proses.butir-7",
+     "istilah/proses.butir-8",
+     "istilah/proses.butir-9",
+     "istilah/proses.butir-10",
+     "istilah/proses.butir-11",
+     "istilah/proses.butir-12"
+    ]
+   },
+   {
+    "id": "baca-juga",
+    "label": {
+     "id": "Baca juga",
+     "en": "Read next"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "istilah/baca-juga.paragraf-1",
+     "istilah/baca-juga.ke-inspeksi-apd",
+     "istilah/baca-juga.ke-inventaris-kantor",
+     "istilah/baca-juga.ke-nfc-vs-qr-barcode",
+     "istilah/baca-juga.ke-faq",
+     "istilah/baca-juga.ke-pembaruan",
+     "istilah/baca-juga.tombol-1"
+    ]
+   },
+   {
+    "id": "penutup",
+    "label": {
+     "id": "Ajakan penutup",
+     "en": "Closing call"
+    },
+    "group": 1,
+    "links": 0,
+    "slots": [
+     "situs/penutup.judul",
+     "situs/penutup.paragraf",
+     "situs/tombol.coba",
+     "situs/tombol.pilot"
+    ]
+   },
+   {
+    "id": "meta",
+    "label": {
+     "id": "Judul dan deskripsi di Google",
+     "en": "Title and description on Google"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "istilah/meta.judul",
+     "istilah/meta.deskripsi"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pembaruan",
+  "file": "pembaruan.html",
+  "label": {
+   "id": "Pembaruan",
+   "en": "Updates"
+  },
+  "sections": [
+   {
+    "id": "pembuka",
+    "label": {
+     "id": "Pembuka",
+     "en": "Opening"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "pembaruan/pembuka.judul-1",
+     "pembaruan/pembuka.paragraf-1"
+    ]
+   },
+   {
+    "id": "desember-2026",
+    "label": {
+     "id": "Desember 2026",
+     "en": "December 2026"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "pembaruan/desember-2026.judul-1",
+     "pembaruan/desember-2026.2026-12-03-1",
+     "pembaruan/desember-2026.2026-12-03-1-isi"
+    ]
+   },
+   {
+    "id": "november-2026",
+    "label": {
+     "id": "November 2026",
+     "en": "November 2026"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "pembaruan/november-2026.judul-1",
+     "pembaruan/november-2026.2026-11-24-2",
+     "pembaruan/november-2026.2026-11-24-2-isi",
+     "pembaruan/november-2026.2026-11-24-1",
+     "pembaruan/november-2026.2026-11-24-1-isi",
+     "pembaruan/november-2026.2026-11-21-1",
+     "pembaruan/november-2026.2026-11-21-1-isi",
+     "pembaruan/november-2026.2026-11-20-2",
+     "pembaruan/november-2026.2026-11-20-2-isi",
+     "pembaruan/november-2026.2026-11-20-1",
+     "pembaruan/november-2026.2026-11-20-1-isi",
+     "pembaruan/november-2026.2026-11-19-1",
+     "pembaruan/november-2026.2026-11-19-1-isi"
+    ]
+   },
+   {
+    "id": "baca-juga",
+    "label": {
+     "id": "Baca juga",
+     "en": "Read next"
+    },
+    "group": 0,
+    "links": 0,
+    "slots": [
+     "pembaruan/baca-juga.paragraf-1",
+     "pembaruan/baca-juga.ke-inspeksi-apd",
+     "pembaruan/baca-juga.ke-inventaris-kantor",
+     "pembaruan/baca-juga.ke-nfc-vs-qr-barcode",
+     "pembaruan/baca-juga.ke-faq",
+     "pembaruan/baca-juga.ke-istilah",
+     "pembaruan/baca-juga.tombol-1"
+    ]
+   },
+   {
+    "id": "penutup",
+    "label": {
+     "id": "Ajakan penutup",
+     "en": "Closing call"
+    },
+    "group": 1,
+    "links": 0,
+    "slots": [
+     "situs/penutup.judul",
+     "situs/penutup.paragraf",
+     "situs/tombol.coba",
+     "situs/tombol.pilot"
+    ]
+   },
+   {
+    "id": "meta",
+    "label": {
+     "id": "Judul dan deskripsi di Google",
+     "en": "Title and description on Google"
+    },
+    "fixed": true,
+    "links": 0,
+    "slots": [
+     "pembaruan/meta.judul",
+     "pembaruan/meta.deskripsi"
+    ]
+   }
+  ]
+ }
+],
+"slots":{
+"situs/kontak.surel":{"type":"surel","text":{"*":"hello@abhitek.co"}},
+"index/meta.judul":{"type":"teks","text":{"en":"ABHITEK: Safety Equipment and Office Inventory Records","id":"ABHITEK: Pencatatan Alat Keselamatan dan Inventaris Kantor","ko":"ABHITEK: 안전 장비 및 사무실 비품 기록","ja":"ABHITEK：安全用具とオフィス備品の記録","ar":"ABHITEK: سجلات معدات السلامة وموجودات المكتب"}},
+"situs/pengumuman.teks":{"type":"teks","text":{"en":"","id":"","ko":"","ja":"","ar":""}},
+"situs/pengumuman.tombol":{"type":"tombol","text":{"en":"","id":"","ko":"","ja":"","ar":""},"link":"/"},
+"situs/menu.menu-1":{"type":"tombol","text":{"en":"Tool Catalogue","id":"Katalog Alat","ko":"장비 카탈로그","ja":"用具カタログ","ar":"كتالوج الأدوات"}},
+"situs/menu.menu-2":{"type":"tombol","text":{"en":"The App","id":"Aplikasi","ko":"앱","ja":"アプリ","ar":"التطبيق"}},
+"situs/menu.menu-3":{"type":"tombol","text":{"en":"Chips & Pricing","id":"Chip & Harga","ko":"칩 및 가격","ja":"チップと価格","ar":"الشرائح والأسعار"}},
+"situs/menu.menu-1-keterangan":{"type":"tombol","text":{"en":"Tool models, ready to pick","id":"Model alat yang siap dipilih","ko":"바로 고를 수 있는 장비 모델","ja":"すぐに選べる用具の型式","ar":"طرازات الأدوات، جاهزة للاختيار"}},
+"situs/menu.menu-2-keterangan":{"type":"tombol","text":{"en":"The desk and the field phone","id":"Meja kerja dan ponsel lapangan","ko":"데스크와 현장의 휴대폰","ja":"デスクと現場のスマートフォン","ar":"المكتب وهاتف الميدان"}},
+"situs/menu.menu-3-keterangan":{"type":"tombol","text":{"en":"Chips, readers, quota and the Pilot Pack","id":"Chip, reader, kuota, dan Paket Pilot","ko":"칩, 리더기, 할당량, 파일럿 팩","ja":"チップ、リーダー、上限数、パイロットパック","ar":"الشرائح والقارئات والحصة وباقة التجربة الأولية"}},
+"situs/tombol.coba":{"type":"tombol","text":{"en":"Try it free","id":"Coba gratis","ko":"무료로 써 보기","ja":"無料で試す","ar":"جرّبه مجانًا"},"link":"https://app.abhitek.net/"},
+"index/hero.gambar-1":{"type":"gambar","src":"/assets/produk/helm-cut.webp","alt":{"en":"A white site helmet with a yellow ABHITEK chip","id":"Helm proyek putih dengan chip ABHITEK berwarna kuning","ko":"노란색 ABHITEK 칩이 붙은 흰색 현장 안전모","ja":"黄色い ABHITEK チップが付いた白い現場用ヘルメット","ar":"خوذة موقع بيضاء عليها شريحة ABHITEK صفراء"},"width":1382,"height":929},
+"index/hero.teks-1":{"type":"teks","text":{"en":"Tap here","id":"Tempel di sini","ko":"여기를 탭하세요","ja":"ここをタップ","ar":"المس هنا"}},
+"index/hero.judul-1":{"type":"judul","text":{"en":"Every tool in your inventory recorded, inspected and traceable.","id":"Setiap alat inventarismu tercatat, terperiksa, dan terlacak.","ko":"보유한 모든 장비를 기록하고 점검하며 추적할 수 있습니다.","ja":"保有するすべての用具を記録し、点検し、追跡できます。","ar":"كل أداة في موجوداتك مسجّلة ومفحوصة ويمكن تتبّعها."}},
+"index/hero.paragraf-1":{"type":"paragraf","text":{"en":"Know which tool is fit for use, who holds it and when it is due for inspection. ABHITEK locks one NFC chip to each tool: tap your phone on it and its record opens.","id":"Tahu alat mana yang layak pakai, siapa yang memegangnya, dan kapan harus diperiksa. ABHITEK mengunci satu chip NFC ke tiap alat: tempelkan ponsel, rekamnya langsung terbuka.","ko":"어떤 장비를 사용해도 되는지, 누가 보관하는지, 점검 기한이 언제인지 알 수 있습니다. ABHITEK은 장비마다 NFC 칩 하나를 잠급니다. 휴대폰으로 탭하면 해당 기록이 열립니다.","ja":"どの用具が使用できる状態か、誰が保管しているか、点検期限はいつかがわかります。ABHITEK は用具ごとに NFC チップを1枚ロックします。スマートフォンでタップすると、その記録が開きます。","ar":"اعرف أي أداة صالحة للاستخدام، ومَن صاحب عهدتها، ومتى يحين موعد فحصها. يقفل ABHITEK شريحة NFC واحدة على كل أداة: المسها بهاتفك فيُفتح سجلها."}},
+"situs/tombol.pilot":{"type":"tombol","text":{"en":"Request a Pilot Pack","id":"Minta Paket Pilot","ko":"파일럿 팩 요청","ja":"パイロットパックを依頼","ar":"طلب باقة التجربة الأولية"},"link":"/harga.html#pilot"},
+"index/hero.paragraf-2":{"type":"paragraf","text":{"en":"On a phone the app opens the field view. The desk dashboard is best opened on a computer or laptop.","id":"Di ponsel, aplikasi membuka tampilan lapangan. Dashboard meja kerja paling enak dibuka dari komputer atau laptop.","ko":"휴대폰에서는 앱이 현장 화면으로 열립니다. 데스크 대시보드는 컴퓨터나 노트북에서 여는 것이 가장 좋습니다.","ja":"スマートフォンでは、アプリは現場画面で開きます。デスクのダッシュボードは、パソコンかノートパソコンで開くのが最適です。","ar":"على الهاتف يفتح التطبيق واجهة الميدان. أما لوحة معلومات المكتب فيُفضَّل فتحها على حاسوب مكتبي أو محمول."}},
+"index/hero.tombol-1":{"type":"tombol","text":{"en":"On Android? Download the app","id":"Pakai Android? Unduh aplikasinya","ko":"Android를 쓰시나요? 앱을 다운로드하세요","ja":"Android をお使いですか？アプリをダウンロード","ar":"تستخدم Android؟ نزّل التطبيق"},"link":"https://app.abhitek.net/unduh/android/abhitek.apk"},
+"index/hero.sering-dicari":{"type":"teks","text":{"en":"Often searched","id":"Sering dicari","ko":"자주 찾는 항목","ja":"よく検索される項目","ar":"الأكثر بحثًا"}},
+"index/hero.cari-harness":{"type":"tombol","text":{"en":"Harness","id":"Harness","ko":"하네스","ja":"ハーネス","ar":"حزام أمان"}},
+"index/hero.cari-konektor":{"type":"tombol","text":{"en":"Carabiner","id":"Karabiner","ko":"카라비너","ja":"カラビナ","ar":"كارابينر"}},
+"index/hero.cari-descender":{"type":"tombol","text":{"en":"Descender","id":"Descender","ko":"디센더","ja":"ディッセンダー","ar":"أداة نزول"}},
+"index/hero.cari-tali":{"type":"tombol","text":{"en":"Rope","id":"Tali","ko":"로프","ja":"ロープ","ar":"حبل"}},
+"index/hero.cari-helm":{"type":"tombol","text":{"en":"Helmet","id":"Helm","ko":"헬멧","ja":"ヘルメット","ar":"خوذة"}},
+"index/hero.paragraf-3":{"type":"paragraf","text":{"en":"The record on the phone is a sample, not customer data. The product picture is an illustration.","id":"Rekam di ponsel adalah contoh, bukan data pelanggan. Gambar produk adalah ilustrasi.","ko":"휴대폰에 보이는 기록은 샘플이며 고객 데이터가 아닙니다. 제품 이미지는 예시입니다.","ja":"スマートフォンの記録はサンプルで、顧客のデータではありません。製品の画像はイメージです。","ar":"السجل الظاهر على الهاتف نموذج، وليس بيانات عميل. صورة المنتج توضيحية."}},
+"index/kebutuhan.tombol-1":{"type":"tombol","text":{"en":"Records for safety equipment","id":"Pencatatan untuk alat keselamatan","ko":"안전 장비 기록","ja":"安全用具の記録","ar":"سجلات معدات السلامة"}},
+"index/kebutuhan.tombol-2":{"type":"tombol","text":{"en":"Safety and rope access teams: harnesses, helmets, carabiners, rope.","id":"Tim K3 dan rope access: harness, helm, karabiner, tali.","ko":"안전팀과 로프 액세스팀: 하네스, 헬멧, 카라비너, 로프.","ja":"安全チームとロープアクセスチーム：ハーネス、ヘルメット、カラビナ、ロープ。","ar":"فرق السلامة والوصول بالحبال: أحزمة الأمان والخوذ وحلقات الكارابينر والحبال."}},
+"index/kebutuhan.tombol-3":{"type":"tombol","text":{"en":"Records for office equipment","id":"Pencatatan untuk alat kantor","ko":"사무실 비품 기록","ja":"オフィス備品の記録","ar":"سجلات معدات المكتب"}},
+"index/kebutuhan.tombol-4":{"type":"tombol","text":{"en":"General Affairs teams: laptops, phones, printers, desks and chairs.","id":"Tim General Affairs: laptop, ponsel, printer, meja, dan kursi.","ko":"총무팀: 노트북, 휴대폰, 프린터, 책상, 의자.","ja":"総務チーム：ノートパソコン、スマートフォン、プリンター、机、椅子。","ar":"فرق الشؤون الإدارية: الحواسيب المحمولة والهواتف والطابعات والمكاتب والكراسي."}},
+"index/kebutuhan.teks-1":{"type":"teks","text":{"en":"Inspections on time","id":"Inspeksi tepat waktu","ko":"기한 내 점검","ja":"期限どおりの点検","ar":"فحوصات في موعدها"}},
+"index/kebutuhan.teks-2":{"type":"teks","text":{"en":"Inspections come due by date, and the checklist follows the model.","id":"Inspeksi jatuh tempo menurut tanggal, dan checklist mengikuti modelnya.","ko":"점검 기한은 날짜로 정해지고, 체크리스트는 모델에 따라 정해집니다.","ja":"点検は日付で期限が決まり、チェックリストは型式に合わせて決まります。","ar":"يحين موعد الفحوصات حسب التاريخ، وقائمة التحقق تتبع الطراز."}},
+"index/kebutuhan.teks-3":{"type":"teks","text":{"en":"Damaged tools held back","id":"Alat rusak ditahan","ko":"파손된 장비는 보류","ja":"破損した用具は保留","ar":"حجز الأدوات التالفة"}},
+"index/kebutuhan.teks-4":{"type":"teks","text":{"en":"A damaged tool cannot be handed over until it is repaired.","id":"Alat yang rusak tidak bisa diserahkan sampai selesai diperbaiki.","ko":"파손된 장비는 수리될 때까지 인수인계할 수 없습니다.","ja":"破損した用具は、修理が済むまで引き渡しできません。","ar":"لا يمكن تسليم أداة تالفة حتى يتم إصلاحها."}},
+"index/kebutuhan.teks-5":{"type":"teks","text":{"en":"Two-sided handover","id":"Serah-terima dua sisi","ko":"양측 인수인계","ja":"双方で行う引き渡し","ar":"تسليم من طرفين"}},
+"index/kebutuhan.teks-6":{"type":"teks","text":{"en":"Every handover is confirmed by the person who receives the tool.","id":"Setiap serah-terima dikonfirmasi orang yang menerima alatnya.","ko":"모든 인수인계는 장비를 받는 사람이 확인합니다.","ja":"すべての引き渡しは、用具を受け取る人が確認します。","ar":"كل تسليم يؤكده الشخص الذي يستلم الأداة."}},
+"index/kebutuhan.tombol-5":{"type":"tombol","text":{"en":"How safety equipment inspections work","id":"Cara kerja inspeksi alat keselamatan","ko":"안전 장비 점검 방식","ja":"安全用具の点検の仕組み","ar":"كيف تعمل فحوصات معدات السلامة"},"link":"/inspeksi-apd.html"},
+"index/kebutuhan.paragraf-1":{"type":"paragraf","text":{"en":"Safety and mountaineering brands in the catalogue. Choose a logo to see how many models are recorded.","id":"Merek alat keselamatan dan mountaineering di katalog. Pilih logo untuk melihat jumlah modelnya.","ko":"카탈로그에 있는 안전 및 등산 장비 브랜드입니다. 로고를 선택하면 수록된 모델 수를 볼 수 있습니다.","ja":"カタログにある安全用具・登山用具のブランドです。ロゴを選ぶと、収録されている型式の数がわかります。","ar":"العلامات التجارية للسلامة وتسلق الجبال في الكتالوج. اختر شعارًا لترى عدد الطرازات المسجّلة."}},
+"index/kebutuhan.teks-7":{"type":"teks","text":{"en":"Know who holds what","id":"Tahu siapa memegang apa","ko":"누가 무엇을 보관하는지 파악","ja":"誰が何を保管しているかを把握","ar":"اعرف ما في عهدة كل شخص"}},
+"index/kebutuhan.teks-8":{"type":"teks","text":{"en":"Who holds each laptop and phone, and which room each desk and chair stands in.","id":"Laptop dan ponsel ada di siapa, meja dan kursi ada di ruang mana.","ko":"각 노트북과 휴대폰을 누가 보관하는지, 각 책상과 의자가 어느 방에 있는지 알 수 있습니다.","ja":"各ノートパソコンとスマートフォンを誰が保管しているか、各机と椅子がどの部屋にあるかがわかります。","ar":"مَن صاحب عهدة كل حاسوب محمول وهاتف، وفي أي غرفة يوجد كل مكتب وكرسي."}},
+"index/kebutuhan.teks-9":{"type":"teks","text":{"en":"Joiners, movers, leavers","id":"Karyawan masuk, pindah, keluar","ko":"입사, 이동, 퇴사","ja":"入社、異動、退職","ar":"الملتحقون والمنتقلون والمغادرون"}},
+"index/kebutuhan.teks-10":{"type":"teks","text":{"en":"A handover is recorded when an employee joins, moves or leaves.","id":"Serah-terima tercatat saat karyawan masuk, pindah, atau keluar.","ko":"직원이 입사, 이동 또는 퇴사할 때 인수인계가 기록됩니다.","ja":"従業員の入社、異動、退職のときに、引き渡しが記録されます。","ar":"يُسجَّل التسليم عند التحاق الموظف أو انتقاله أو مغادرته."}},
+"index/kebutuhan.teks-11":{"type":"teks","text":{"en":"Report damage from the phone","id":"Lapor rusak dari ponsel","ko":"휴대폰으로 손상 보고","ja":"スマートフォンから損傷を報告","ar":"الإبلاغ عن التلف من الهاتف"}},
+"index/kebutuhan.teks-12":{"type":"teks","text":{"en":"A broken item is reported from the phone and goes into the repair queue.","id":"Barang yang rusak dilaporkan dari ponsel dan masuk antrean perbaikan.","ko":"고장 난 물품은 휴대폰으로 보고되어 수리 대기열에 들어갑니다.","ja":"壊れた物品はスマートフォンから報告され、修理待ちリストに入ります。","ar":"يُبلَّغ عن العنصر المعطّل من الهاتف، ويدخل قائمة انتظار الإصلاح."}},
+"index/kebutuhan.tombol-6":{"type":"tombol","text":{"en":"How office inventory works","id":"Cara kerja inventaris kantor","ko":"사무실 비품 관리 방식","ja":"オフィス備品管理の仕組み","ar":"كيف يعمل جرد المكتب"},"link":"/inventaris-kantor.html"},
+"index/kebutuhan.paragraf-2":{"type":"paragraf","text":{"en":"Office equipment brands in the catalogue. Choose a logo to see how many models are recorded.","id":"Merek peralatan kantor di katalog. Pilih logo untuk melihat jumlah modelnya.","ko":"카탈로그에 있는 사무실 비품 브랜드입니다. 로고를 선택하면 수록된 모델 수를 볼 수 있습니다.","ja":"カタログにあるオフィス備品のブランドです。ロゴを選ぶと、収録されている型式の数がわかります。","ar":"العلامات التجارية لمعدات المكتب في الكتالوج. اختر شعارًا لترى عدد الطرازات المسجّلة."}},
+"index/kebutuhan.paragraf-3":{"type":"paragraf","text":{"en":"Brand names and logos belong to their owners. They show which makers' models are in the catalogue; ABHITEK is not affiliated with these brands.","id":"Nama dan logo merek adalah milik pemiliknya masing-masing. Logo ini menunjukkan model pabrikan mana yang ada di katalog; ABHITEK tidak berafiliasi dengan merek tersebut.","ko":"브랜드 이름과 로고는 각 소유자의 것입니다. 어느 제조사의 모델이 카탈로그에 있는지 보여 주기 위한 것이며, ABHITEK은 이들 브랜드와 제휴 관계가 없습니다.","ja":"ブランド名とロゴは各所有者のものです。どのメーカーの型式がカタログにあるかを示すもので、ABHITEK はこれらのブランドと提携関係にありません。","ar":"أسماء العلامات التجارية وشعاراتها ملك لأصحابها. وهي تبيّن المصنّعين الذين توجد طرازاتهم في الكتالوج؛ ولا يرتبط ABHITEK بهذه العلامات التجارية."}},
+"index/jenis.judul-1":{"type":"judul","text":{"en":"3,515 models, sorted by type of equipment.","id":"3.515 model, dikelompokkan menurut jenis alat.","ko":"3,515개 모델, 장비 종류별로 분류했습니다.","ja":"3,515モデル。機器の種類ごとに分類しています。","ar":"3,515 موديل، مصنّفة حسب نوع المعدّة."}},
+"index/jenis.foto-konektor":{"type":"gambar","src":"/assets/katalog/5c4c3d0f20.webp","alt":{"en":"Kong Oval Steel Classic Screw Sleeve","id":"Kong Oval Steel Classic Screw Sleeve","ko":"Kong Oval Steel Classic Screw Sleeve","ja":"Kong Oval Steel Classic Screw Sleeve","ar":"Kong Oval Steel Classic Screw Sleeve"},"width":360,"height":360},
+"index/jenis.jenis-konektor":{"type":"tombol","text":{"en":"Carabiners & connectors","id":"Karabiner & konektor","ko":"카라비너 및 커넥터","ja":"カラビナとコネクター","ar":"الكارابينر والموصلات"},"link":"/katalog.html?jenis=konektor"},
+"index/jenis.foto-descender":{"type":"gambar","src":"/assets/katalog/b46abd0166.webp","alt":{"en":"Petzl MAESTRO S","id":"Petzl MAESTRO S","ko":"Petzl MAESTRO S","ja":"Petzl MAESTRO S","ar":"Petzl MAESTRO S"},"width":360,"height":360},
+"index/jenis.jenis-descender":{"type":"tombol","text":{"en":"Descenders & ascenders","id":"Descender & ascender","ko":"디센더 및 어센더","ja":"ディッセンダーとアッセンダー","ar":"أدوات النزول والصعود"},"link":"/katalog.html?jenis=descender"},
+"index/jenis.foto-harness":{"type":"gambar","src":"/assets/katalog/ffbdc4f690.webp","alt":{"en":"Petzl FALCON","id":"Petzl FALCON","ko":"Petzl FALCON","ja":"Petzl FALCON","ar":"Petzl FALCON"},"width":360,"height":360},
+"index/jenis.jenis-harness":{"type":"tombol","text":{"en":"Harnesses","id":"Harness","ko":"하네스","ja":"ハーネス","ar":"أحزمة الأمان"},"link":"/katalog.html?jenis=harness"},
+"index/jenis.foto-pulley":{"type":"gambar","src":"/assets/katalog/ab5ede5514.webp","alt":{"en":"ISC One-Way Locking Double Pulley","id":"ISC One-Way Locking Double Pulley","ko":"ISC One-Way Locking Double Pulley","ja":"ISC One-Way Locking Double Pulley","ar":"ISC One-Way Locking Double Pulley"},"width":360,"height":360},
+"index/jenis.jenis-pulley":{"type":"tombol","text":{"en":"Pulleys","id":"Pulley","ko":"풀리","ja":"プーリー","ar":"البكرات"},"link":"/katalog.html?jenis=pulley"},
+"index/jenis.foto-tali":{"type":"gambar","src":"/assets/katalog/242ff59c00.webp","alt":{"en":"Black Diamond 9.4 Climbing Rope","id":"Black Diamond 9.4 Climbing Rope","ko":"Black Diamond 9.4 Climbing Rope","ja":"Black Diamond 9.4 Climbing Rope","ar":"Black Diamond 9.4 Climbing Rope"},"width":360,"height":360},
+"index/jenis.jenis-tali":{"type":"tombol","text":{"en":"Rope","id":"Tali","ko":"로프","ja":"ロープ","ar":"حبل"},"link":"/katalog.html?jenis=tali"},
+"index/jenis.foto-lanyard":{"type":"gambar","src":"/assets/katalog/23ccc72484.webp","alt":{"en":"Kong Diapason","id":"Kong Diapason","ko":"Kong Diapason","ja":"Kong Diapason","ar":"Kong Diapason"},"width":360,"height":360},
+"index/jenis.jenis-lanyard":{"type":"tombol","text":{"en":"Lanyards","id":"Lanyard","ko":"랜야드","ja":"ランヤード","ar":"الحبال الواصلة"},"link":"/katalog.html?jenis=lanyard"},
+"index/jenis.tombol-1":{"type":"tombol","text":{"en":"See every model in the catalogue","id":"Lihat semua model di katalog","ko":"카탈로그의 모든 모델 보기","ja":"カタログの全型式を見る","ar":"عرض كل الطرازات في الكتالوج"},"link":"/katalog.html"},
+"index/langkah.judul-1":{"type":"judul","text":{"en":"From the first chip to the report, in four steps.","id":"Dari chip pertama sampai laporan, dalam empat langkah.","ko":"첫 칩부터 보고서까지, 4단계로.","ja":"最初のチップからレポートまで、4つのステップで。","ar":"من أول شريحة إلى التقرير، في أربع خطوات."}},
+"index/langkah.paragraf-1":{"type":"paragraf","text":{"en":"Each step is done once and stays on the record of the tool.","id":"Setiap langkah dikerjakan sekali, lalu tersimpan di rekam alatnya.","ko":"각 단계는 한 번만 하면 되고, 장비의 기록에 남습니다.","ja":"各ステップは1回だけ行い、用具の記録に残ります。","ar":"تُنفَّذ كل خطوة مرة واحدة وتبقى في سجل الأداة."}},
+"index/langkah.judul-2":{"type":"judul","text":{"en":"Register","id":"Daftarkan","ko":"등록","ja":"登録","ar":"التسجيل"}},
+"index/langkah.paragraf-2":{"type":"paragraf","text":{"en":"Pick the model from the catalogue. Its specifications fill in.","id":"Pilih model dari katalog. Spesifikasinya terisi sendiri.","ko":"카탈로그에서 모델을 선택합니다. 사양이 채워집니다.","ja":"カタログから型式を選択します。仕様が入力されます。","ar":"اختر الطراز من الكتالوج، فتُملأ مواصفاته."}},
+"index/langkah.judul-3":{"type":"judul","text":{"en":"Lock the chip","id":"Kunci chip","ko":"칩 잠금","ja":"チップをロック","ar":"قفل الشريحة"}},
+"index/langkah.paragraf-3":{"type":"paragraf","text":{"en":"One chip for one tool. One tap opens its record.","id":"Satu chip untuk satu alat. Satu tempelan membuka rekamnya.","ko":"장비 하나에 칩 하나. 한 번 탭하면 기록이 열립니다.","ja":"1つの用具に1枚のチップ。1回のタップで記録が開きます。","ar":"شريحة واحدة لأداة واحدة. لمسة واحدة تفتح سجلها."}},
+"index/langkah.judul-4":{"type":"judul","text":{"en":"Hand over and inspect","id":"Serahkan dan inspeksi","ko":"인수인계 및 점검","ja":"引き渡しと点検","ar":"التسليم والفحص"}},
+"index/langkah.paragraf-4":{"type":"paragraf","text":{"en":"The receiver confirms. The inspector fills the checklist on the phone.","id":"Penerima mengonfirmasi. Inspektur mengisi checklist di ponsel.","ko":"받는 사람이 확인합니다. 점검자는 휴대폰에서 체크리스트를 작성합니다.","ja":"受取人が確認します。点検者はスマートフォンでチェックリストに記入します。","ar":"يؤكد المستلم. ويملأ المفتش قائمة التحقق على الهاتف."}},
+"index/langkah.judul-5":{"type":"judul","text":{"en":"See the report","id":"Lihat laporan","ko":"보고서 보기","ja":"レポートを見る","ar":"عرض التقرير"}},
+"index/langkah.paragraf-5":{"type":"paragraf","text":{"en":"Overdue and damaged tools show at once. Export to Excel.","id":"Yang terlambat atau rusak langsung terlihat. Ekspor ke Excel.","ko":"기한 초과 장비와 파손된 장비가 바로 표시됩니다. Excel로 내보낼 수 있습니다.","ja":"期限超過の用具と破損した用具がすぐに表示されます。Excel にエクスポートできます。","ar":"تظهر الأدوات المتأخرة والتالفة فورًا. تصدير إلى Excel."}},
+"index/rekam.judul":{"type":"judul","text":{"en":"One record per tool, from purchase to disposal.","id":"Satu rekam per alat, dari dibeli sampai dilepas.","ko":"장비마다 기록 하나, 구매부터 폐기까지.","ja":"用具ごとに1つの記録。購入から廃棄まで。","ar":"سجل واحد لكل أداة، من الشراء إلى الاستبعاد."}},
+"index/rekam.paragraf":{"type":"paragraf","text":{"en":"Each event adds one line to the same record. Scroll, or pick a stage.","id":"Setiap kejadian menambah satu baris ke rekam yang sama. Gulir, atau pilih tahapnya.","ko":"이벤트가 있을 때마다 같은 기록에 한 줄이 추가됩니다. 스크롤하거나 단계를 선택하세요.","ja":"出来事のたびに、同じ記録に1行が加わります。スクロールするか、段階を選択してください。","ar":"كل حدث يضيف سطرًا واحدًا إلى السجل نفسه. مرّر الصفحة، أو اختر مرحلة."}},
+"index/rekam.tombol-1":{"type":"tombol","text":{"en":"Buy","id":"Beli","ko":"구매","ja":"購入","ar":"الشراء"}},
+"index/rekam.tombol-2":{"type":"tombol","text":{"en":"Register","id":"Daftar","ko":"등록","ja":"登録","ar":"التسجيل"}},
+"index/rekam.tombol-3":{"type":"tombol","text":{"en":"Lock the chip","id":"Kunci chip","ko":"칩 잠금","ja":"チップをロック","ar":"قفل الشريحة"}},
+"index/rekam.tombol-4":{"type":"tombol","text":{"en":"Hand over","id":"Serah-terima","ko":"인수인계","ja":"引き渡し","ar":"التسليم"}},
+"index/rekam.tombol-5":{"type":"tombol","text":{"en":"Inspect","id":"Inspeksi","ko":"점검","ja":"点検","ar":"الفحص"}},
+"index/rekam.tombol-6":{"type":"tombol","text":{"en":"Maintain","id":"Perawatan","ko":"유지보수","ja":"保守","ar":"الصيانة"}},
+"index/rekam.tombol-7":{"type":"tombol","text":{"en":"Dispose","id":"Lepas","ko":"폐기","ja":"廃棄","ar":"الاستبعاد"}},
+"index/rekam.paragraf-1":{"type":"paragraf","text":{"en":"A sample record. The product picture is an illustration; the phone screens are from the app with sample data.","id":"Contoh rekam. Gambar produk adalah ilustrasi; layar ponsel diambil dari aplikasi dengan data contoh.","ko":"샘플 기록입니다. 제품 이미지는 예시이며, 휴대폰 화면은 샘플 데이터를 넣은 앱의 화면입니다.","ja":"サンプルの記録です。製品の画像はイメージで、スマートフォンの画面はサンプルデータを入れたアプリのものです。","ar":"سجل نموذجي. صورة المنتج توضيحية؛ وشاشات الهاتف من التطبيق ببيانات نموذجية."}},
+"index/tugas.butir-1":{"type":"butir","text":{"en":"Inventory","id":"Inventaris","ko":"물품 대장","ja":"物品台帳","ar":"الموجودات"}},
+"index/tugas.butir-2":{"type":"butir","text":{"en":"Every tool with its code, location and condition.","id":"Setiap alat dengan kode, lokasi, dan kondisinya.","ko":"모든 장비의 코드, 위치, 상태.","ja":"すべての用具のコード、場所、状態。","ar":"كل أداة برمزها وموقعها وحالتها."}},
+"index/tugas.butir-3":{"type":"butir","text":{"en":"Identity","id":"Identitas","ko":"식별","ja":"識別","ar":"الهوية"}},
+"index/tugas.butir-4":{"type":"butir","text":{"en":"A locked chip per tool. No retyped serial numbers.","id":"Satu chip terkunci per alat. Tidak ada nomor seri yang diketik ulang.","ko":"장비마다 잠긴 칩 하나. 일련번호를 다시 입력하지 않습니다.","ja":"用具ごとにロックされたチップが1枚。シリアル番号の打ち直しはありません。","ar":"شريحة مقفلة لكل أداة. بلا إعادة كتابة الأرقام التسلسلية."}},
+"index/tugas.butir-5":{"type":"butir","text":{"en":"Handover","id":"Serah-terima","ko":"인수인계","ja":"引き渡し","ar":"التسليم"}},
+"index/tugas.butir-6":{"type":"butir","text":{"en":"Who holds which tool, confirmed by the receiver.","id":"Siapa memegang alat apa, dikonfirmasi penerimanya.","ko":"누가 어떤 장비를 보관하는지, 받는 사람이 확인합니다.","ja":"誰がどの用具を保管しているかを、受取人が確認します。","ar":"مَن صاحب عهدة كل أداة، بتأكيد المستلم."}},
+"index/tugas.butir-7":{"type":"butir","text":{"en":"Inspection","id":"Inspeksi","ko":"점검","ja":"点検","ar":"الفحص"}},
+"index/tugas.butir-8":{"type":"butir","text":{"en":"Schedules, checklists per model, results on the record.","id":"Jadwal, checklist per model, hasil masuk ke rekam.","ko":"일정, 모델별 체크리스트, 기록에 남는 결과.","ja":"スケジュール、型式ごとのチェックリスト、記録に残る結果。","ar":"جداول، وقوائم تحقق لكل طراز، ونتائج في السجل."}},
+"index/tugas.butir-9":{"type":"butir","text":{"en":"Reports","id":"Laporan","ko":"보고서","ja":"レポート","ar":"التقارير"}},
+"index/tugas.butir-10":{"type":"butir","text":{"en":"What is due, what is damaged, what it costs. Export to Excel.","id":"Yang jatuh tempo, yang rusak, dan biayanya. Ekspor ke Excel.","ko":"기한이 된 것, 파손된 것, 드는 비용을 보여 줍니다. Excel로 내보낼 수 있습니다.","ja":"期限が来たもの、破損したもの、かかる費用がわかります。Excel にエクスポートできます。","ar":"ما المستحق، وما التالف، وكم التكلفة. تصدير إلى Excel."}},
+"situs/penutup.judul":{"type":"judul","text":{"en":"Start free in your browser.","id":"Mulai gratis di browser.","ko":"브라우저에서 무료로 시작하세요.","ja":"ブラウザーで無料で始められます。","ar":"ابدأ مجانًا من متصفحك."}},
+"situs/penutup.paragraf":{"type":"paragraf","text":{"en":"Sign up with your email and use the app free for up to 100 active items. When it fits, start with a Pilot Pack: chips and a reader for your first 50 tools, Rp2,500,000.","id":"Daftar dengan email Anda dan pakai aplikasinya gratis sampai 100 barang aktif. Kalau cocok, mulai dengan Paket Pilot: chip dan reader untuk 50 alat pertama, Rp2,500,000.","ko":"이메일로 가입하면 활성 장비 100개까지 앱을 무료로 쓸 수 있습니다. 잘 맞는다면 파일럿 팩으로 시작하세요. 첫 장비 50개를 위한 칩과 리더기가 Rp2,500,000입니다.","ja":"メールアドレスで登録すると、有効な品目100点までアプリを無料で使えます。合うと感じたら、パイロットパックから始めてください。最初の用具50点分のチップとリーダーで、Rp2,500,000 です。","ar":"سجّل ببريدك الإلكتروني واستخدم التطبيق مجانًا حتى 100 عنصر نشط. إذا ناسبك، فابدأ بباقة التجربة الأولية: شرائح وقارئ لأول 50 أداة لديك، بسعر Rp2,500,000."}},
+"situs/kaki.paragraf-1":{"type":"paragraf","text":{"en":"A digital identity for safety equipment and office inventory: one NFC chip locked to each item.","id":"Identitas digital untuk alat keselamatan dan inventaris kantor: satu chip NFC yang dikunci ke tiap barang.","ko":"안전 장비와 사무실 비품을 위한 디지털 ID: 물품마다 NFC 칩 하나를 잠급니다.","ja":"安全用具とオフィス備品のためのデジタル ID：物品ごとに NFC チップを1枚ロックします。","ar":"هوية رقمية لمعدات السلامة وموجودات المكتب: شريحة NFC واحدة مقفلة على كل عنصر."}},
+"situs/kaki.paragraf-2":{"type":"paragraf","text":{"en":"Product","id":"Produk","ko":"제품","ja":"製品","ar":"المنتج"}},
+"situs/kaki.tombol-1":{"type":"tombol","text":{"en":"Tool Catalogue","id":"Katalog Alat","ko":"장비 카탈로그","ja":"用具カタログ","ar":"كتالوج الأدوات"}},
+"situs/kaki.tombol-2":{"type":"tombol","text":{"en":"The App","id":"Aplikasi","ko":"앱","ja":"アプリ","ar":"التطبيق"}},
+"situs/kaki.tombol-3":{"type":"tombol","text":{"en":"Chips & Pricing","id":"Chip & Harga","ko":"칩 및 가격","ja":"チップと価格","ar":"الشرائح والأسعار"}},
+"situs/kaki.tombol-4":{"type":"tombol","text":{"en":"Pilot Pack","id":"Paket Pilot","ko":"파일럿 팩","ja":"パイロットパック","ar":"باقة التجربة الأولية"}},
+"situs/kaki.tombol-5":{"type":"tombol","text":{"en":"Try it free","id":"Coba gratis","ko":"무료로 써 보기","ja":"無料で試す","ar":"جرّبه مجانًا"}},
+"situs/kaki.paragraf-3":{"type":"paragraf","text":{"en":"Solutions","id":"Solusi","ko":"솔루션","ja":"ソリューション","ar":"الحلول"}},
+"situs/kaki.ke-inspeksi-apd":{"type":"tombol","text":{"en":"PPE Inspections","id":"Inspeksi APD","ko":"보호구 점검","ja":"保護具の点検","ar":"فحوصات معدات الوقاية الشخصية"}},
+"situs/kaki.ke-inventaris-kantor":{"type":"tombol","text":{"en":"Office Inventory","id":"Inventaris Kantor","ko":"사무실 비품 관리","ja":"オフィス備品管理","ar":"جرد المكتب"}},
+"situs/kaki.paragraf-4":{"type":"paragraf","text":{"en":"Guides","id":"Panduan","ko":"가이드","ja":"ガイド","ar":"الأدلة"}},
+"situs/kaki.ke-nfc-vs-qr-barcode":{"type":"tombol","text":{"en":"NFC, QR or Barcode","id":"NFC, QR, atau Barcode","ko":"NFC, QR 또는 바코드","ja":"NFC、QR、バーコード","ar":"NFC أم QR أم الباركود"}},
+"situs/kaki.ke-faq":{"type":"tombol","text":{"en":"FAQ","id":"Pertanyaan Umum","ko":"자주 묻는 질문","ja":"よくある質問","ar":"الأسئلة الشائعة"}},
+"situs/kaki.ke-istilah":{"type":"tombol","text":{"en":"Glossary","id":"Istilah","ko":"용어집","ja":"用語集","ar":"مسرد المصطلحات"}},
+"situs/kaki.ke-pembaruan":{"type":"tombol","text":{"en":"Updates","id":"Pembaruan","ko":"업데이트","ja":"更新情報","ar":"التحديثات"}},
+"situs/kaki.paragraf-5":{"type":"paragraf","text":{"en":"Contact","id":"Kontak","ko":"문의","ja":"お問い合わせ","ar":"التواصل"}},
+"situs/kaki.tombol-6":{"type":"tombol","text":{"en":"Ask for a quote","id":"Minta penawaran","ko":"견적 요청","ja":"見積もりを依頼","ar":"طلب عرض سعر"}},
+"situs/kaki.teks-1":{"type":"teks","text":{"en":"Brand names and logos belong to their owners.","id":"Nama dan logo merek adalah milik pemiliknya masing-masing.","ko":"브랜드 이름과 로고는 각 소유자의 것입니다.","ja":"ブランド名とロゴは各所有者のものです。","ar":"أسماء العلامات التجارية وشعاراتها ملك لأصحابها."}},
+"situs/kaki.tombol-7":{"type":"tombol","text":{"en":"Back to top","id":"Kembali ke atas","ko":"맨 위로","ja":"ページの先頭へ","ar":"العودة إلى الأعلى"}},
+"situs/tombol.coba-keterangan":{"type":"tombol","text":{"en":"in your browser","id":"di browser","ko":"브라우저에서 실행","ja":"ブラウザーで動作","ar":"في متصفحك"}},
+"katalog/meta.judul":{"type":"teks","text":{"en":"Catalogue of 3,515 Safety and Office Equipment Models | ABHITEK","id":"Katalog 3.515 Model Alat Keselamatan dan Alat Kantor | ABHITEK","ko":"안전 장비 및 사무실 비품 모델 3,515개 카탈로그 | ABHITEK","ja":"安全用具とオフィス備品3,515型式のカタログ | ABHITEK","ar":"كتالوج 3,515 من طرازات معدات السلامة والمكتب | ABHITEK"}},
+"katalog/pembuka.judul-1":{"type":"judul","text":{"en":"Tool Catalogue","id":"Katalog Alat","ko":"장비 카탈로그","ja":"用具カタログ","ar":"كتالوج الأدوات"}},
+"katalog/pembuka.paragraf-1":{"type":"paragraf","text":{"en":"3,515 models from 36 brands, ready to pick when you register a tool.","id":"3.515 model dari 36 merek, siap dipilih saat Anda mendaftarkan alat.","ko":"36개 브랜드의 모델 3,515개. 장비를 등록할 때 바로 선택할 수 있습니다.","ja":"36ブランドの3,515型式。用具の登録時にすぐ選べます。","ar":"3,515 من الطرازات من 36 علامة تجارية، جاهزة للاختيار عند تسجيل أداة."}},
+"katalog/pembuka.teks-1":{"type":"teks","text":{"en":"models","id":"model","ko":"모델","ja":"型式","ar":"طراز"}},
+"katalog/pembuka.teks-2":{"type":"teks","text":{"en":"brands","id":"merek","ko":"브랜드","ja":"ブランド","ar":"علامة تجارية"}},
+"katalog/pencarian.tombol-1":{"type":"tombol","text":{"en":"Safety equipment","id":"Alat keselamatan","ko":"안전 장비","ja":"安全用具","ar":"معدات السلامة"}},
+"katalog/pencarian.tombol-2":{"type":"tombol","text":{"en":"Harnesses, helmets, connectors, rope and rescue kit.","id":"Harness, helm, konektor, tali, dan alat rescue.","ko":"하네스, 헬멧, 커넥터, 로프, 구조 장비.","ja":"ハーネス、ヘルメット、コネクター、ロープ、レスキュー用具。","ar":"أحزمة الأمان والخوذ والموصلات والحبال ومعدات الإنقاذ."}},
+"katalog/pencarian.tombol-3":{"type":"tombol","text":{"en":"Office equipment","id":"Alat kantor","ko":"사무실 비품","ja":"オフィス備品","ar":"معدات المكتب"}},
+"katalog/pencarian.tombol-4":{"type":"tombol","text":{"en":"Laptops, phones, printers, desks and chairs.","id":"Laptop, ponsel, printer, meja, dan kursi.","ko":"노트북, 휴대폰, 프린터, 책상, 의자.","ja":"ノートパソコン、スマートフォン、プリンター、机、椅子。","ar":"الحواسيب المحمولة والهواتف والطابعات والمكاتب والكراسي."}},
+"katalog/pencarian.tombol-5":{"type":"tombol","text":{"en":"Show more","id":"Tampilkan lagi","ko":"더 보기","ja":"もっと見る","ar":"عرض المزيد"}},
+"katalog/katalog.judul-1":{"type":"judul","text":{"en":"The main catalogue fills the spec for you.","id":"Katalog utama mengisi spesifikasinya untuk Anda.","ko":"중앙 카탈로그가 사양을 대신 채워 줍니다.","ja":"中央カタログが、仕様を代わりに入力します。","ar":"الكتالوج الرئيسي يملأ المواصفات عنك."}},
+"katalog/katalog.paragraf-1":{"type":"paragraf","text":{"en":"We collected 3,515 models from the public pages of 36 makers and sorted them by type of equipment. Pick a type and a model, and the brand, model and standard go into the form. A model that is missing can be added by you.","id":"Kami mengumpulkan 3.515 model dari halaman publik 36 pabrikan dan mengelompokkannya menurut jenis alat. Pilih jenis dan modelnya, lalu merek, model, dan standar masuk ke formulir. Model yang belum ada bisa Anda tambahkan sendiri.","ko":"36개 제조사의 공개 페이지에서 모델 3,515개를 모아 장비 종류별로 분류했습니다. 종류와 모델을 고르면 브랜드, 모델, 표준이 양식에 들어갑니다. 없는 모델은 직접 추가할 수 있습니다.","ja":"36社のメーカーの公開ページから3,515モデルを集め、機器の種類ごとに分類しました。種類とモデルを選ぶと、ブランド、モデル、規格がフォームに入ります。ないモデルは自分で追加できます。","ar":"جمعنا 3,515 موديل من الصفحات العامة لـ 36 مصنّعًا وصنّفناها حسب نوع المعدّة. اختر النوع والموديل، فتدخل العلامة والموديل والمعيار في النموذج. الموديل غير الموجود يمكنك إضافته بنفسك."}},
+"katalog/katalog.paragraf-2":{"type":"paragraf","text":{"en":"1. Pick a type and a model","id":"1. Pilih jenis dan model","ko":"1. 종류와 모델 선택","ja":"1. 種類と型式を選択","ar":"1. اختر نوعًا وطرازًا"}},
+"katalog/katalog.paragraf-3":{"type":"paragraf","text":{"en":"Not in the catalogue? Enter it by hand, and it stays in the catalogue of your organisation.","id":"Tidak ada di katalog? Isi manual, lalu model itu tersimpan di katalog organisasi Anda.","ko":"카탈로그에 없습니까? 직접 입력하면 조직의 카탈로그에 남습니다.","ja":"カタログにありませんか？手入力すれば、組織のカタログに残ります。","ar":"غير موجود في الكتالوج؟ أدخله يدويًا، وسيبقى في كتالوج مؤسستك."}},
+"katalog/katalog.paragraf-4":{"type":"paragraf","text":{"en":"2. The form is filled","id":"2. Formulir terisi","ko":"2. 양식이 채워집니다","ja":"2. フォームに入力されます","ar":"2. يُملأ النموذج"}},
+"katalog/katalog.butir-1":{"type":"butir","text":{"en":"Brand","id":"Merek","ko":"브랜드","ja":"ブランド","ar":"العلامة التجارية"}},
+"katalog/katalog.butir-2":{"type":"butir","text":{"en":"Standard (a suggestion)","id":"Standar (saran)","ko":"규격(제안)","ja":"規格（候補）","ar":"المعيار (اقتراح)"}},
+"katalog/katalog.butir-3":{"type":"butir","text":{"en":"Item code","id":"Kode barang","ko":"물품 코드","ja":"物品コード","ar":"رمز العنصر"}},
+"katalog/katalog.paragraf-5":{"type":"paragraf","text":{"en":"Every field stays editable. The standard is the one for this type of equipment; check it against the label on your unit.","id":"Semua kolom tetap bisa diubah. Standar adalah standar untuk jenis alat itu; cocokkan dengan label pada unit Anda.","ko":"모든 필드는 계속 편집할 수 있습니다. 규격은 이 종류의 장비에 해당하는 것입니다. 보유한 물품의 라벨과 대조하세요.","ja":"すべての項目は、引き続き編集できます。規格はこの種類の用具に対するものです。お手持ちの物品のラベルと照合してください。","ar":"يبقى كل حقل قابلًا للتعديل. المعيار هو المعيار الخاص بهذا النوع من المعدات؛ طابقه مع الملصق الموجود على القطعة التي لديك."}},
+"katalog/katalog.paragraf-6":{"type":"paragraf","text":{"en":"Brands in the catalogue. Choose a logo to see how many of its models are recorded.","id":"Merek di katalog. Pilih logo untuk melihat berapa modelnya yang sudah tercatat.","ko":"카탈로그에 있는 브랜드입니다. 로고를 선택하면 해당 브랜드의 수록 모델 수를 볼 수 있습니다.","ja":"カタログにあるブランドです。ロゴを選ぶと、そのブランドの収録型式数がわかります。","ar":"العلامات التجارية في الكتالوج. اختر شعارًا لترى عدد طرازاته المسجّلة."}},
+"katalog/katalog.paragraf-7":{"type":"paragraf","text":{"en":"Brand names and logos belong to their owners. They show which makers' models are in the catalogue; ABHITEK is not affiliated with these brands.","id":"Nama dan logo merek adalah milik pemiliknya masing-masing. Logo ini menunjukkan model pabrikan mana yang ada di katalog; ABHITEK tidak berafiliasi dengan merek tersebut.","ko":"브랜드 이름과 로고는 각 소유자의 것입니다. 어느 제조사의 모델이 카탈로그에 있는지 보여 주기 위한 것이며, ABHITEK은 이들 브랜드와 제휴 관계가 없습니다.","ja":"ブランド名とロゴは各所有者のものです。どのメーカーの型式がカタログにあるかを示すもので、ABHITEK はこれらのブランドと提携関係にありません。","ar":"أسماء العلامات التجارية وشعاراتها ملك لأصحابها. وهي تبيّن المصنّعين الذين توجد طرازاتهم في الكتالوج؛ ولا يرتبط ABHITEK بهذه العلامات التجارية."}},
+"katalog/asal-data.teks-1":{"type":"teks","text":{"en":"Where the data comes from","id":"Asal datanya","ko":"데이터 출처","ja":"データの出典","ar":"من أين تأتي البيانات"}},
+"katalog/asal-data.butir-1":{"type":"butir","text":{"en":"Source","id":"Sumber","ko":"출처","ja":"出典","ar":"المصدر"}},
+"katalog/asal-data.butir-2":{"type":"butir","text":{"en":"Public pages of the makers' own sites","id":"Halaman publik situs pabrikan","ko":"제조사 자체 사이트의 공개 페이지","ja":"メーカー自身のサイトの公開ページ","ar":"الصفحات العامة في مواقع المصنّعين أنفسهم"}},
+"katalog/asal-data.butir-3":{"type":"butir","text":{"en":"What is kept","id":"Yang disimpan","ko":"보관하는 내용","ja":"保存する内容","ar":"ما يُحفظ"}},
+"katalog/asal-data.butir-4":{"type":"butir","text":{"en":"The description as text and a link to the picture","id":"Teks deskripsi dan tautan ke gambarnya","ko":"텍스트로 된 설명과 사진 링크","ja":"テキストの説明と、画像へのリンク","ar":"الوصف نصًّا، ورابط إلى الصورة"}},
+"katalog/asal-data.butir-5":{"type":"butir","text":{"en":"Standard","id":"Standar","ko":"규격","ja":"規格","ar":"المعيار"}},
+"katalog/asal-data.butir-6":{"type":"butir","text":{"en":"The one for that type of equipment","id":"Standar untuk jenis alat itu","ko":"해당 장비 종류의 규격","ja":"その種類の用具に対する規格","ar":"المعيار الخاص بذلك النوع من المعدات"}},
+"katalog/asal-data.paragraf-1":{"type":"paragraf","text":{"en":"A catalogue match says the model is recorded. It does not say that your unit passed a test or is a factory original.","id":"Kecocokan dengan katalog berarti modelnya tercatat. Itu bukan pernyataan bahwa unit Anda lulus uji atau asli dari pabrik.","ko":"카탈로그와 일치한다는 것은 해당 모델이 수록되어 있다는 뜻입니다. 보유한 물품이 시험을 통과했다거나 공장 정품이라는 뜻은 아닙니다.","ja":"カタログと一致するというのは、その型式が収録されているという意味です。お手持ちの物品が試験に合格したことや、工場出荷時の純正品であることを示すものではありません。","ar":"وجود تطابق في الكتالوج يعني أن الطراز مسجّل. ولا يعني أن قطعتك اجتازت اختبارًا أو أنها أصلية من المصنع."}},
+"katalog/asal-data.teks-2":{"type":"teks","text":{"en":"When a model is missing","id":"Kalau modelnya belum ada","ko":"모델이 없을 때","ja":"型式がないとき","ar":"عند عدم وجود الطراز"}},
+"katalog/asal-data.butir-7":{"type":"butir","text":{"en":"Enter it by hand","id":"Isi manual","ko":"직접 입력","ja":"手入力","ar":"أدخله يدويًا"}},
+"katalog/asal-data.butir-8":{"type":"butir","text":{"en":"Every field can be typed","id":"Semua kolom bisa diketik","ko":"모든 필드를 입력할 수 있습니다","ja":"すべての項目を入力できます","ar":"يمكن كتابة كل حقل"}},
+"katalog/asal-data.butir-9":{"type":"butir","text":{"en":"Your own catalogue","id":"Katalog organisasi","ko":"조직 카탈로그","ja":"組織カタログ","ar":"كتالوجك الخاص"}},
+"katalog/asal-data.butir-10":{"type":"butir","text":{"en":"The model stays for the next item","id":"Model tersimpan untuk barang berikutnya","ko":"모델은 다음 물품을 위해 남습니다","ja":"型式は次の物品のために残ります","ar":"يبقى الطراز للعنصر التالي"}},
+"katalog/asal-data.butir-11":{"type":"butir","text":{"en":"The main catalogue","id":"Katalog utama","ko":"중앙 카탈로그","ja":"中央カタログ","ar":"الكتالوج الرئيسي"}},
+"katalog/asal-data.butir-12":{"type":"butir","text":{"en":"Read-only for organisations","id":"Hanya-baca bagi organisasi","ko":"조직은 읽기 전용","ja":"組織は読み取り専用","ar":"للقراءة فقط للمؤسسات"}},
+"aplikasi/meta.judul":{"type":"teks","text":{"en":"Equipment Management App: Web and Phone | ABHITEK","id":"Aplikasi Manajemen Alat: Web dan Ponsel | ABHITEK","ko":"장비 관리 앱: 웹과 휴대폰 | ABHITEK","ja":"用具管理アプリ：ウェブとスマートフォン | ABHITEK","ar":"تطبيق إدارة المعدات: الويب والهاتف | ABHITEK"}},
+"aplikasi/pembuka.judul-1":{"type":"judul","text":{"en":"The App","id":"Aplikasi","ko":"앱","ja":"アプリ","ar":"التطبيق"}},
+"aplikasi/pembuka.paragraf-1":{"type":"paragraf","text":{"en":"The web app for admins and HSE managers. The phone app for inspectors and technicians.","id":"Web untuk admin dan manajer HSE. Ponsel untuk inspektur dan teknisi.","ko":"관리자와 HSE 관리자를 위한 웹 앱. 점검자와 기술자를 위한 휴대폰 앱.","ja":"管理者と HSE マネージャーにはウェブアプリ。点検者と技術者にはスマートフォンアプリ。","ar":"تطبيق الويب للمسؤولين ومديري HSE. وتطبيق الهاتف للمفتشين والفنيين."}},
+"aplikasi/pembuka.gambar-1":{"type":"gambar","src":"/assets/app/hp-beranda.webp","width":804,"height":1630},
+"aplikasi/aplikasi.judul-1":{"type":"judul","text":{"en":"A desk in the office, a phone in the field.","id":"Meja kerja di kantor, ponsel di lapangan.","ko":"사무실에는 데스크, 현장에는 휴대폰.","ja":"オフィスにはデスク、現場にはスマートフォン。","ar":"حاسوب في المكتب، وهاتف في الميدان."}},
+"aplikasi/aplikasi.paragraf-1":{"type":"paragraf","text":{"en":"The web app is for admins and HSE managers. The phone app is for inspectors and technicians. Without a signal, field notes are kept on the phone first and sent when the connection returns.","id":"Aplikasi web untuk admin dan manajer HSE. Aplikasi ponsel untuk inspektur dan teknisi. Saat tanpa sinyal, catatan lapangan tersimpan dulu di ponsel dan terkirim ketika tersambung lagi.","ko":"웹 앱은 관리자와 HSE 관리자를 위한 것입니다. 휴대폰 앱은 점검자와 기술자를 위한 것입니다. 신호가 없으면 현장 기록은 먼저 휴대폰에 저장되었다가 연결이 돌아오면 전송됩니다.","ja":"ウェブアプリは管理者と HSE マネージャー向けです。スマートフォンアプリは点検者と技術者向けです。電波がないとき、現場の記録はまずスマートフォンに保存され、接続が戻ると送信されます。","ar":"تطبيق الويب للمسؤولين ومديري HSE. وتطبيق الهاتف للمفتشين والفنيين. بدون إشارة، تُحفظ ملاحظات الميدان على الهاتف أولًا ثم تُرسل عند عودة الاتصال."}},
+"aplikasi/aplikasi.layar-1":{"type":"gambar","src":"/assets/app/galeri.webp","alt":{"en":"Daftar barang dalam tampilan galeri","id":"Daftar barang dalam tampilan galeri","ko":"Daftar barang dalam tampilan galeri","ja":"Daftar barang dalam tampilan galeri","ar":"Daftar barang dalam tampilan galeri"},"width":1520,"height":1080},
+"aplikasi/aplikasi.tombol-1":{"type":"tombol","text":{"en":"Item gallery","id":"Galeri barang","ko":"물품 갤러리","ja":"物品ギャラリー","ar":"معرض العناصر"}},
+"aplikasi/aplikasi.layar-2":{"type":"gambar","src":"/assets/app/inspeksi.webp"},
+"aplikasi/aplikasi.tombol-2":{"type":"tombol","text":{"en":"Inspection schedule","id":"Jadwal inspeksi","ko":"점검 일정","ja":"点検スケジュール","ar":"جدول الفحص"}},
+"aplikasi/aplikasi.gambar-1":{"type":"gambar","src":"/assets/app/hp-rekam.webp","alt":{"en":"The record of a harness in the phone app","id":"Rekam sebuah harness di aplikasi ponsel","ko":"휴대폰 앱의 하네스 기록","ja":"スマートフォンアプリでのハーネスの記録","ar":"سجل حزام أمان في تطبيق الهاتف"},"width":804,"height":1630},
+"aplikasi/aplikasi.teks-1":{"type":"teks","text":{"en":"Real screens of the ABHITEK app with sample data: the item gallery on the desk, and the record of a harness on the phone.","id":"Layar asli aplikasi ABHITEK dengan data contoh: galeri barang di meja kerja, dan rekam sebuah harness di ponsel.","ko":"샘플 데이터가 들어 있는 ABHITEK 앱의 실제 화면입니다. 데스크의 물품 갤러리와 휴대폰의 하네스 기록입니다.","ja":"サンプルデータを入れた ABHITEK アプリの実際の画面です。デスクの物品ギャラリーと、スマートフォンでのハーネスの記録です。","ar":"شاشات حقيقية من تطبيق ABHITEK ببيانات نموذجية: معرض العناصر على المكتب، وسجل حزام أمان على الهاتف."}},
+"aplikasi/aplikasi.tombol-3":{"type":"tombol","text":{"en":"Open the demo","id":"Buka demo","ko":"데모 열기","ja":"デモを開く","ar":"فتح النسخة التجريبية"},"link":"https://app.abhitek.co/"},
+"aplikasi/ringkasan.teks-1":{"type":"teks","text":{"en":"On the desk","id":"Di meja kerja","ko":"데스크에서","ja":"デスクで","ar":"على المكتب"}},
+"aplikasi/ringkasan.butir-1":{"type":"butir","text":{"en":"Roles","id":"Peran","ko":"역할","ja":"ロール","ar":"الأدوار"}},
+"aplikasi/ringkasan.butir-2":{"type":"butir","text":{"en":"6 roles, from Super Admin to Technician","id":"6 peran, dari Super Admin sampai Teknisi","ko":"최고 관리자부터 기술자까지 6개 역할","ja":"スーパー管理者から技術者まで、6つのロール","ar":"6 أدوار، من المسؤول الأعلى إلى الفني"}},
+"aplikasi/ringkasan.butir-3":{"type":"butir","text":{"en":"Sign-in","id":"Masuk","ko":"로그인","ja":"ログイン","ar":"تسجيل الدخول"}},
+"aplikasi/ringkasan.butir-4":{"type":"butir","text":{"en":"Password, 2-step code, passkey","id":"Kata sandi, kode 2 langkah, passkey","ko":"비밀번호, 2단계 인증 코드, 패스키","ja":"パスワード、2段階認証コード、パスキー","ar":"كلمة المرور، رمز التحقق بخطوتين، مفتاح المرور"}},
+"aplikasi/ringkasan.butir-5":{"type":"butir","text":{"en":"Languages","id":"Bahasa","ko":"언어","ja":"言語","ar":"اللغات"}},
+"aplikasi/ringkasan.butir-6":{"type":"butir","text":{"en":"Indonesian, English, Chinese, Japanese, Korean, Arabic","id":"Indonesia, Inggris, Mandarin, Jepang, Korea, Arab","ko":"인도네시아어, 영어, 중국어, 일본어, 한국어, 아랍어","ja":"インドネシア語、英語、中国語、日本語、韓国語、アラビア語","ar":"الإندونيسية، الإنجليزية، الصينية، اليابانية، الكورية، العربية"}},
+"aplikasi/ringkasan.butir-7":{"type":"butir","text":{"en":"Reports","id":"Laporan","ko":"보고서","ja":"レポート","ar":"التقارير"}},
+"aplikasi/ringkasan.butir-8":{"type":"butir","text":{"en":"Export to Excel","id":"Ekspor ke Excel","ko":"Excel로 내보내기","ja":"Excel にエクスポート","ar":"التصدير إلى Excel"}},
+"aplikasi/ringkasan.teks-2":{"type":"teks","text":{"en":"In the field","id":"Di lapangan","ko":"현장에서","ja":"現場で","ar":"في الميدان"}},
+"aplikasi/ringkasan.butir-9":{"type":"butir","text":{"en":"Open a record","id":"Membuka rekam","ko":"기록 열기","ja":"記録を開く","ar":"فتح سجل"}},
+"aplikasi/ringkasan.butir-10":{"type":"butir","text":{"en":"Tap the phone on the chip","id":"Tempelkan ponsel ke chip","ko":"휴대폰으로 칩을 탭","ja":"スマートフォンでチップをタップ","ar":"المس الشريحة بالهاتف"}},
+"aplikasi/ringkasan.butir-11":{"type":"butir","text":{"en":"Inspection","id":"Inspeksi","ko":"점검","ja":"点検","ar":"الفحص"}},
+"aplikasi/ringkasan.butir-12":{"type":"butir","text":{"en":"A checklist for that model","id":"Checklist untuk model itu","ko":"해당 모델의 체크리스트","ja":"その型式のチェックリスト","ar":"قائمة تحقق لذلك الطراز"}},
+"aplikasi/ringkasan.butir-13":{"type":"butir","text":{"en":"Handover","id":"Serah-terima","ko":"인수인계","ja":"引き渡し","ar":"التسليم"}},
+"aplikasi/ringkasan.butir-14":{"type":"butir","text":{"en":"The receiver confirms by tap or code","id":"Penerima mengonfirmasi dengan tempel atau kode","ko":"받는 사람이 탭 또는 코드로 확인","ja":"受取人がタップまたはコードで確認","ar":"يؤكد المستلم باللمس أو بالرمز"}},
+"aplikasi/ringkasan.butir-15":{"type":"butir","text":{"en":"Without a signal","id":"Tanpa sinyal","ko":"신호가 없을 때","ja":"電波がないとき","ar":"بدون إشارة"}},
+"aplikasi/ringkasan.butir-16":{"type":"butir","text":{"en":"Notes are kept, then sent","id":"Catatan tersimpan, lalu terkirim","ko":"기록을 저장했다가 전송","ja":"記録を保存し、後で送信","ar":"تُحفظ الملاحظات ثم تُرسل"}},
+"harga/meta.judul":{"type":"teks","text":{"en":"ABHITEK Pricing, NFC Chips and Pilot Pack | ABHITEK","id":"Harga ABHITEK, Chip NFC, dan Paket Pilot | ABHITEK","ko":"ABHITEK 가격, NFC 칩 및 파일럿 팩 | ABHITEK","ja":"ABHITEK の価格、NFC チップ、パイロットパック | ABHITEK","ar":"أسعار ABHITEK وشرائح NFC وباقة التجربة الأولية | ABHITEK"}},
+"harga/pembuka.judul-1":{"type":"judul","text":{"en":"Chips & Pricing","id":"Chip & Harga","ko":"칩 및 가격","ja":"チップと価格","ar":"الشرائح والأسعار"}},
+"harga/pembuka.paragraf-1":{"type":"paragraf","text":{"en":"No subscription fee. Start free, then pay for chips and quota by the number of items.","id":"Tanpa biaya langganan. Mulai gratis, lalu bayar chip dan kuota sesuai jumlah barang.","ko":"구독료가 없습니다. 무료로 시작하고, 이후 물품 수에 따라 칩과 할당량 비용을 지불합니다.","ja":"サブスクリプション料金はありません。無料で始めて、その後は物品の数に応じてチップと上限数の代金を支払います。","ar":"بلا رسوم اشتراك. ابدأ مجانًا، ثم ادفع مقابل الشرائح والحصة حسب عدد العناصر."}},
+"situs/harga.kuota-organisasi":{"type":"angka","text":{"*":"100"}},
+"harga/pembuka.teks-1":{"type":"teks","text":{"en":"free items per organisation","id":"barang gratis per organisasi","ko":"조직당 무료 물품","ja":"組織ごとの無料物品","ar":"عنصر مجاني لكل مؤسسة"}},
+"harga/harga.judul-1":{"type":"judul","text":{"en":"Free to start. You pay when you have more items.","id":"Gratis untuk mulai. Bayar saat barangnya bertambah.","ko":"시작은 무료입니다. 물품이 더 많아지면 비용을 지불합니다.","ja":"無料で始められます。物品が増えたときに支払います。","ar":"البداية مجانية. تدفع عندما تزيد عناصرك."}},
+"harga/harga.paragraf-1":{"type":"paragraf","text":{"en":"There is no subscription fee. Every account starts with free items. You pay for chips and readers, and for extra quota only when you pass the free limit.","id":"Tidak ada biaya langganan. Setiap akun mulai dengan kuota barang gratis. Anda membayar chip dan reader, lalu kuota tambahan hanya kalau melewati batas gratis.","ko":"구독료가 없습니다. 모든 계정은 무료 물품으로 시작합니다. 칩과 리더기 비용을 지불합니다. 추가 할당량 비용은 무료 한도를 넘을 때만 지불합니다.","ja":"サブスクリプション料金はありません。すべてのアカウントは無料の物品から始まります。支払うのはチップとリーダーの代金です。追加の上限数の代金は、無料の上限を超えたときだけ支払います。","ar":"لا توجد رسوم اشتراك. يبدأ كل حساب بعناصر مجانية. تدفع مقابل الشرائح والقارئات، ومقابل الحصة الإضافية فقط عندما تتجاوز الحد المجاني."}},
+"harga/harga.judul-2":{"type":"judul","text":{"en":"Personal","id":"Perorangan","ko":"개인","ja":"個人","ar":"شخصي"}},
+"harga/harga.paragraf-2":{"type":"paragraf","text":{"en":"For one person with their own gear.","id":"Untuk satu orang dengan alat milik sendiri.","ko":"자신의 장비를 가진 개인용.","ja":"自分の用具を持つ個人向け。","ar":"لشخص واحد لديه معداته الخاصة."}},
+"situs/harga.kuota-perorangan":{"type":"angka","text":{"*":"75"}},
+"harga/harga.teks-1":{"type":"teks","text":{"en":"free items","id":"barang gratis","ko":"무료 물품","ja":"無料物品","ar":"عنصر مجاني"}},
+"harga/harga.paragraf-3":{"type":"paragraf","text":{"en":"The quota that comes with the account. No subscription fee.","id":"Kuota bawaan akun. Tanpa biaya langganan.","ko":"계정에 포함된 할당량입니다. 구독료가 없습니다.","ja":"アカウントに付いている上限数です。サブスクリプション料金はありません。","ar":"الحصة التي تأتي مع الحساب. بلا رسوم اشتراك."}},
+"harga/harga.teks-2":{"type":"teks","text":{"en":"A personal space in the phone app","id":"Ruang pribadi di aplikasi ponsel","ko":"휴대폰 앱의 개인 공간","ja":"スマートフォンアプリの個人スペース","ar":"مساحة شخصية في تطبيق الهاتف"}},
+"harga/harga.teks-3":{"type":"teks","text":{"en":"Tap the chip and the record of the tool opens","id":"Tempel chip, rekam alat langsung terbuka","ko":"칩을 탭하면 장비 기록이 열립니다","ja":"チップをタップすると用具の記録が開きます","ar":"المس الشريحة فيُفتح سجل الأداة"}},
+"harga/harga.teks-4":{"type":"teks","text":{"en":"Can be invited to an organisation, and the personal space stays","id":"Bisa diundang ke organisasi, dan ruang pribadi tetap ada","ko":"조직에 초대받을 수 있으며, 개인 공간은 그대로 남습니다","ja":"組織に招待されることもでき、個人スペースは残ります","ar":"يمكن دعوتك إلى مؤسسة، وتبقى المساحة الشخصية"}},
+"harga/harga.teks-5":{"type":"teks","text":{"en":"Extra quota when you have more than 75 tools","id":"Kuota tambahan kalau alat lebih dari 75","ko":"장비가 75개를 넘으면 추가 할당량","ja":"用具が75点を超えたら追加の上限数","ar":"حصة إضافية عندما يكون لديك أكثر من 75 أداة"}},
+"harga/harga.tombol-1":{"type":"tombol","text":{"en":"See extra quota prices","id":"Lihat harga kuota tambahan","ko":"추가 할당량 가격 보기","ja":"追加の上限数の価格を見る","ar":"عرض أسعار الحصة الإضافية"}},
+"harga/harga.judul-3":{"type":"judul","text":{"en":"Organisation","id":"Organisasi","ko":"조직","ja":"組織","ar":"المؤسسة"}},
+"harga/harga.paragraf-4":{"type":"paragraf","text":{"en":"For teams: contractors, safety teams, rope access and General Affairs.","id":"Untuk tim: kontraktor, tim K3, rope access, dan General Affairs.","ko":"팀용: 시공사, 안전팀, 로프 액세스, 총무.","ja":"チーム向け：請負業者、安全チーム、ロープアクセス、総務。","ar":"للفرق: المقاولون وفرق السلامة والوصول بالحبال والشؤون الإدارية."}},
+"harga/harga.teks-6":{"type":"teks","text":{"en":"free items","id":"barang gratis","ko":"무료 물품","ja":"無料物品","ar":"عنصر مجاني"}},
+"harga/harga.paragraf-5":{"type":"paragraf","text":{"en":"The quota that comes with the account. No subscription fee.","id":"Kuota bawaan akun. Tanpa biaya langganan.","ko":"계정에 포함된 할당량입니다. 구독료가 없습니다.","ja":"アカウントに付いている上限数です。サブスクリプション料金はありません。","ar":"الحصة التي تأتي مع الحساب. بلا رسوم اشتراك."}},
+"harga/harga.teks-7":{"type":"teks","text":{"en":"A web dashboard for admins, a phone app for the field team","id":"Dashboard web untuk admin, aplikasi ponsel untuk tim lapangan","ko":"관리자용 웹 대시보드, 현장 팀용 휴대폰 앱","ja":"管理者にはウェブのダッシュボード、現場チームにはスマートフォンアプリ","ar":"لوحة معلومات ويب للمسؤولين، وتطبيق هاتف لفريق الميدان"}},
+"harga/harga.teks-8":{"type":"teks","text":{"en":"Six roles, each with its own access","id":"Enam peran dengan hak akses masing-masing","ko":"6개 역할, 역할마다 다른 접근 권한","ja":"6つのロール、それぞれに専用のアクセス権","ar":"ستة أدوار، لكل منها صلاحياته"}},
+"harga/harga.teks-9":{"type":"teks","text":{"en":"Deleting an item needs approval in two levels","id":"Menghapus barang perlu persetujuan dua tingkat","ko":"물품 삭제에는 2단계 승인이 필요합니다","ja":"物品の削除には2段階の承認が必要です","ar":"حذف عنصر يحتاج إلى موافقة على مستويين"}},
+"harga/harga.teks-10":{"type":"teks","text":{"en":"The audit trail is kept at least 5 years","id":"Jejak audit disimpan minimal 5 tahun","ko":"감사 기록은 최소 5년간 보관됩니다","ja":"監査ログは5年以上保管されます","ar":"يُحفظ سجل التدقيق 5 سنوات على الأقل"}},
+"harga/harga.teks-11":{"type":"teks","text":{"en":"Records can be exported to Excel","id":"Catatan bisa diekspor ke Excel","ko":"기록을 Excel로 내보낼 수 있습니다","ja":"記録を Excel にエクスポートできます","ar":"يمكن تصدير السجلات إلى Excel"}},
+"harga/harga.tombol-2":{"type":"tombol","text":{"en":"See extra quota prices","id":"Lihat harga kuota tambahan","ko":"추가 할당량 가격 보기","ja":"追加の上限数の価格を見る","ar":"عرض أسعار الحصة الإضافية"}},
+"harga/harga.judul-4":{"type":"judul","text":{"en":"Business","id":"Bisnis","ko":"비즈니스","ja":"ビジネス","ar":"الأعمال"}},
+"harga/harga.paragraf-6":{"type":"paragraf","text":{"en":"For companies with hundreds or thousands of items.","id":"Untuk perusahaan dengan ratusan sampai ribuan barang.","ko":"물품이 수백, 수천 개인 회사용.","ja":"数百、数千の物品を持つ企業向け。","ar":"للشركات التي لديها مئات أو آلاف العناصر."}},
+"harga/harga.harga-1":{"type":"harga","text":{"*":"Rp1,150"}},
+"harga/harga.teks-12":{"type":"teks","text":{"en":"per item, 6-month pack","id":"per barang, paket 6 bulan","ko":"물품당, 6개월 팩","ja":"物品1件あたり、6か月パック","ar":"لكل عنصر، باقة 6 أشهر"}},
+"harga/harga.paragraf-7":{"type":"paragraf","text":{"en":"The price for 1,000 items and more. Below that, Rp1,400 to Rp2,000.","id":"Harga untuk 1.000 barang ke atas. Di bawah itu Rp1,400 sampai Rp2,000.","ko":"물품 1,000개 이상일 때의 가격입니다. 그 미만은 Rp1,400에서 Rp2,000입니다.","ja":"物品1,000件以上の価格です。それ未満は Rp1,400 から Rp2,000 です。","ar":"السعر عند 1,000 عنصر فأكثر. دون ذلك، من Rp1,400 إلى Rp2,000."}},
+"harga/harga.teks-13":{"type":"teks","text":{"en":"Everything in Organisation, on the same account","id":"Semua yang ada di Organisasi, dengan akun yang sama","ko":"‘조직’의 모든 기능을 같은 계정에서","ja":"「組織」のすべてを、同じアカウントで","ar":"كل ما في «المؤسسة»، على الحساب نفسه"}},
+"harga/harga.teks-14":{"type":"teks","text":{"en":"The price per item drops at 200, 500 and 1,000 items","id":"Harga per barang turun di 200, 500, dan 1.000 barang","ko":"물품당 가격은 200개, 500개, 1,000개에서 내려갑니다","ja":"物品1件あたりの価格は、200件、500件、1,000件で下がります","ar":"ينخفض سعر العنصر عند 200 و500 و1,000 عنصر"}},
+"harga/harga.teks-15":{"type":"teks","text":{"en":"An ABHITEK technician fits the chips at your location","id":"Teknisi ABHITEK memasang chip di lokasi Anda","ko":"ABHITEK 기술자가 고객의 위치에서 칩을 부착합니다","ja":"ABHITEK の技術者が、お客様の場所でチップを取り付けます","ar":"يركّب فني من ABHITEK الشرائح في موقعك"}},
+"harga/harga.teks-16":{"type":"teks","text":{"en":"Buy through a quote; a tax invoice on request","id":"Pembelian lewat penawaran, faktur pajak atas permintaan","ko":"견적으로 구매, 세금계산서는 요청 시 발행","ja":"見積もりで購入。税務請求書はご依頼に応じて発行","ar":"الشراء عبر عرض سعر؛ وفاتورة ضريبية عند الطلب"}},
+"harga/harga.tombol-3":{"type":"tombol","text":{"en":"Ask for a quote","id":"Minta penawaran","ko":"견적 요청","ja":"見積もりを依頼","ar":"طلب عرض سعر"},"link":"/harga.html#pilot"},
+"harga/harga.tombol-4":{"type":"tombol","text":{"en":"See the full price table","id":"Lihat tabel harga lengkap","ko":"전체 가격표 보기","ja":"価格表をすべて見る","ar":"عرض جدول الأسعار الكامل"}},
+"harga/chip.judul-1":{"type":"judul","text":{"en":"A chip for metal, fabric, rope and helmets.","id":"Chip untuk logam, kain, tali, dan helm.","ko":"금속, 직물, 로프, 헬멧용 칩.","ja":"金属、布、ロープ、ヘルメット用のチップ。","ar":"شريحة للمعادن والأقمشة والحبال والخوذ."}},
+"harga/chip.paragraf-1":{"type":"paragraf","text":{"en":"Choose a chip by the surface of the tool. The price is per chip.","id":"Pilih chip menurut permukaan alat. Harga berlaku per chip.","ko":"장비의 표면에 맞춰 칩을 선택하세요. 가격은 칩 1개당 가격입니다.","ja":"用具の表面に合わせてチップを選択してください。価格はチップ1個あたりです。","ar":"اختر الشريحة حسب سطح الأداة. السعر لكل شريحة."}},
+"harga/chip.gambar-1":{"type":"gambar","src":"/assets/produk/stk-std.webp","alt":{"en":"An NFC sticker on a rope descender","id":"Stiker NFC pada alat penurun tali","ko":"로프 하강기에 붙인 NFC 스티커","ja":"ロープ下降器に貼ったNFCステッカー","ar":"ملصق NFC على جهاز نزول بالحبل"},"width":800,"height":800},
+"harga/chip.gambar-2":{"type":"gambar","src":"/assets/produk/stk-std-pakai.webp","alt":{"en":"A descender with an NFC sticker, fitted to a rope","id":"Alat penurun bertempel stiker NFC terpasang pada tali","ko":"NFC 스티커를 붙인 하강기를 로프에 건 모습","ja":"NFCステッカーを貼った下降器をロープに取り付けた様子","ar":"جهاز نزول عليه ملصق NFC مركّب على حبل"},"width":800,"height":800},
+"harga/chip.judul-2":{"type":"judul","text":{"en":"Standard NFC Sticker","id":"Stiker NFC Standar","ko":"표준 NFC 스티커","ja":"標準 NFC ステッカー","ar":"ملصق NFC قياسي"}},
+"harga/chip.paragraf-2":{"type":"paragraf","text":{"en":"Helmets and flat, non-metal surfaces","id":"Helm dan permukaan rata bukan logam","ko":"헬멧 및 평평한 비금속 표면","ja":"ヘルメットと、平らな非金属の面","ar":"الخوذ والأسطح المستوية غير المعدنية"}},
+"harga/chip.harga-1":{"type":"harga","text":{"*":"Rp25,000"}},
+"harga/chip.lihat-detail":{"type":"tombol","text":{"en":"See details","id":"Lihat detail","ko":"자세히 보기","ja":"詳細を見る","ar":"عرض التفاصيل"}},
+"harga/chip.butir-1":{"type":"butir","text":{"en":"Size","id":"Ukuran","ko":"크기","ja":"サイズ","ar":"المقاس"}},
+"harga/chip.gambar-3":{"type":"gambar","src":"/assets/produk/stk-lgm.webp","alt":{"en":"An on-metal sticker on a fire extinguisher","id":"Stiker anti-logam pada tabung APAR","ko":"소화기에 붙인 금속용 스티커","ja":"消火器に貼った金属対応ステッカー","ar":"ملصق مضاد للمعادن على طفاية حريق"},"width":800,"height":800},
+"harga/chip.gambar-4":{"type":"gambar","src":"/assets/produk/stk-lgm-pakai.webp","alt":{"en":"A phone held to the on-metal sticker on a fire extinguisher","id":"Ponsel ditempelkan ke stiker anti-logam pada tabung APAR","ko":"소화기의 금속용 스티커에 휴대폰을 댄 모습","ja":"消火器の金属対応ステッカーにスマートフォンをかざす様子","ar":"هاتف مقرَّب من ملصق المعادن على طفاية حريق"},"width":800,"height":800},
+"harga/chip.judul-3":{"type":"judul","text":{"en":"On-Metal Sticker","id":"Stiker Anti-Logam","ko":"금속 대응 스티커","ja":"金属対応ステッカー","ar":"ملصق مضاد للمعادن"}},
+"harga/chip.paragraf-3":{"type":"paragraf","text":{"en":"Extinguishers and metal bodies","id":"APAR dan badan logam","ko":"소화기 및 금속 본체","ja":"消火器と金属の本体","ar":"طفايات الحريق والأجسام المعدنية"}},
+"harga/chip.harga-2":{"type":"harga","text":{"*":"Rp30,000"}},
+"harga/chip.butir-2":{"type":"butir","text":{"en":"Size","id":"Ukuran","ko":"크기","ja":"サイズ","ar":"المقاس"}},
+"harga/chip.gambar-5":{"type":"gambar","src":"/assets/produk/lbl-tali.webp","alt":{"en":"An NFC rope label","id":"Label tali NFC","ko":"NFC 로프 라벨","ja":"NFC ロープラベル","ar":"ملصق NFC للحبال"},"width":800,"height":800},
+"harga/chip.gambar-6":{"type":"gambar","src":"/assets/produk/lbl-tali-pakai.webp","alt":{"en":"An NFC label fitted to a rope","id":"Label NFC terpasang pada tali","ko":"로프에 단 NFC 라벨","ja":"ロープに付けた NFC ラベル","ar":"ملصق NFC مثبت على حبل"},"width":800,"height":800},
+"harga/chip.judul-4":{"type":"judul","text":{"en":"Rope Label","id":"Label Tali","ko":"로프 라벨","ja":"ロープ用ラベル","ar":"بطاقة تعريف للحبال"}},
+"harga/chip.paragraf-4":{"type":"paragraf","text":{"en":"Rope, webbing and slings","id":"Tali, webbing, dan sling","ko":"로프, 웨빙, 슬링","ja":"ロープ、ウェビング、スリング","ar":"الحبال والأشرطة المنسوجة وحمّالات الرفع"}},
+"harga/chip.harga-3":{"type":"harga","text":{"*":"Rp20,000"}},
+"harga/chip.butir-3":{"type":"butir","text":{"en":"Size","id":"Ukuran","ko":"크기","ja":"サイズ","ar":"المقاس"}},
+"harga/chip.gambar-7":{"type":"gambar","src":"/assets/produk/tag-krb.webp","alt":{"en":"A chip on a carabiner","id":"Chip pada karabiner","ko":"카라비너에 단 칩","ja":"カラビナに付けたチップ","ar":"شريحة على كارابينر"},"width":800,"height":800},
+"harga/chip.gambar-8":{"type":"gambar","src":"/assets/produk/tag-krb-pakai.webp","alt":{"en":"A phone held to the carabiner chip opens the record of the item","id":"Ponsel ditempelkan ke chip karabiner dan membuka rekam barang","ko":"카라비너 칩에 휴대폰을 대면 물품 기록이 열립니다","ja":"カラビナのチップにスマートフォンをかざすと、物品の記録が開きます","ar":"تقريب الهاتف من شريحة الكارابينر يفتح سجل العنصر"},"width":800,"height":800},
+"harga/chip.judul-5":{"type":"judul","text":{"en":"Carabiner & Metal Chip","id":"Chip Karabiner & Logam","ko":"카라비너 및 금속용 칩","ja":"カラビナ・金属用チップ","ar":"شريحة للكارابينر والمعادن"}},
+"harga/chip.paragraf-5":{"type":"paragraf","text":{"en":"Carabiners and connectors","id":"Karabiner dan konektor","ko":"카라비너 및 커넥터","ja":"カラビナとコネクター","ar":"حلقات الكارابينر والموصلات"}},
+"harga/chip.harga-4":{"type":"harga","text":{"*":"Rp35,000"}},
+"harga/chip.butir-4":{"type":"butir","text":{"en":"Size","id":"Ukuran","ko":"크기","ja":"サイズ","ar":"المقاس"}},
+"harga/chip.gambar-9":{"type":"gambar","src":"/assets/produk/tag-zip.webp","alt":{"en":"A cable-tie chip","id":"Chip kabel tis","ko":"케이블 타이 칩","ja":"結束バンド型チップ","ar":"شريحة برباط بلاستيكي"},"width":800,"height":800},
+"harga/chip.gambar-10":{"type":"gambar","src":"/assets/produk/tag-zip-pakai.webp","alt":{"en":"A cable-tie chip fitted to a harness","id":"Chip kabel tis terpasang pada harness","ko":"하네스에 단 케이블 타이 칩","ja":"ハーネスに付けた結束バンド型チップ","ar":"شريحة برباط بلاستيكي مثبتة على حزام الأمان"},"width":800,"height":800},
+"harga/chip.judul-6":{"type":"judul","text":{"en":"Cable-Tie Chip","id":"Chip Kabel Tis","ko":"케이블 타이 칩","ja":"結束バンド式チップ","ar":"شريحة بأربطة الكابلات"}},
+"harga/chip.paragraf-6":{"type":"paragraf","text":{"en":"Wire slings and tools with no flat surface","id":"Sling kawat dan alat tanpa permukaan rata","ko":"와이어 슬링 및 평평한 면이 없는 장비","ja":"ワイヤースリングと、平らな面のない用具","ar":"حمّالات الرفع السلكية والأدوات التي ليس لها سطح مستوٍ"}},
+"harga/chip.harga-5":{"type":"harga","text":{"*":"Rp20,000"}},
+"harga/chip.butir-5":{"type":"butir","text":{"en":"Size","id":"Ukuran","ko":"크기","ja":"サイズ","ar":"المقاس"}},
+"harga/chip.butir-6":{"type":"butir","text":{"en":"2.5 × 250 mm","id":"2,5 × 250 mm","ko":"2.5 × 250 mm","ja":"2.5 × 250 mm","ar":"2.5 × 250 مم"}},
+"harga/chip.gambar-11":{"type":"gambar","src":"/assets/produk/rdr-usb.webp","alt":{"en":"An NFC reader for a laptop","id":"Reader NFC untuk laptop","ko":"노트북용 NFC 리더기","ja":"ノートPC用 NFC リーダー","ar":"قارئ NFC للحاسوب المحمول"},"width":800,"height":800},
+"harga/chip.judul-7":{"type":"judul","text":{"en":"Laptop NFC Reader","id":"Reader NFC Laptop","ko":"노트북용 NFC 리더기","ja":"ノートPC用 NFC リーダー","ar":"قارئ NFC للحاسوب المحمول"}},
+"harga/chip.paragraf-7":{"type":"paragraf","text":{"en":"Registers many items from a desk","id":"Mendaftarkan banyak barang dari meja","ko":"책상에서 많은 물품을 등록","ja":"机で多くの物品を登録","ar":"يسجّل عناصر كثيرة من المكتب"}},
+"harga/chip.harga-6":{"type":"harga","text":{"*":"Rp1,000,000"}},
+"harga/chip.butir-7":{"type":"butir","text":{"en":"Size","id":"Ukuran","ko":"크기","ja":"サイズ","ar":"المقاس"}},
+"harga/chip.paragraf-8":{"type":"paragraf","text":{"en":"A typical size for a USB NFC reader (for example the ACR122U). The unit you receive may differ slightly.","id":"Ukuran umum reader NFC USB (contoh ACR122U). Unit yang Anda terima bisa sedikit berbeda.","ko":"USB NFC 리더의 일반적인 크기입니다(예: ACR122U). 받으시는 제품은 조금 다를 수 있습니다.","ja":"USB NFCリーダーの一般的なサイズです（例：ACR122U）。お届けする製品は多少異なる場合があります。","ar":"مقاس شائع لقارئ NFC بمنفذ USB (مثل ACR122U). قد يختلف الجهاز الذي تستلمه قليلًا."}},
+"harga/chip.teks-1":{"type":"teks","text":{"en":"Chips are single-use: once locked, a chip cannot be removed, reused or returned. A damaged chip is replaced with a new one, and the old UID goes on the block list.","id":"Chip sekali pakai: setelah dikunci, chip tidak bisa dilepas, dipakai ulang, atau dikembalikan. Chip yang rusak diganti dengan chip baru, dan UID lama masuk daftar hitam.","ko":"칩은 일회용입니다. 한 번 잠그면 칩을 떼어 내거나 다시 사용하거나 반품할 수 없습니다. 파손된 칩은 새 칩으로 교체하며, 이전 UID는 차단 목록에 들어갑니다.","ja":"チップは1回限りです。ロックしたチップは、取り外し、再利用、返品ができません。破損したチップは新しいものに交換し、古い UID はブロックリストに入ります。","ar":"الشرائح للاستخدام مرة واحدة: بعد قفل الشريحة لا يمكن إزالتها أو إعادة استخدامها أو إرجاعها. تُستبدل الشريحة التالفة بشريحة جديدة، ويُضاف معرّف UID القديم إلى قائمة الحظر."}},
+"harga/chip.teks-2":{"type":"teks","text":{"en":"An ABHITEK technician can fit the chips at your location: Rp10,000 per item, minimum Rp2,000,000 per visit.","id":"Teknisi ABHITEK bisa memasang chip di lokasi Anda: Rp10,000 per barang, minimal Rp2,000,000 per kunjungan.","ko":"ABHITEK 기술자가 고객의 위치에서 칩을 부착할 수 있습니다. 물품당 Rp10,000, 방문 1회당 최소 Rp2,000,000입니다.","ja":"ABHITEK の技術者が、お客様の場所でチップを取り付けることもできます。物品1件あたり Rp10,000、1回の訪問につき最低 Rp2,000,000 です。","ar":"يمكن أن يركّب فني من ABHITEK الشرائح في موقعك: Rp10,000 لكل عنصر، بحد أدنى Rp2,000,000 لكل زيارة."}},
+"harga/chip.gambar-12":{"type":"gambar","src":"/assets/produk/pkt-pilot-50.webp","alt":{"en":"The Pilot Pack: chips, labels and a laptop NFC reader","id":"Isi Paket Pilot: chip, label, dan reader NFC laptop","ko":"파일럿 팩: 칩, 라벨, 노트북용 NFC 리더기","ja":"パイロットパック：チップ、ラベル、ノートPC用 NFC リーダー","ar":"باقة التجربة الأولية: شرائح وبطاقات تعريف وقارئ NFC للحاسوب المحمول"},"width":800,"height":800},
+"harga/chip.judul-8":{"type":"judul","text":{"en":"Pilot Pack","id":"Paket Pilot","ko":"파일럿 팩","ja":"パイロットパック","ar":"باقة التجربة الأولية"}},
+"harga/chip.paragraf-9":{"type":"paragraf","text":{"en":"A mix of chips for your first 50 tools. The free items of your account still apply.","id":"Campuran chip untuk 50 alat pertama Anda. Kuota gratis akun Anda tetap berlaku.","ko":"첫 장비 50개를 위한 여러 종류의 칩 구성입니다. 계정의 무료 물품은 그대로 적용됩니다.","ja":"最初の用具50点に使える、各種チップの組み合わせです。アカウントの無料の物品はそのまま使えます。","ar":"تشكيلة شرائح لأول 50 أداة لديك. وتبقى العناصر المجانية في حسابك سارية."}},
+"harga/chip.teks-3":{"type":"teks","text":{"en":"25 on-metal stickers","id":"25 stiker anti-logam","ko":"금속 대응 스티커 25개","ja":"金属対応ステッカー25枚","ar":"25 ملصقًا مضادًا للمعادن"}},
+"harga/chip.teks-4":{"type":"teks","text":{"en":"15 rope labels","id":"15 label tali","ko":"로프 라벨 15개","ja":"ロープ用ラベル15個","ar":"15 بطاقة تعريف للحبال"}},
+"harga/chip.teks-5":{"type":"teks","text":{"en":"10 carabiner chips","id":"10 chip karabiner","ko":"카라비너 칩 10개","ja":"カラビナ用チップ10個","ar":"10 شرائح كارابينر"}},
+"harga/chip.teks-6":{"type":"teks","text":{"en":"1 laptop NFC reader and a fitting guide","id":"1 reader NFC laptop dan panduan pasang","ko":"노트북용 NFC 리더기 1개와 부착 안내서","ja":"ノートPC用 NFC リーダー1台と取り付けガイド","ar":"قارئ NFC للحاسوب المحمول واحد ودليل التركيب"}},
+"situs/harga.paket-pilot":{"type":"harga","text":{"*":"Rp2,500,000"}},
+"harga/chip.tombol-1":{"type":"tombol","text":{"en":"Request a Pilot Pack","id":"Minta Paket Pilot","ko":"파일럿 팩 요청","ja":"パイロットパックを依頼","ar":"طلب باقة التجربة الأولية"},"link":"/harga.html#pilot"},
+"harga/kuota.judul-1":{"type":"judul","text":{"en":"Extra quota","id":"Kuota tambahan","ko":"추가 할당량","ja":"追加の上限数","ar":"الحصة الإضافية"}},
+"harga/kuota.paragraf-1":{"type":"paragraf","text":{"en":"The price of one item for the whole pack. A pack adds to your free items, is bought once, and starts at 50 items.","id":"Harga satu barang untuk seluruh masa paket. Paket menambah kuota gratis Anda, dibeli sekali, dan mulai dari 50 barang.","ko":"팩 전체 기간에 대한 물품 1개의 가격입니다. 팩은 무료 물품에 더해지고, 한 번만 구매하며, 물품 50개부터 시작합니다.","ja":"パックの全期間に対する、物品1件の価格です。パックは無料の物品に加算され、購入は1回で、物品50件から始まります。","ar":"سعر العنصر الواحد عن مدة الباقة كلها. تُضاف الباقة إلى عناصرك المجانية، وتُشترى مرة واحدة، وتبدأ من 50 عنصرًا."}},
+"harga/kuota.teks-1":{"type":"teks","text":{"en":"Number of items","id":"Jumlah barang","ko":"물품 수","ja":"物品の数","ar":"عدد العناصر"}},
+"harga/kuota.teks-2":{"type":"teks","text":{"en":"6-month pack","id":"Paket 6 bulan","ko":"6개월 팩","ja":"6か月パック","ar":"باقة 6 أشهر"}},
+"harga/kuota.teks-3":{"type":"teks","text":{"en":"12-month pack","id":"Paket 12 bulan","ko":"12개월 팩","ja":"12か月パック","ar":"باقة 12 شهرًا"}},
+"harga/kuota.teks-4":{"type":"teks","text":{"en":"24-month pack","id":"Paket 24 bulan","ko":"24개월 팩","ja":"24か月パック","ar":"باقة 24 شهرًا"}},
+"harga/kuota.teks-5":{"type":"teks","text":{"en":"50 to 199","id":"50 sampai 199","ko":"50~199","ja":"50〜199","ar":"50 إلى 199"}},
+"harga/kuota.harga-1":{"type":"harga","text":{"*":"Rp2,000"}},
+"harga/kuota.harga-2":{"type":"harga","text":{"*":"Rp3,400"}},
+"harga/kuota.harga-3":{"type":"harga","text":{"*":"Rp5,600"}},
+"harga/kuota.teks-6":{"type":"teks","text":{"en":"200 to 499","id":"200 sampai 499","ko":"200~499","ja":"200〜499","ar":"200 إلى 499"}},
+"harga/kuota.harga-4":{"type":"harga","text":{"*":"Rp1,700"}},
+"harga/kuota.harga-5":{"type":"harga","text":{"*":"Rp2,800"}},
+"harga/kuota.harga-6":{"type":"harga","text":{"*":"Rp4,600"}},
+"harga/kuota.teks-7":{"type":"teks","text":{"en":"500 to 999","id":"500 sampai 999","ko":"500~999","ja":"500〜999","ar":"500 إلى 999"}},
+"harga/kuota.harga-7":{"type":"harga","text":{"*":"Rp1,400"}},
+"harga/kuota.harga-8":{"type":"harga","text":{"*":"Rp2,300"}},
+"harga/kuota.harga-9":{"type":"harga","text":{"*":"Rp3,800"}},
+"harga/kuota.teks-8":{"type":"teks","text":{"en":"1,000 and more","id":"1.000 ke atas","ko":"1,000 이상","ja":"1,000以上","ar":"1,000 فأكثر"}},
+"harga/kuota.harga-10":{"type":"harga","text":{"*":"Rp1,150"}},
+"harga/kuota.harga-11":{"type":"harga","text":{"*":"Rp1,900"}},
+"harga/kuota.harga-12":{"type":"harga","text":{"*":"Rp3,000"}},
+"harga/kuota.paragraf-2":{"type":"paragraf","text":{"en":"Example: 200 items for 12 months is 200 × Rp2,800 = Rp560,000. The pack does not renew by itself. When it ends, your data stays and only adding new items is held back.","id":"Contoh: 200 barang selama 12 bulan adalah 200 × Rp2,800 = Rp560,000. Paket tidak diperpanjang otomatis. Saat masanya habis, data Anda tetap ada dan hanya penambahan barang baru yang tertahan.","ko":"예: 물품 200개를 12개월 동안 쓰면 200 × Rp2,800 = Rp560,000입니다. 팩은 자동으로 갱신되지 않습니다. 팩이 끝나면 데이터는 그대로 남고 새 물품 추가만 제한됩니다.","ja":"例：物品200件を12か月の場合、200 × Rp2,800 = Rp560,000 です。パックは自動では更新されません。パックが終わってもデータは残り、制限されるのは新しい物品の追加だけです。","ar":"مثال: 200 عنصر لمدة 12 شهرًا تساوي 200 × Rp2,800 = Rp560,000. لا تتجدد الباقة تلقائيًا. عند انتهائها تبقى بياناتك، ولا يُمنع إلا إضافة عناصر جديدة."}},
+"harga/tanya.judul-1":{"type":"judul","text":{"en":"Questions we hear often.","id":"Pertanyaan yang sering muncul.","ko":"자주 받는 질문.","ja":"よくいただく質問。","ar":"أسئلة نسمعها كثيرًا."}},
+"situs/tanya.langganan":{"type":"butir","text":{"en":"Is there a subscription fee?","id":"Apakah ada biaya langganan?","ko":"구독료가 있습니까?","ja":"サブスクリプション料金はありますか？","ar":"هل توجد رسوم اشتراك؟"}},
+"situs/tanya.langganan-jawaban":{"type":"paragraf","text":{"en":"No. The app is free up to 100 items per organisation and 75 items for a personal account. You pay for chips and readers, and for extra quota only when you have more items.","id":"Tidak ada. Aplikasi gratis sampai 100 barang per organisasi dan 75 barang untuk akun perorangan. Anda membayar chip dan reader, lalu kuota tambahan hanya kalau barangnya lebih banyak.","ko":"아니요. 앱은 조직당 물품 100개, 개인 계정은 물품 75개까지 무료입니다. 칩과 리더기 비용을 지불합니다. 추가 할당량 비용은 물품이 더 많을 때만 지불합니다.","ja":"いいえ。アプリは、1組織あたり物品100件まで、個人アカウントは物品75件まで無料です。支払うのはチップとリーダーの代金です。追加の上限数の代金は、物品がそれより多いときだけ支払います。","ar":"لا. التطبيق مجاني حتى 100 عنصر لكل مؤسسة و75 عنصرًا للحساب الشخصي. تدفع مقابل الشرائح والقارئات، ومقابل الحصة الإضافية فقط عندما تزيد عناصرك."}},
+"situs/tanya.kuota":{"type":"butir","text":{"en":"What happens when an extra quota pack ends?","id":"Apa yang terjadi saat paket kuota tambahan habis?","ko":"추가 할당량 팩이 끝나면 어떻게 됩니까?","ja":"上限追加パックが終わるとどうなりますか？","ar":"ماذا يحدث عند انتهاء باقة الحصة الإضافية؟"}},
+"situs/tanya.kuota-jawaban":{"type":"paragraf","text":{"en":"Your data stays. The limit returns to the free quota, so only adding new items is held back until you buy a pack again. History, reports and export stay open.","id":"Data Anda tetap ada. Batasnya kembali ke kuota gratis, jadi hanya penambahan barang baru yang tertahan sampai Anda membeli paket lagi. Riwayat, laporan, dan ekspor tetap terbuka.","ko":"데이터는 그대로 남습니다. 한도가 무료 할당량으로 돌아가므로, 팩을 다시 구매할 때까지 새 물품 추가만 제한됩니다. 이력, 보고서, 내보내기는 계속 사용할 수 있습니다.","ja":"データは残ります。上限が無料枠に戻るため、もう一度パックを購入するまで、新しい物品の追加だけが制限されます。履歴、レポート、エクスポートは引き続き使えます。","ar":"تبقى بياناتك. يعود الحد إلى الحصة المجانية، فلا يُمنع إلا إضافة عناصر جديدة حتى تشتري باقة من جديد. ويبقى السجل والتقارير والتصدير متاحة."}},
+"situs/tanya.pindah":{"type":"butir","text":{"en":"Can a chip be moved to another tool?","id":"Bisakah chip dipindah ke alat lain?","ko":"칩을 다른 장비로 옮길 수 있습니까?","ja":"チップを別の用具に移せますか？","ar":"هل يمكن نقل الشريحة إلى أداة أخرى؟"}},
+"situs/tanya.pindah-jawaban":{"type":"paragraf","text":{"en":"No. A chip is locked to one tool for good. A damaged chip is replaced with a new one, the reason is recorded, and the number of the old chip goes on the block list.","id":"Tidak. Chip dikunci ke satu alat untuk seterusnya. Chip yang rusak diganti dengan yang baru, alasannya dicatat, dan nomor chip lama masuk daftar blokir.","ko":"아니요. 칩은 장비 하나에 영구적으로 잠깁니다. 파손된 칩은 새 칩으로 교체하고, 사유를 기록하며, 이전 칩의 번호는 차단 목록에 들어갑니다.","ja":"いいえ。チップは1つの用具に永久にロックされます。破損したチップは新しいものに交換し、理由を記録します。古いチップの番号はブロックリストに入ります。","ar":"لا. تُقفل الشريحة على أداة واحدة نهائيًا. تُستبدل الشريحة التالفة بشريحة جديدة، ويُسجَّل السبب، ويُضاف رقم الشريحة القديمة إلى قائمة الحظر."}},
+"situs/tanya.data":{"type":"butir","text":{"en":"Who can see our data?","id":"Siapa yang bisa melihat data kami?","ko":"누가 우리 데이터를 볼 수 있습니까?","ja":"誰が私たちのデータを見られますか？","ar":"من يستطيع رؤية بياناتنا؟"}},
+"situs/tanya.data-jawaban":{"type":"paragraf","text":{"en":"Only the people in your organisation, by their role. The ABHITEK platform admin sees account data and your chip orders, not your items, inspections or reports.","id":"Hanya orang di organisasi Anda, menurut perannya. Admin platform ABHITEK melihat data akun dan pesanan chip Anda, bukan barang, inspeksi, atau laporan Anda.","ko":"조직의 구성원만 각자의 역할에 따라 볼 수 있습니다. ABHITEK 플랫폼 관리자는 계정 데이터와 칩 주문을 보며, 물품, 점검, 보고서는 보지 않습니다.","ja":"組織のメンバーだけが、それぞれのロールに応じて見られます。ABHITEK のプラットフォーム管理者が見るのは、アカウントのデータとチップの注文です。物品、点検、レポートは見ません。","ar":"الأشخاص في مؤسستك فقط، كل حسب دوره. يرى مسؤول منصة ABHITEK بيانات الحساب وطلبات الشرائح الخاصة بك، ولا يرى عناصرك أو فحوصاتك أو تقاريرك."}},
+"situs/tanya.pasang":{"type":"butir","text":{"en":"Do we have to fit the chips ourselves?","id":"Apakah chip harus kami pasang sendiri?","ko":"칩을 직접 부착해야 합니까?","ja":"チップは自分たちで取り付ける必要がありますか？","ar":"هل علينا تركيب الشرائح بأنفسنا؟"}},
+"situs/tanya.pasang-jawaban":{"type":"paragraf","text":{"en":"You can, with the fitting guide in the Pilot Pack. Or an ABHITEK technician fits them at your location for Rp10,000 per item, with a minimum of Rp2,000,000 per visit.","id":"Boleh, dengan panduan pasang di Paket Pilot. Atau teknisi ABHITEK memasangnya di lokasi Anda dengan biaya Rp10,000 per barang, minimal Rp2,000,000 per kunjungan.","ko":"파일럿 팩에 들어 있는 부착 안내서를 보고 직접 부착할 수 있습니다. 또는 ABHITEK 기술자가 고객의 위치에서 부착합니다. 물품당 Rp10,000이며, 방문 1회당 최소 Rp2,000,000입니다.","ja":"パイロットパックの取り付けガイドを使って、自分たちで取り付けられます。または、ABHITEK の技術者がお客様の場所で取り付けます。物品1件あたり Rp10,000 で、1回の訪問につき最低 Rp2,000,000 です。","ar":"يمكنك ذلك، بالاستعانة بدليل التركيب في باقة التجربة الأولية. أو يركّبها فني من ABHITEK في موقعك مقابل Rp10,000 لكل عنصر، بحد أدنى Rp2,000,000 لكل زيارة."}},
+"harga/tanya.tombol-1":{"type":"tombol","text":{"en":"All questions and answers","id":"Semua pertanyaan dan jawaban","ko":"모든 질문과 답변","ja":"すべての質問と回答","ar":"كل الأسئلة والأجوبة"},"link":"/faq.html"},
+"harga/pilot.judul-1":{"type":"judul","text":{"en":"Ask for a Pilot Pack or a quote.","id":"Minta Paket Pilot atau penawaran.","ko":"파일럿 팩 또는 견적을 요청하세요.","ja":"パイロットパックまたは見積もりを依頼してください。","ar":"اطلب باقة التجربة الأولية أو عرض سعر."}},
+"harga/pilot.paragraf-1":{"type":"paragraf","text":{"en":"Fill in five fields. The ABHITEK team answers to arrange the delivery, a quote for your number of items, or a visit if you want our technician to fit the chips.","id":"Isi lima kolom ini. Tim ABHITEK membalas untuk mengatur pengiriman, penawaran sesuai jumlah barang Anda, atau kunjungan kalau Anda ingin teknisi kami yang memasang chip.","ko":"5개 항목을 입력하세요. ABHITEK 팀이 회신해 배송, 물품 수에 맞는 견적, 또는 저희 기술자의 칩 부착을 원하는 경우 방문을 조율합니다.","ja":"5つの項目に入力してください。ABHITEK チームが返信し、配送、物品の数に応じた見積もり、または当社の技術者によるチップの取り付けを希望する場合の訪問を手配します。","ar":"املأ خمسة حقول. يرد عليك فريق ABHITEK لترتيب التوصيل، أو عرض سعر لعدد عناصرك، أو زيارة إذا أردت أن يركّب فنيّنا الشرائح."}},
+"harga/pilot.gambar-1":{"type":"gambar","src":"/assets/produk/pkt-pilot-50.webp","width":800,"height":800},
+"harga/pilot.teks-1":{"type":"teks","text":{"en":"Pilot Pack","id":"Paket Pilot","ko":"파일럿 팩","ja":"パイロットパック","ar":"باقة التجربة الأولية"}},
+"harga/pilot.teks-2":{"type":"teks","text":{"en":"50 chips, 1 laptop NFC reader, a fitting guide","id":"50 chip, 1 reader NFC laptop, panduan pasang","ko":"칩 50개, 노트북용 NFC 리더기 1개, 부착 안내서","ja":"チップ50個、ノートPC用 NFC リーダー1台、取り付けガイド","ar":"50 شريحة، قارئ NFC للحاسوب المحمول واحد، دليل التركيب"}},
+"harga/pilot.paragraf-2":{"type":"paragraf","text":{"en":"How your data is kept","id":"Cara data Anda dijaga","ko":"데이터 보관 방식","ja":"データの保管方法","ar":"كيف تُحفظ بياناتك"}},
+"harga/pilot.teks-3":{"type":"teks","text":{"en":"The ABHITEK platform admin sees account data and your chip orders only, not your items, inspections or reports.","id":"Admin platform ABHITEK hanya melihat data akun dan pesanan chip Anda, bukan barang, inspeksi, atau laporan Anda.","ko":"ABHITEK 플랫폼 관리자는 계정 데이터와 칩 주문만 보며, 물품, 점검, 보고서는 보지 않습니다.","ja":"ABHITEK のプラットフォーム管理者が見るのは、アカウントのデータとチップの注文だけです。物品、点検、レポートは見ません。","ar":"يرى مسؤول منصة ABHITEK بيانات الحساب وطلبات الشرائح الخاصة بك فقط، ولا يرى عناصرك أو فحوصاتك أو تقاريرك."}},
+"harga/pilot.teks-4":{"type":"teks","text":{"en":"Every change is recorded and kept at least 5 years. A silent edit is detected.","id":"Setiap perubahan tercatat dan disimpan minimal 5 tahun. Perubahan diam-diam terdeteksi.","ko":"모든 변경은 기록되어 최소 5년간 보관됩니다. 몰래 한 수정은 감지됩니다.","ja":"すべての変更は記録され、5年以上保管されます。ひそかな書き換えは検知されます。","ar":"يُسجَّل كل تغيير ويُحفظ 5 سنوات على الأقل. ويُكتشف أي تعديل خفي."}},
+"harga/pilot.teks-5":{"type":"teks","text":{"en":"Deleting an item needs approval in two levels.","id":"Menghapus barang perlu persetujuan dua tingkat.","ko":"물품을 삭제하려면 2단계 승인이 필요합니다.","ja":"物品の削除には2段階の承認が必要です。","ar":"حذف عنصر يحتاج إلى موافقة على مستويين."}},
+"harga/pilot.teks-6":{"type":"teks","text":{"en":"Your records can be exported to Excel.","id":"Catatan Anda bisa diekspor ke Excel.","ko":"기록을 Excel로 내보낼 수 있습니다.","ja":"記録は Excel にエクスポートできます。","ar":"يمكن تصدير سجلاتك إلى Excel."}},
+"harga/pilot.teks-7":{"type":"teks","text":{"en":"Name","id":"Nama","ko":"이름","ja":"名前","ar":"الاسم"}},
+"harga/pilot.teks-8":{"type":"teks","text":{"en":"Organisation","id":"Organisasi","ko":"조직","ja":"組織","ar":"المؤسسة"}},
+"harga/pilot.teks-9":{"type":"teks","text":{"en":"WhatsApp or email","id":"WhatsApp atau email","ko":"WhatsApp 또는 이메일","ja":"WhatsApp またはメール","ar":"WhatsApp أو البريد الإلكتروني"}},
+"harga/pilot.teks-10":{"type":"teks","text":{"en":"About how many tools?","id":"Perkiraan jumlah alat","ko":"장비가 대략 몇 개입니까?","ja":"用具はおよそ何点ありますか？","ar":"كم أداة تقريبًا؟"}},
+"harga/pilot.teks-11":{"type":"teks","text":{"en":"Note (optional)","id":"Catatan (boleh kosong)","ko":"메모(선택)","ja":"メモ（任意）","ar":"ملاحظة (اختياري)"}},
+"harga/pilot.tombol-1":{"type":"tombol","text":{"en":"Send the request","id":"Kirim permintaan","ko":"요청 보내기","ja":"依頼を送信","ar":"إرسال الطلب"}},
+"harga/pilot.tombol-2":{"type":"tombol","text":{"en":"Copy the request","id":"Salin isi permintaan","ko":"요청 내용 복사","ja":"依頼内容をコピー","ar":"نسخ الطلب"}},
+"harga/pilot.teks-12":{"type":"teks","text":{"en":"Sent to","id":"Dikirim ke","ko":"받는 곳","ja":"送信先","ar":"يُرسل إلى"}},
+"harga/pilot.tombol-3":{"type":"tombol","text":{"en":"Open the mail app","id":"Buka aplikasi email","ko":"메일 앱 열기","ja":"メールアプリを開く","ar":"فتح تطبيق البريد"}},
+"harga/pilot.paragraf-3":{"type":"paragraf","text":{"en":"Your request goes to the ABHITEK team by email. This page stores nothing.","id":"Permintaan Anda dikirim ke tim ABHITEK lewat email. Halaman ini tidak menyimpan apa pun.","ko":"요청은 이메일로 ABHITEK 팀에 전달됩니다. 이 페이지는 아무것도 저장하지 않습니다.","ja":"依頼はメールで ABHITEK チームに届きます。このページは何も保存しません。","ar":"يصل طلبك إلى فريق ABHITEK بالبريد الإلكتروني. هذه الصفحة لا تخزّن شيئًا."}},
+"inspeksi-apd/meta.judul":{"type":"teks","text":{"en":"PPE and Work-at-Height Equipment Inspection App | ABHITEK","id":"Aplikasi Inspeksi APD dan Alat Kerja di Ketinggian | ABHITEK","ko":"보호구 및 고소 작업 장비 점검 앱 | ABHITEK","ja":"保護具・高所作業用具の点検アプリ | ABHITEK","ar":"تطبيق فحص معدات الوقاية الشخصية ومعدات العمل على ارتفاعات | ABHITEK"}},
+"inspeksi-apd/pembuka.judul-1":{"type":"judul","text":{"en":"An inspection app for PPE and work-at-height equipment","id":"Aplikasi inspeksi APD dan alat kerja di ketinggian","ko":"보호구 및 고소 작업 장비를 위한 점검 앱","ja":"保護具と高所作業用具の点検アプリ","ar":"تطبيق لفحص معدات الوقاية الشخصية ومعدات العمل على ارتفاعات"}},
+"inspeksi-apd/pembuka.paragraf-1":{"type":"paragraf","text":{"en":"ABHITEK records the inspection of safety equipment on the tool itself. Each harness, helmet, carabiner and rope gets one NFC chip. The inspector taps a phone on the chip, fills in the checklist, and the result stays on the record of that tool.","id":"ABHITEK mencatat inspeksi alat keselamatan di alatnya sendiri. Setiap harness, helm, karabiner, dan tali diberi satu chip NFC. Inspektur menempelkan ponsel ke chip, mengisi checklist, dan hasilnya tersimpan di rekam alat itu.","ko":"ABHITEK은 안전 장비의 점검을 장비 자체에 기록합니다. 하네스, 헬멧, 카라비너, 로프마다 NFC 칩이 하나씩 붙습니다. 점검자가 휴대폰으로 칩을 탭하고 체크리스트를 작성하면, 결과가 해당 장비의 기록에 남습니다.","ja":"ABHITEK は、安全用具の点検を用具そのものに記録します。ハーネス、ヘルメット、カラビナ、ロープのそれぞれに NFC チップを1枚付けます。点検者がスマートフォンでチップをタップし、チェックリストに記入すると、結果がその用具の記録に残ります。","ar":"يسجّل ABHITEK فحص معدات السلامة على الأداة نفسها. لكل حزام أمان وخوذة وكارابينر وحبل شريحة NFC واحدة. يلمس المفتش الشريحة بالهاتف، ويملأ قائمة التحقق، وتبقى النتيجة في سجل تلك الأداة."}},
+"inspeksi-apd/masalah.judul-1":{"type":"judul","text":{"en":"The problems it solves","id":"Masalah yang diselesaikan","ko":"해결하는 문제","ja":"解決する問題","ar":"المشكلات التي يحلّها"}},
+"inspeksi-apd/masalah.butir-1":{"type":"butir","text":{"en":"An inspection schedule in a spreadsheet is easy to miss, because nothing shows which tools are due today.","id":"Jadwal inspeksi di spreadsheet mudah terlewat, karena tidak ada yang menunjukkan alat mana yang jatuh tempo hari ini.","ko":"스프레드시트의 점검 일정은 놓치기 쉽습니다. 오늘 기한인 장비가 무엇인지 보여 주는 것이 없기 때문입니다.","ja":"スプレッドシートの点検スケジュールは見落としやすくなります。今日が期限の用具を示すものがないためです。","ar":"جدول الفحص المحفوظ في جدول بيانات يسهل إغفاله، لأنه لا شيء يبيّن أي الأدوات مستحقة اليوم."}},
+"inspeksi-apd/masalah.butir-2":{"type":"butir","text":{"en":"A number on a sticker can fade, come off or be swapped, so the history of one tool mixes with another.","id":"Nomor di stiker bisa pudar, lepas, atau tertukar, sehingga riwayat satu alat tercampur dengan alat lain.","ko":"스티커의 번호는 흐려지거나 떨어지거나 바뀔 수 있어, 한 장비의 이력이 다른 장비와 섞입니다.","ja":"ステッカーの番号は、薄れたり、はがれたり、入れ替わったりします。そのため、ある用具の履歴が別の用具と混ざります。","ar":"الرقم المكتوب على ملصق قد يبهت أو ينفصل أو يُبدَّل، فيختلط سجل أداة بسجل أداة أخرى."}},
+"inspeksi-apd/masalah.butir-3":{"type":"butir","text":{"en":"A tool that was reported as damaged can still be taken to the field.","id":"Alat yang sudah dilaporkan rusak masih bisa terbawa ke lapangan.","ko":"파손된 것으로 보고된 장비가 여전히 현장으로 나갈 수 있습니다.","ja":"破損と報告された用具が、そのまま現場に持ち出されることがあります。","ar":"الأداة التي أُبلغ عن تلفها قد تؤخذ إلى الميدان رغم ذلك."}},
+"inspeksi-apd/masalah.butir-4":{"type":"butir","text":{"en":"In an audit it is hard to show who inspected the tool, when, and with what result.","id":"Saat audit, sulit menunjukkan siapa memeriksa alat itu, kapan, dan apa hasilnya.","ko":"감사 때 누가, 언제 장비를 점검했고 결과가 어땠는지 보여 주기 어렵습니다.","ja":"監査のときに、誰が、いつ、その用具を点検し、どんな結果だったかを示すのが困難です。","ar":"في التدقيق يصعب إثبات من فحص الأداة، ومتى، وبأي نتيجة."}},
+"inspeksi-apd/cara-kerja.judul-1":{"type":"judul","text":{"en":"How it works","id":"Cara kerjanya","ko":"작동 방식","ja":"仕組み","ar":"طريقة العمل"}},
+"inspeksi-apd/cara-kerja.teks-1":{"type":"teks","text":{"en":"Register the tool from the catalogue","id":"Daftarkan alat dari katalog","ko":"카탈로그에서 장비 등록","ja":"カタログから用具を登録","ar":"سجّل الأداة من الكتالوج"}},
+"inspeksi-apd/cara-kerja.paragraf-1":{"type":"paragraf","text":{"en":"Pick the model from the 3,515 models in the catalogue. The brand, the model and the standards for that type of equipment fill in by themselves.","id":"Pilih modelnya dari 3.515 model di katalog. Merek, model, dan standar untuk jenis alat itu terisi sendiri.","ko":"카탈로그의 모델 3,515개 중에서 모델을 선택합니다. 브랜드, 모델, 해당 장비 종류의 규격이 자동으로 채워집니다.","ja":"カタログの3,515型式から型式を選択します。ブランド、型式、その種類の用具の規格が自動で入力されます。","ar":"اختر الطراز من طرازات الكتالوج البالغ عددها 3,515. تُملأ العلامة التجارية والطراز ومعايير ذلك النوع من المعدات تلقائيًا."}},
+"inspeksi-apd/cara-kerja.teks-2":{"type":"teks","text":{"en":"Fit and lock the chip","id":"Pasang dan kunci chip","ko":"칩 부착 및 잠금","ja":"チップを取り付けてロック","ar":"ركّب الشريحة واقفلها"}},
+"inspeksi-apd/cara-kerja.paragraf-2":{"type":"paragraf","text":{"en":"One chip for one tool. Once it is locked, the chip cannot be moved to another tool.","id":"Satu chip untuk satu alat. Setelah dikunci, chip tidak bisa dipindah ke alat lain.","ko":"장비 하나에 칩 하나. 한 번 잠그면 칩을 다른 장비로 옮길 수 없습니다.","ja":"1つの用具に1枚のチップ。ロックしたチップは、別の用具に移せません。","ar":"شريحة واحدة لأداة واحدة. بعد قفلها لا يمكن نقل الشريحة إلى أداة أخرى."}},
+"inspeksi-apd/cara-kerja.teks-3":{"type":"teks","text":{"en":"Inspect from the phone","id":"Inspeksi dari ponsel","ko":"휴대폰으로 점검","ja":"スマートフォンから点検","ar":"افحص من الهاتف"}},
+"inspeksi-apd/cara-kerja.paragraf-3":{"type":"paragraf","text":{"en":"Tap the phone on the chip, then fill in the checklist for that type of equipment. The checklist works without a signal too.","id":"Tempelkan ponsel ke chip, lalu isi checklist untuk jenis alat itu. Tanpa sinyal pun checklist tetap bisa diisi.","ko":"휴대폰으로 칩을 탭한 다음 해당 장비 종류의 체크리스트를 작성합니다. 체크리스트는 신호가 없어도 사용할 수 있습니다.","ja":"スマートフォンでチップをタップし、その種類の用具のチェックリストに記入します。チェックリストは電波がなくても使えます。","ar":"المس الشريحة بالهاتف، ثم املأ قائمة التحقق لذلك النوع من المعدات. تعمل قائمة التحقق بدون إشارة أيضًا."}},
+"inspeksi-apd/cara-kerja.teks-4":{"type":"teks","text":{"en":"Damaged tools are held back","id":"Alat rusak ditahan","ko":"파손된 장비는 보류됩니다","ja":"破損した用具は保留されます","ar":"تُحجز الأدوات التالفة"}},
+"inspeksi-apd/cara-kerja.paragraf-4":{"type":"paragraf","text":{"en":"A tool that fails cannot be handed over until its repair is done and recorded.","id":"Alat yang tidak lulus tidak bisa diserahkan sampai perbaikannya selesai dan dicatat.","ko":"불합격한 장비는 수리가 끝나고 기록될 때까지 인수인계할 수 없습니다.","ja":"不合格になった用具は、修理が完了して記録されるまで引き渡しできません。","ar":"الأداة التي لا تجتاز الفحص لا يمكن تسليمها حتى يكتمل إصلاحها ويُسجَّل."}},
+"inspeksi-apd/yang-tercatat.judul-1":{"type":"judul","text":{"en":"What is recorded for each tool","id":"Yang tercatat untuk tiap alat","ko":"장비마다 기록되는 내용","ja":"用具ごとに記録される内容","ar":"ما يُسجَّل لكل أداة"}},
+"inspeksi-apd/yang-tercatat.butir-1":{"type":"butir","text":{"en":"Holder","id":"Pemegang","ko":"보관자","ja":"保管者","ar":"صاحب العهدة"}},
+"inspeksi-apd/yang-tercatat.butir-2":{"type":"butir","text":{"en":"Who holds the tool now. A handover counts only after the receiver confirms it.","id":"Siapa yang memegang alat sekarang. Serah-terima baru tercatat setelah penerima mengonfirmasi.","ko":"지금 장비를 보관하는 사람. 인수인계는 받는 사람이 확인한 뒤에만 인정됩니다.","ja":"今、用具を保管している人。引き渡しは、受取人が確認して初めて成立します。","ar":"مَن صاحب عهدة الأداة الآن. لا يُحتسب التسليم إلا بعد أن يؤكده المستلم."}},
+"inspeksi-apd/yang-tercatat.butir-3":{"type":"butir","text":{"en":"Inspections","id":"Inspeksi","ko":"점검","ja":"点検","ar":"الفحوصات"}},
+"inspeksi-apd/yang-tercatat.butir-4":{"type":"butir","text":{"en":"The date, the inspector, the answer to each point of the checklist and the final result.","id":"Tanggal, pemeriksa, jawaban tiap poin checklist, dan hasil akhirnya.","ko":"날짜, 점검자, 체크리스트 각 항목의 답, 최종 결과.","ja":"日付、点検者、チェックリストの各項目への回答、最終結果。","ar":"التاريخ، والمفتش، وإجابة كل بند في قائمة التحقق، والنتيجة النهائية."}},
+"inspeksi-apd/yang-tercatat.butir-5":{"type":"butir","text":{"en":"Maintenance","id":"Perawatan","ko":"유지보수","ja":"保守","ar":"الصيانة"}},
+"inspeksi-apd/yang-tercatat.butir-6":{"type":"butir","text":{"en":"The damage report, the repair that was done and the date it was finished.","id":"Laporan kerusakan, perbaikan yang dikerjakan, dan tanggal selesainya.","ko":"손상 보고, 실시한 수리, 수리 완료 날짜.","ja":"損傷報告、行った修理、修理が完了した日付。","ar":"بلاغ التلف، والإصلاح الذي أُجري، وتاريخ انتهائه."}},
+"inspeksi-apd/yang-tercatat.butir-7":{"type":"butir","text":{"en":"Documents","id":"Dokumen","ko":"문서","ja":"書類","ar":"المستندات"}},
+"inspeksi-apd/yang-tercatat.butir-8":{"type":"butir","text":{"en":"Certificates and other documents of the tool, kept with its record.","id":"Sertifikat dan dokumen lain milik alat itu, tersimpan bersama rekamnya.","ko":"장비의 인증서와 기타 문서를 기록과 함께 보관합니다.","ja":"用具の証明書やその他の書類を、記録と一緒に保管します。","ar":"شهادات الأداة ومستنداتها الأخرى، محفوظة مع سجلها."}},
+"inspeksi-apd/yang-tercatat.butir-9":{"type":"butir","text":{"en":"Audit trail","id":"Jejak audit","ko":"감사 기록","ja":"監査ログ","ar":"سجل التدقيق"}},
+"inspeksi-apd/yang-tercatat.butir-10":{"type":"butir","text":{"en":"Every change is recorded and kept at least 5 years.","id":"Setiap perubahan tercatat dan disimpan minimal 5 tahun.","ko":"모든 변경은 기록되어 최소 5년간 보관됩니다.","ja":"すべての変更は記録され、5年以上保管されます。","ar":"يُسجَّل كل تغيير ويُحفظ 5 سنوات على الأقل."}},
+"inspeksi-apd/tanya.judul-1":{"type":"judul","text":{"en":"Questions about inspections","id":"Pertanyaan tentang inspeksi","ko":"점검에 관한 질문","ja":"点検についての質問","ar":"أسئلة عن الفحوصات"}},
+"situs/tanya.jadwal":{"type":"butir","text":{"en":"How often must safety equipment be inspected?","id":"Seberapa sering alat keselamatan harus diinspeksi?","ko":"안전 장비는 얼마나 자주 점검해야 합니까?","ja":"安全用具はどのくらいの頻度で点検する必要がありますか？","ar":"كم مرة يجب فحص معدات السلامة؟"}},
+"situs/tanya.jadwal-jawaban":{"type":"paragraf","text":{"en":"Follow the instructions of the maker and the safety rules of your workplace. Many makers ask for a check before each use and a periodic examination at least once a year by a competent person. ABHITEK keeps the due date of each tool and shows the tools that are due.","id":"Ikuti petunjuk pabrikan alat dan aturan K3 di tempat kerja Anda. Banyak pabrikan meminta pemeriksaan sebelum setiap pemakaian dan pemeriksaan berkala paling sedikit sekali setahun oleh orang yang kompeten. ABHITEK menyimpan tanggal jatuh tempo tiap alat dan menampilkan alat yang sudah waktunya diperiksa.","ko":"제조사의 지침과 작업장의 안전 규정을 따르세요. 많은 제조사는 매번 사용 전 점검과, 자격을 갖춘 사람이 최소 1년에 한 번 하는 정기 검사를 요구합니다. ABHITEK은 장비별 기한을 보관하고, 기한이 된 장비를 보여 줍니다.","ja":"メーカーの指示と、職場の安全規則に従ってください。多くのメーカーは、毎回の使用前の点検と、適任者による少なくとも年1回の定期検査を求めています。ABHITEK は用具ごとの期限を保管し、期限が来た用具を表示します。","ar":"اتبع تعليمات المصنّع وقواعد السلامة في مكان عملك. يطلب كثير من المصنّعين فحصًا قبل كل استخدام وفحصًا دوريًا مرة واحدة في السنة على الأقل يجريه شخص مختص. يحفظ ABHITEK تاريخ استحقاق كل أداة ويعرض الأدوات المستحقة."}},
+"situs/tanya.sinyal":{"type":"butir","text":{"en":"Can an inspection be done without a signal?","id":"Apakah inspeksi bisa dilakukan tanpa sinyal?","ko":"신호가 없어도 점검할 수 있습니까?","ja":"電波がなくても点検できますか？","ar":"هل يمكن إجراء الفحص بدون إشارة؟"}},
+"situs/tanya.sinyal-jawaban":{"type":"paragraf","text":{"en":"Yes. The inspection checklist in the phone app can be filled in without a signal. The result is kept on the phone and sent when the phone is connected again.","id":"Bisa. Checklist inspeksi di aplikasi ponsel tetap bisa diisi tanpa sinyal. Hasilnya disimpan di ponsel dan dikirim saat ponsel tersambung lagi.","ko":"예. 휴대폰 앱의 점검 체크리스트는 신호가 없어도 작성할 수 있습니다. 결과는 휴대폰에 저장되었다가 휴대폰이 다시 연결되면 전송됩니다.","ja":"はい。スマートフォンアプリの点検チェックリストは、電波がなくても記入できます。結果はスマートフォンに保存され、再び接続されたときに送信されます。","ar":"نعم. يمكن ملء قائمة تحقق الفحص في تطبيق الهاتف بدون إشارة. تُحفظ النتيجة على الهاتف وتُرسل عندما يتصل الهاتف من جديد."}},
+"situs/tanya.gagal":{"type":"butir","text":{"en":"What happens when a tool fails its inspection?","id":"Apa yang terjadi kalau alat tidak lulus inspeksi?","ko":"장비가 점검에서 불합격하면 어떻게 됩니까?","ja":"用具が点検で不合格になるとどうなりますか？","ar":"ماذا يحدث عندما لا تجتاز الأداة الفحص؟"}},
+"situs/tanya.gagal-jawaban":{"type":"paragraf","text":{"en":"The tool is held back. A damaged tool cannot be handed to anyone until its repair is done and recorded.","id":"Alat itu ditahan. Alat yang rusak tidak bisa diserahkan ke siapa pun sampai perbaikannya selesai dan dicatat.","ko":"해당 장비는 보류됩니다. 파손된 장비는 수리가 끝나고 기록될 때까지 누구에게도 인수인계할 수 없습니다.","ja":"その用具は保留になります。破損した用具は、修理が完了して記録されるまで、誰にも引き渡しできません。","ar":"تُحجز الأداة. لا يمكن تسليم أداة تالفة لأي شخص حتى يكتمل إصلاحها ويُسجَّل."}},
+"situs/tanya.ponsel":{"type":"butir","text":{"en":"Which phones can read the chip?","id":"Ponsel apa yang bisa membaca chip?","ko":"어떤 휴대폰이 칩을 읽을 수 있습니까?","ja":"どのスマートフォンがチップを読み取れますか？","ar":"أي الهواتف تستطيع قراءة الشريحة؟"}},
+"situs/tanya.ponsel-jawaban":{"type":"paragraf","text":{"en":"An Android phone with NFC reads the chip straight from the Chrome browser. On an iPhone, the app opens the record of an item when you type its item code. At a desk, a laptop NFC reader reads the chip.","id":"Ponsel Android yang punya NFC membaca chip langsung dari browser Chrome. Di iPhone, aplikasi membuka rekam barang dengan mengetik kode barang. Di meja kerja, chip dibaca dengan reader NFC laptop.","ko":"NFC가 있는 Android 휴대폰은 Chrome 브라우저에서 바로 칩을 읽습니다. iPhone에서는 물품 코드를 입력하면 앱이 해당 물품의 기록을 엽니다. 책상에서는 노트북용 NFC 리더기가 칩을 읽습니다.","ja":"NFC 搭載の Android スマートフォンは、Chrome ブラウザーから直接チップを読み取ります。iPhone では、物品コードを入力すると、アプリがその物品の記録を開きます。机では、ノートPC用 NFC リーダーがチップを読み取ります。","ar":"هاتف Android يدعم NFC يقرأ الشريحة مباشرة من متصفح Chrome. وعلى iPhone يفتح التطبيق سجل العنصر عندما تكتب رمز العنصر. وعلى المكتب يقرأ قارئ NFC للحاسوب المحمول الشريحة."}},
+"inspeksi-apd/baca-juga.paragraf-1":{"type":"paragraf","text":{"en":"Read next","id":"Baca juga","ko":"다음 읽을거리","ja":"次に読む","ar":"اقرأ أيضًا"}},
+"inspeksi-apd/baca-juga.ke-inventaris-kantor":{"type":"tombol","text":{"en":"Office Inventory","id":"Inventaris Kantor","ko":"사무실 비품 관리","ja":"オフィス備品管理","ar":"جرد المكتب"},"link":"/inventaris-kantor.html"},
+"inspeksi-apd/baca-juga.ke-nfc-vs-qr-barcode":{"type":"tombol","text":{"en":"NFC, QR or Barcode","id":"NFC, QR, atau Barcode","ko":"NFC, QR 또는 바코드","ja":"NFC、QR、バーコード","ar":"NFC أم QR أم الباركود"},"link":"/nfc-vs-qr-barcode.html"},
+"inspeksi-apd/baca-juga.ke-faq":{"type":"tombol","text":{"en":"FAQ","id":"Pertanyaan Umum","ko":"자주 묻는 질문","ja":"よくある質問","ar":"الأسئلة الشائعة"},"link":"/faq.html"},
+"inspeksi-apd/baca-juga.ke-istilah":{"type":"tombol","text":{"en":"Glossary","id":"Istilah","ko":"용어집","ja":"用語集","ar":"مسرد المصطلحات"},"link":"/istilah.html"},
+"inspeksi-apd/baca-juga.ke-pembaruan":{"type":"tombol","text":{"en":"Updates","id":"Pembaruan","ko":"업데이트","ja":"更新情報","ar":"التحديثات"},"link":"/pembaruan.html"},
+"inspeksi-apd/baca-juga.tombol-1":{"type":"tombol","text":{"en":"Chips & Pricing","id":"Chip & Harga","ko":"칩 및 가격","ja":"チップと価格","ar":"الشرائح والأسعار"},"link":"/harga.html"},
+"inventaris-kantor/meta.judul":{"type":"teks","text":{"en":"Office Asset Inventory App for General Affairs | ABHITEK","id":"Aplikasi Inventaris Aset Kantor untuk General Affairs | ABHITEK","ko":"총무팀을 위한 사무실 비품 관리 앱 | ABHITEK","ja":"総務向けオフィス備品管理アプリ | ABHITEK","ar":"تطبيق جرد أصول المكتب للشؤون الإدارية | ABHITEK"}},
+"inventaris-kantor/pembuka.judul-1":{"type":"judul","text":{"en":"An office asset inventory app for General Affairs","id":"Aplikasi inventaris aset kantor untuk General Affairs","ko":"총무팀을 위한 사무실 비품 관리 앱","ja":"総務のためのオフィス備品管理アプリ","ar":"تطبيق لجرد أصول المكتب للشؤون الإدارية"}},
+"inventaris-kantor/pembuka.paragraf-1":{"type":"paragraf","text":{"en":"ABHITEK records office items one by one. Each laptop, phone, monitor, printer, desk and chair has one NFC chip and one record: who holds it, which room it is in, and its condition.","id":"ABHITEK mencatat barang kantor satu per satu. Tiap laptop, ponsel, monitor, printer, meja, dan kursi punya satu chip NFC dan satu rekam: siapa pemegangnya, di ruang mana, dan bagaimana kondisinya.","ko":"ABHITEK은 사무실 물품을 하나씩 기록합니다. 노트북, 휴대폰, 모니터, 프린터, 책상, 의자마다 NFC 칩 하나와 기록 하나가 있습니다. 누가 보관하는지, 어느 방에 있는지, 상태는 어떤지가 기록됩니다.","ja":"ABHITEK は、オフィスの物品を1件ずつ記録します。ノートパソコン、スマートフォン、モニター、プリンター、机、椅子のそれぞれに、NFC チップ1枚と記録1つがあります。誰が保管しているか、どの部屋にあるか、どんな状態かが記録されます。","ar":"يسجّل ABHITEK عناصر المكتب واحدًا واحدًا. لكل حاسوب محمول وهاتف وشاشة وطابعة ومكتب وكرسي شريحة NFC واحدة وسجل واحد: مَن صاحب عهدته، وفي أي غرفة هو، وما حالته."}},
+"inventaris-kantor/masalah.judul-1":{"type":"judul","text":{"en":"The problems it solves","id":"Masalah yang diselesaikan","ko":"해결하는 문제","ja":"解決する問題","ar":"المشكلات التي يحلّها"}},
+"inventaris-kantor/masalah.butir-1":{"type":"butir","text":{"en":"An inventory list in a spreadsheet goes out of date fast, because moves are not recorded when they happen.","id":"Daftar inventaris di spreadsheet cepat usang, karena perpindahan barang tidak langsung dicatat.","ko":"스프레드시트의 비품 목록은 금방 실제와 달라집니다. 이동이 일어난 시점에 기록되지 않기 때문입니다.","ja":"スプレッドシートの備品リストは、すぐに古くなります。移動があったときに記録されないためです。","ar":"قائمة الجرد في جدول بيانات تتقادم سريعًا، لأن التنقلات لا تُسجَّل وقت حدوثها."}},
+"inventaris-kantor/masalah.butir-2":{"type":"butir","text":{"en":"When an employee joins, moves or leaves, it is not clear which items they received and returned.","id":"Saat karyawan masuk, pindah, atau keluar, tidak jelas barang apa yang ia terima dan kembalikan.","ko":"직원이 입사, 이동 또는 퇴사할 때 어떤 물품을 받고 반납했는지 분명하지 않습니다.","ja":"従業員の入社、異動、退職のときに、どの物品を受け取り、どれを返却したかがはっきりしません。","ar":"عند التحاق موظف أو انتقاله أو مغادرته، لا يتضح أي العناصر استلم وأيها أرجع."}},
+"inventaris-kantor/masalah.butir-3":{"type":"butir","text":{"en":"A broken item is found only when the next person needs it.","id":"Barang rusak baru diketahui saat akan dipakai orang lain.","ko":"고장 난 물품은 다음 사람이 필요로 할 때에야 발견됩니다.","ja":"壊れた物品は、次の人が必要になって初めて見つかります。","ar":"لا يُكتشف العنصر المعطّل إلا عندما يحتاج إليه الشخص التالي."}},
+"inventaris-kantor/cara-kerja.judul-1":{"type":"judul","text":{"en":"How it works","id":"Cara kerjanya","ko":"작동 방식","ja":"仕組み","ar":"طريقة العمل"}},
+"inventaris-kantor/cara-kerja.teks-1":{"type":"teks","text":{"en":"Register the item from the catalogue","id":"Daftarkan barang dari katalog","ko":"카탈로그에서 물품 등록","ja":"カタログから物品を登録","ar":"سجّل العنصر من الكتالوج"}},
+"inventaris-kantor/cara-kerja.paragraf-1":{"type":"paragraf","text":{"en":"The catalogue holds models of laptops, desktops, monitors, phones, tablets, printers, projectors, chairs, desks and cabinets from 12 makers.","id":"Katalog memuat model laptop, desktop, monitor, ponsel, tablet, printer, proyektor, kursi, meja, dan lemari dari 12 pabrikan.","ko":"카탈로그에는 12개 제조사의 노트북, 데스크톱, 모니터, 휴대폰, 태블릿, 프린터, 프로젝터, 의자, 책상, 캐비닛 모델이 있습니다.","ja":"カタログには、12メーカーのノートパソコン、デスクトップ、モニター、スマートフォン、タブレット、プリンター、プロジェクター、椅子、机、キャビネットの型式があります。","ar":"يضم الكتالوج طرازات الحواسيب المحمولة والحواسيب المكتبية والشاشات والهواتف والأجهزة اللوحية والطابعات وأجهزة العرض والكراسي والمكاتب والخزائن من 12 شركة مصنّعة."}},
+"inventaris-kantor/cara-kerja.teks-2":{"type":"teks","text":{"en":"Record its location","id":"Catat lokasinya","ko":"위치 기록","ja":"場所を記録","ar":"سجّل موقعه"}},
+"inventaris-kantor/cara-kerja.paragraf-2":{"type":"paragraf","text":{"en":"A location is written as a path, for example Main Warehouse, Storage Room, Rack 1. Items are easy to find at a stock count.","id":"Lokasi ditulis sebagai jalur, misalnya Gudang Utama, Ruang Storage, Rak 1. Barang mudah dicari saat stok dihitung.","ko":"위치는 경로로 적습니다. 예: 메인 창고, 보관실, 랙 1. 재고 조사 때 물품을 쉽게 찾을 수 있습니다.","ja":"場所は階層で書きます。例：メイン倉庫、保管室、ラック1。棚卸しのときに物品を見つけやすくなります。","ar":"يُكتب الموقع على شكل مسار، مثل: المستودع الرئيسي، غرفة التخزين، الرف 1. فيسهل العثور على العناصر عند جرد المخزون."}},
+"inventaris-kantor/cara-kerja.teks-3":{"type":"teks","text":{"en":"Two-sided handover","id":"Serah-terima dua sisi","ko":"양측 인수인계","ja":"双方で行う引き渡し","ar":"تسليم من طرفين"}},
+"inventaris-kantor/cara-kerja.paragraf-3":{"type":"paragraf","text":{"en":"An item counts as held by an employee after that employee confirms, by tapping the chip or entering a code.","id":"Barang tercatat dipegang karyawan setelah karyawan itu mengonfirmasi, dengan menempelkan chip atau memasukkan kode.","ko":"물품은 해당 직원이 칩을 탭하거나 코드를 입력해 확인한 뒤에 그 직원이 보관하는 것으로 인정됩니다.","ja":"物品は、その従業員がチップのタップまたはコードの入力で確認した後に、その従業員が保管しているものとして扱われます。","ar":"يُعدّ العنصر في عهدة الموظف بعد أن يؤكد ذلك الموظف، بلمس الشريحة أو إدخال رمز."}},
+"inventaris-kantor/cara-kerja.teks-4":{"type":"teks","text":{"en":"Report damage from the phone","id":"Lapor rusak dari ponsel","ko":"휴대폰으로 손상 보고","ja":"スマートフォンから損傷を報告","ar":"الإبلاغ عن التلف من الهاتف"}},
+"inventaris-kantor/cara-kerja.paragraf-4":{"type":"paragraf","text":{"en":"Whoever holds the item can report damage. The report goes into the repair queue.","id":"Siapa pun yang memegang barang bisa melaporkan kerusakan. Laporannya masuk ke antrean perbaikan.","ko":"물품을 보관하는 사람은 누구나 손상을 보고할 수 있습니다. 보고는 수리 대기열에 들어갑니다.","ja":"物品を保管している人なら誰でも、損傷を報告できます。報告は修理待ちリストに入ります。","ar":"يستطيع صاحب عهدة العنصر الإبلاغ عن التلف. ويدخل البلاغ قائمة انتظار الإصلاح."}},
+"inventaris-kantor/untuk-siapa.judul-1":{"type":"judul","text":{"en":"What kind of office it suits","id":"Untuk kantor seperti apa","ko":"어떤 사무실에 적합한지","ja":"どんなオフィスに向いているか","ar":"المكاتب التي يناسبها"}},
+"inventaris-kantor/untuk-siapa.butir-1":{"type":"butir","text":{"en":"An office that wants to know the number and condition of its items without a count from zero.","id":"Kantor yang ingin tahu jumlah dan kondisi barangnya tanpa menghitung ulang dari nol.","ko":"처음부터 다시 세지 않고도 물품의 수와 상태를 알고 싶은 사무실.","ja":"一から数え直すことなく、物品の数と状態を知りたいオフィス。","ar":"مكتب يريد معرفة عدد عناصره وحالتها دون جرد من الصفر."}},
+"inventaris-kantor/untuk-siapa.butir-2":{"type":"butir","text":{"en":"A General Affairs team that handles item handovers for many employees.","id":"Tim General Affairs yang mengurus serah-terima barang untuk banyak karyawan.","ko":"많은 직원의 물품 인수인계를 처리하는 총무팀.","ja":"多くの従業員の物品の引き渡しを扱う総務チーム。","ar":"فريق شؤون إدارية يتولى تسليم العناصر لموظفين كثيرين."}},
+"inventaris-kantor/untuk-siapa.butir-3":{"type":"butir","text":{"en":"An organisation that also has safety equipment: both are recorded in one app.","id":"Organisasi yang juga punya alat keselamatan: keduanya tercatat di satu aplikasi.","ko":"안전 장비도 보유한 조직: 둘 다 하나의 앱에 기록됩니다.","ja":"安全用具も持つ組織：どちらも1つのアプリに記録されます。","ar":"مؤسسة لديها معدات سلامة أيضًا: يُسجَّل النوعان في تطبيق واحد."}},
+"inventaris-kantor/tanya.judul-1":{"type":"judul","text":{"en":"Questions about office inventory","id":"Pertanyaan tentang inventaris kantor","ko":"사무실 비품 관리에 관한 질문","ja":"オフィス備品管理についての質問","ar":"أسئلة عن جرد المكتب"}},
+"situs/tanya.kantorkecil":{"type":"butir","text":{"en":"What does it cost for a small office?","id":"Berapa biayanya untuk kantor kecil?","ko":"작은 사무실은 비용이 얼마나 듭니까?","ja":"小さなオフィスではいくらかかりますか？","ar":"كم يكلّف لمكتب صغير؟"}},
+"situs/tanya.kantorkecil-jawaban":{"type":"paragraf","text":{"en":"Up to 100 items the app is free. You buy only the chips, from Rp20,000 each, and one laptop NFC reader for Rp1,000,000 if you want to read chips at a desk.","id":"Sampai 100 barang, aplikasinya gratis. Yang dibeli hanya chip, mulai Rp20,000 per chip, dan satu reader NFC laptop seharga Rp1,000,000 kalau chip ingin dibaca dari meja kerja.","ko":"물품 100개까지 앱은 무료입니다. 칩만 구매하면 되며, 칩은 개당 Rp20,000부터입니다. 책상에서 칩을 읽으려면 노트북용 NFC 리더기 1개를 Rp1,000,000에 구매합니다.","ja":"物品100件まで、アプリは無料です。購入するのはチップだけで、1個 Rp20,000 からです。机でチップを読み取りたい場合は、Rp1,000,000 の ノートPC用 NFC リーダーを1台購入します。","ar":"التطبيق مجاني حتى 100 عنصر. تشتري الشرائح فقط، بدءًا من Rp20,000 للشريحة، وقارئ NFC للحاسوب المحمول واحدًا بسعر Rp1,000,000 إذا أردت قراءة الشرائح على المكتب."}},
+"situs/tanya.tanpachip":{"type":"butir","text":{"en":"Can an item be recorded before its chip is fitted?","id":"Bisakah barang dicatat sebelum chipnya dipasang?","ko":"칩을 부착하기 전에 물품을 기록할 수 있습니까?","ja":"チップを取り付ける前に、物品を記録できますか？","ar":"هل يمكن تسجيل عنصر قبل تركيب شريحته؟"}},
+"situs/tanya.tanpachip-jawaban":{"type":"paragraf","text":{"en":"Yes. Register the item first with its internal code, then fit the chip at any time. Without a chip, the record of the item opens when you type its code.","id":"Bisa. Barang didaftarkan dulu dengan kode internalnya, lalu chip dipasang kapan saja. Tanpa chip, rekam barang dibuka dengan mengetik kodenya.","ko":"예. 먼저 내부 코드로 물품을 등록하고, 칩은 언제든지 부착하면 됩니다. 칩이 없으면 코드를 입력해 물품의 기록을 엽니다.","ja":"はい。先に内部コードで物品を登録し、チップはいつでも後から取り付けられます。チップがない場合は、コードを入力すると物品の記録が開きます。","ar":"نعم. سجّل العنصر أولًا برمزه الداخلي، ثم ركّب الشريحة في أي وقت. بدون شريحة، يُفتح سجل العنصر عندما تكتب رمزه."}},
+"situs/tanya.ekspor":{"type":"butir","text":{"en":"Can our data be taken out of ABHITEK?","id":"Bisakah data kami dikeluarkan dari ABHITEK?","ko":"우리 데이터를 ABHITEK에서 가져갈 수 있습니까?","ja":"私たちのデータを ABHITEK から取り出せますか？","ar":"هل يمكن إخراج بياناتنا من ABHITEK؟"}},
+"situs/tanya.ekspor-jawaban":{"type":"paragraf","text":{"en":"Yes. The records of items, inspections and handovers can be exported to Excel at any time.","id":"Bisa. Catatan barang, inspeksi, dan serah-terima bisa diekspor ke Excel kapan saja.","ko":"예. 물품, 점검, 인수인계 기록은 언제든지 Excel로 내보낼 수 있습니다.","ja":"はい。物品、点検、引き渡しの記録は、いつでも Excel にエクスポートできます。","ar":"نعم. يمكن تصدير سجلات العناصر والفحوصات وعمليات التسليم إلى Excel في أي وقت."}},
+"inventaris-kantor/baca-juga.paragraf-1":{"type":"paragraf","text":{"en":"Read next","id":"Baca juga","ko":"다음 읽을거리","ja":"次に読む","ar":"اقرأ أيضًا"}},
+"inventaris-kantor/baca-juga.ke-inspeksi-apd":{"type":"tombol","text":{"en":"PPE Inspections","id":"Inspeksi APD","ko":"보호구 점검","ja":"保護具の点検","ar":"فحوصات معدات الوقاية الشخصية"},"link":"/inspeksi-apd.html"},
+"inventaris-kantor/baca-juga.ke-nfc-vs-qr-barcode":{"type":"tombol","text":{"en":"NFC, QR or Barcode","id":"NFC, QR, atau Barcode","ko":"NFC, QR 또는 바코드","ja":"NFC、QR、バーコード","ar":"NFC أم QR أم الباركود"},"link":"/nfc-vs-qr-barcode.html"},
+"inventaris-kantor/baca-juga.ke-faq":{"type":"tombol","text":{"en":"FAQ","id":"Pertanyaan Umum","ko":"자주 묻는 질문","ja":"よくある質問","ar":"الأسئلة الشائعة"},"link":"/faq.html"},
+"inventaris-kantor/baca-juga.ke-istilah":{"type":"tombol","text":{"en":"Glossary","id":"Istilah","ko":"용어집","ja":"用語集","ar":"مسرد المصطلحات"},"link":"/istilah.html"},
+"inventaris-kantor/baca-juga.ke-pembaruan":{"type":"tombol","text":{"en":"Updates","id":"Pembaruan","ko":"업데이트","ja":"更新情報","ar":"التحديثات"},"link":"/pembaruan.html"},
+"inventaris-kantor/baca-juga.tombol-1":{"type":"tombol","text":{"en":"Chips & Pricing","id":"Chip & Harga","ko":"칩 및 가격","ja":"チップと価格","ar":"الشرائح والأسعار"},"link":"/harga.html"},
+"nfc-vs-qr-barcode/meta.judul":{"type":"teks","text":{"en":"NFC Chip vs QR vs Barcode for Tagging Equipment | ABHITEK","id":"Chip NFC vs QR vs Barcode untuk Menandai Alat | ABHITEK","ko":"장비 식별용 NFC 칩, QR, 바코드 비교 | ABHITEK","ja":"用具の識別に使う NFC チップ、QR、バーコードの比較 | ABHITEK","ar":"شريحة NFC أم QR أم الباركود لتعريف المعدات | ABHITEK"}},
+"nfc-vs-qr-barcode/pembuka.judul-1":{"type":"judul","text":{"en":"NFC chip, QR code or barcode: which one fits your equipment?","id":"Chip NFC, QR, atau barcode: mana yang cocok untuk menandai alat?","ko":"NFC 칩, QR 코드, 바코드: 내 장비에 맞는 것은 무엇입니까?","ja":"NFC チップ、QR コード、バーコード：あなたの用具に合うのはどれですか？","ar":"شريحة NFC أم رمز QR أم الباركود: أيها يناسب معداتك؟"}},
+"nfc-vs-qr-barcode/pembuka.paragraf-1":{"type":"paragraf","text":{"en":"A barcode or a QR code holds a number that can be copied or printed again. An NFC chip has a number from the chip factory, called the UID, that cannot be changed. So one chip stands for one tool only, and an inspection history cannot move to another tool.","id":"Barcode dan kode QR menyimpan nomor yang bisa disalin atau dicetak ulang. Chip NFC punya nomor dari pabrik chip, disebut UID, yang tidak bisa diubah. Jadi satu chip hanya mewakili satu alat, dan riwayat inspeksi tidak bisa pindah ke alat lain.","ko":"바코드나 QR 코드에는 복사하거나 다시 인쇄할 수 있는 번호가 들어 있습니다. NFC 칩에는 칩 공장에서 부여한 UID라는 번호가 있으며, 이 번호는 변경할 수 없습니다. 따라서 칩 하나는 장비 하나만을 나타내고, 점검 이력이 다른 장비로 옮겨 갈 수 없습니다.","ja":"バーコードや QR コードには、コピーや再印刷ができる番号が入っています。NFC チップには、チップ工場が付けた UID という番号があり、変更できません。そのため、1枚のチップは1つの用具だけを表し、点検履歴が別の用具に移ることはありません。","ar":"الباركود أو رمز QR يحمل رقمًا يمكن نسخه أو طباعته من جديد. أما شريحة NFC فلها رقم من مصنع الشرائح يسمى UID ولا يمكن تغييره. لذلك تمثّل الشريحة الواحدة أداة واحدة فقط، ولا يمكن أن ينتقل سجل الفحوصات إلى أداة أخرى."}},
+"nfc-vs-qr-barcode/perbandingan.judul-1":{"type":"judul","text":{"en":"A short comparison","id":"Perbandingan singkat","ko":"간단한 비교","ja":"簡単な比較","ar":"مقارنة موجزة"}},
+"nfc-vs-qr-barcode/perbandingan.butir-1":{"type":"butir","text":{"en":"Point","id":"Hal","ko":"항목","ja":"項目","ar":"البند"}},
+"nfc-vs-qr-barcode/perbandingan.butir-2":{"type":"butir","text":{"en":"Barcode or QR sticker","id":"Stiker barcode atau QR","ko":"바코드 또는 QR 스티커","ja":"バーコードまたは QR ステッカー","ar":"ملصق باركود أو QR"}},
+"nfc-vs-qr-barcode/perbandingan.butir-3":{"type":"butir","text":{"en":"NFC chip","id":"Chip NFC","ko":"NFC 칩","ja":"NFC チップ","ar":"شريحة NFC"}},
+"nfc-vs-qr-barcode/perbandingan.butir-4":{"type":"butir","text":{"en":"Identity","id":"Identitas","ko":"식별","ja":"識別","ar":"الهوية"}},
+"nfc-vs-qr-barcode/perbandingan.butir-5":{"type":"butir","text":{"en":"A printed number. It can be copied and printed again.","id":"Nomor yang dicetak. Bisa disalin dan dicetak ulang.","ko":"인쇄된 번호입니다. 복사하고 다시 인쇄할 수 있습니다.","ja":"印刷された番号です。コピーも再印刷もできます。","ar":"رقم مطبوع. يمكن نسخه وطباعته من جديد."}},
+"nfc-vs-qr-barcode/perbandingan.butir-6":{"type":"butir","text":{"en":"A UID from the chip factory. It cannot be changed or copied to another sticker.","id":"UID dari pabrik chip. Tidak bisa diubah atau disalin ke stiker lain.","ko":"칩 공장에서 부여한 UID입니다. 변경하거나 다른 스티커에 복사할 수 없습니다.","ja":"チップ工場が付けた UID です。変更も、別のステッカーへのコピーもできません。","ar":"معرّف UID من مصنع الشرائح. لا يمكن تغييره أو نسخه إلى ملصق آخر."}},
+"nfc-vs-qr-barcode/perbandingan.butir-7":{"type":"butir","text":{"en":"How it is read","id":"Cara membaca","ko":"읽는 방법","ja":"読み取り方法","ar":"طريقة القراءة"}},
+"nfc-vs-qr-barcode/perbandingan.butir-8":{"type":"butir","text":{"en":"A phone camera or a scanner.","id":"Kamera ponsel atau pemindai.","ko":"휴대폰 카메라 또는 스캐너.","ja":"スマートフォンのカメラ、またはスキャナー。","ar":"كاميرا الهاتف أو ماسح ضوئي."}},
+"nfc-vs-qr-barcode/perbandingan.butir-9":{"type":"butir","text":{"en":"A phone with NFC held against it, or a laptop NFC reader at a desk.","id":"Ponsel ber-NFC yang ditempelkan, atau reader NFC laptop di meja.","ko":"NFC가 있는 휴대폰을 가까이 대거나, 책상에서 노트북용 NFC 리더기를 사용합니다.","ja":"NFC 搭載のスマートフォンをかざすか、机の ノートPC用 NFC リーダーを使います。","ar":"هاتف يدعم NFC يُقرَّب منها، أو قارئ NFC للحاسوب المحمول على المكتب."}},
+"nfc-vs-qr-barcode/perbandingan.butir-10":{"type":"butir","text":{"en":"When it is damaged","id":"Kalau rusak","ko":"파손되었을 때","ja":"破損したとき","ar":"عند التلف"}},
+"nfc-vs-qr-barcode/perbandingan.butir-11":{"type":"butir","text":{"en":"The same number is printed again.","id":"Nomor yang sama dicetak lagi.","ko":"같은 번호를 다시 인쇄합니다.","ja":"同じ番号を再印刷します。","ar":"يُطبع الرقم نفسه من جديد."}},
+"nfc-vs-qr-barcode/perbandingan.butir-12":{"type":"butir","text":{"en":"The chip is replaced, the reason is recorded, and the old UID is blocked.","id":"Chip diganti, alasannya dicatat, dan UID lama diblokir.","ko":"칩을 교체하고, 사유를 기록하며, 이전 UID는 차단됩니다.","ja":"チップを交換し、理由を記録します。古い UID はブロックされます。","ar":"تُستبدل الشريحة، ويُسجَّل السبب، ويُحظر معرّف UID القديم."}},
+"nfc-vs-qr-barcode/perbandingan.butir-13":{"type":"butir","text":{"en":"Difficult surfaces","id":"Permukaan sulit","ko":"까다로운 표면","ja":"扱いにくい表面","ar":"الأسطح الصعبة"}},
+"nfc-vs-qr-barcode/perbandingan.butir-14":{"type":"butir","text":{"en":"A sticker can fade or come off on rope, metal and equipment that is washed often.","id":"Stiker bisa pudar atau lepas di tali, logam, dan alat yang sering dicuci.","ko":"로프, 금속, 자주 세척하는 장비에서는 스티커가 흐려지거나 떨어질 수 있습니다.","ja":"ロープ、金属、頻繁に洗う用具では、ステッカーが薄れたり、はがれたりします。","ar":"قد يبهت الملصق أو ينفصل على الحبال والمعادن والمعدات التي تُغسل كثيرًا."}},
+"nfc-vs-qr-barcode/perbandingan.butir-15":{"type":"butir","text":{"en":"There are chips made for metal, for rope and for high temperature.","id":"Ada chip khusus untuk logam, tali, dan suhu tinggi.","ko":"금속용, 로프용, 고온용으로 만든 칩이 있습니다.","ja":"金属用、ロープ用、高温用に作られたチップがあります。","ar":"توجد شرائح مصنوعة للمعادن وللحبال ولدرجات الحرارة العالية."}},
+"nfc-vs-qr-barcode/perbandingan.butir-16":{"type":"butir","text":{"en":"Cost","id":"Biaya","ko":"비용","ja":"費用","ar":"التكلفة"}},
+"nfc-vs-qr-barcode/perbandingan.butir-17":{"type":"butir","text":{"en":"Very low per sticker.","id":"Sangat murah per stiker.","ko":"스티커당 매우 낮습니다.","ja":"ステッカー1枚あたりはごくわずかです。","ar":"منخفضة جدًا لكل ملصق."}},
+"nfc-vs-qr-barcode/perbandingan.butir-18":{"type":"butir","text":{"en":"From Rp20,000 per chip.","id":"Mulai Rp20,000 per chip.","ko":"칩당 Rp20,000부터.","ja":"チップ1個あたり Rp20,000 から。","ar":"بدءًا من Rp20,000 لكل شريحة."}},
+"nfc-vs-qr-barcode/cukup-barcode.judul-1":{"type":"judul","text":{"en":"When a barcode or a QR code is enough","id":"Kapan barcode atau QR sudah cukup","ko":"바코드나 QR 코드로 충분한 경우","ja":"バーコードや QR コードで十分な場合","ar":"متى يكفي الباركود أو رمز QR"}},
+"nfc-vs-qr-barcode/cukup-barcode.paragraf-1":{"type":"paragraf","text":{"en":"For items that are cheap, are not safety items and need no one-by-one proof in an audit. Examples are consumables and warehouse stock that is counted by quantity.","id":"Untuk barang yang murah, tidak menyangkut keselamatan, dan tidak perlu dibuktikan satu per satu saat audit. Contohnya barang habis pakai dan stok gudang yang dihitung per jumlah.","ko":"저렴하고, 안전 물품이 아니며, 감사에서 개별 증빙이 필요 없는 물품에 적합합니다. 예를 들면 소모품과 수량으로 세는 창고 재고입니다.","ja":"安価で、安全用の物品ではなく、監査で1件ごとの証明が要らない物品に向いています。例は、消耗品や、数量で数える倉庫の在庫です。","ar":"للعناصر الرخيصة التي ليست من عناصر السلامة ولا تحتاج إلى إثبات لكل قطعة على حدة في التدقيق. من أمثلتها المواد الاستهلاكية ومخزون المستودع الذي يُحصى بالكمية."}},
+"nfc-vs-qr-barcode/lebih-tepat-nfc.judul-1":{"type":"judul","text":{"en":"When an NFC chip fits better","id":"Kapan chip NFC lebih tepat","ko":"NFC 칩이 더 적합한 경우","ja":"NFC チップのほうが合う場合","ar":"متى تكون شريحة NFC أنسب"}},
+"nfc-vs-qr-barcode/lebih-tepat-nfc.paragraf-1":{"type":"paragraf","text":{"en":"For equipment whose history must stay with one unit: fall protection, equipment with periodic inspections, and items that change hands. Because the UID cannot be copied, the record of one tool cannot be claimed by another.","id":"Untuk alat yang riwayatnya harus melekat ke satu unit: alat pelindung jatuh, alat yang diinspeksi berkala, dan barang yang berpindah tangan. Karena UID tidak bisa disalin, rekam satu alat tidak bisa diakui alat lain.","ko":"이력이 한 개체에 계속 붙어 있어야 하는 장비에 적합합니다. 추락 방지 장비, 정기 점검이 있는 장비, 보관자가 바뀌는 물품입니다. UID는 복사할 수 없으므로 한 장비의 기록을 다른 장비의 것이라고 할 수 없습니다.","ja":"履歴が1つの個体に付いていなければならない用具に向いています。墜落防止用具、定期点検のある用具、人から人へ渡る物品です。UID はコピーできないため、ある用具の記録を別の用具のものとすることはできません。","ar":"للمعدات التي يجب أن يبقى سجلها مع قطعة واحدة: معدات الحماية من السقوط، والمعدات ذات الفحوصات الدورية، والعناصر التي تنتقل من يد إلى يد. ولأن معرّف UID لا يمكن نسخه، لا يمكن أن يُنسب سجل أداة إلى أداة أخرى."}},
+"nfc-vs-qr-barcode/cara-abhitek.judul-1":{"type":"judul","text":{"en":"How ABHITEK uses it","id":"Cara ABHITEK memakainya","ko":"ABHITEK에서 사용하는 방식","ja":"ABHITEK での使い方","ar":"كيف يستخدمها ABHITEK"}},
+"nfc-vs-qr-barcode/cara-abhitek.paragraf-1":{"type":"paragraf","text":{"en":"Each item has an internal code that can be typed and one locked NFC chip. The internal code and the serial number of the maker are kept in two separate fields. The chip is read by an Android phone with NFC or a laptop NFC reader; on an iPhone, the record of the item opens with its code.","id":"Setiap barang punya kode internal yang bisa diketik dan satu chip NFC yang dikunci. Kode internal dan nomor seri pabrikan disimpan di dua kolom yang berbeda. Chip dibaca dari ponsel Android ber-NFC atau reader NFC laptop; di iPhone, rekam barang dibuka dengan kodenya.","ko":"물품마다 입력할 수 있는 내부 코드와 잠긴 NFC 칩 하나가 있습니다. 내부 코드와 제조사 일련번호는 서로 다른 두 필드에 보관됩니다. 칩은 NFC가 있는 Android 휴대폰이나 노트북용 NFC 리더기로 읽습니다. iPhone에서는 코드로 물품의 기록을 엽니다.","ja":"各物品には、入力できる内部コードと、ロックされた NFC チップが1枚あります。内部コードとメーカーのシリアル番号は、別々の2つの項目に保管されます。チップは、NFC 搭載の Android スマートフォンまたは ノートPC用 NFC リーダーで読み取ります。iPhone では、コードで物品の記録が開きます。","ar":"لكل عنصر رمز داخلي يمكن كتابته وشريحة NFC واحدة مقفلة. يُحفظ الرمز الداخلي والرقم التسلسلي من المصنّع في حقلين منفصلين. يقرأ الشريحة هاتف Android يدعم NFC أو قارئ NFC للحاسوب المحمول؛ وعلى iPhone يُفتح سجل العنصر برمزه."}},
+"nfc-vs-qr-barcode/tanya.judul-1":{"type":"judul","text":{"en":"Questions about chips","id":"Pertanyaan tentang chip","ko":"칩에 관한 질문","ja":"チップについての質問","ar":"أسئلة عن الشرائح"}},
+"nfc-vs-qr-barcode/baca-juga.paragraf-1":{"type":"paragraf","text":{"en":"Read next","id":"Baca juga","ko":"다음 읽을거리","ja":"次に読む","ar":"اقرأ أيضًا"}},
+"nfc-vs-qr-barcode/baca-juga.ke-inspeksi-apd":{"type":"tombol","text":{"en":"PPE Inspections","id":"Inspeksi APD","ko":"보호구 점검","ja":"保護具の点検","ar":"فحوصات معدات الوقاية الشخصية"},"link":"/inspeksi-apd.html"},
+"nfc-vs-qr-barcode/baca-juga.ke-inventaris-kantor":{"type":"tombol","text":{"en":"Office Inventory","id":"Inventaris Kantor","ko":"사무실 비품 관리","ja":"オフィス備品管理","ar":"جرد المكتب"},"link":"/inventaris-kantor.html"},
+"nfc-vs-qr-barcode/baca-juga.ke-faq":{"type":"tombol","text":{"en":"FAQ","id":"Pertanyaan Umum","ko":"자주 묻는 질문","ja":"よくある質問","ar":"الأسئلة الشائعة"},"link":"/faq.html"},
+"nfc-vs-qr-barcode/baca-juga.ke-istilah":{"type":"tombol","text":{"en":"Glossary","id":"Istilah","ko":"용어집","ja":"用語集","ar":"مسرد المصطلحات"},"link":"/istilah.html"},
+"nfc-vs-qr-barcode/baca-juga.ke-pembaruan":{"type":"tombol","text":{"en":"Updates","id":"Pembaruan","ko":"업데이트","ja":"更新情報","ar":"التحديثات"},"link":"/pembaruan.html"},
+"nfc-vs-qr-barcode/baca-juga.tombol-1":{"type":"tombol","text":{"en":"Chips & Pricing","id":"Chip & Harga","ko":"칩 및 가격","ja":"チップと価格","ar":"الشرائح والأسعار"},"link":"/harga.html"},
+"faq/meta.judul":{"type":"teks","text":{"en":"ABHITEK FAQ: Pricing, Chips and Data | ABHITEK","id":"Pertanyaan Umum tentang ABHITEK: Harga, Chip, Data | ABHITEK","ko":"ABHITEK 자주 묻는 질문: 가격, 칩, 데이터 | ABHITEK","ja":"ABHITEK よくある質問：価格、チップ、データ | ABHITEK","ar":"الأسئلة الشائعة عن ABHITEK: الأسعار والشرائح والبيانات | ABHITEK"}},
+"faq/pembuka.judul-1":{"type":"judul","text":{"en":"Frequently asked questions about ABHITEK","id":"Pertanyaan umum tentang ABHITEK","ko":"ABHITEK에 관해 자주 묻는 질문","ja":"ABHITEK についてのよくある質問","ar":"الأسئلة الشائعة عن ABHITEK"}},
+"faq/pembuka.paragraf-1":{"type":"paragraf","text":{"en":"Short answers to what people ask most. If your question is not here, send it through the form on the Chips & Pricing page.","id":"Jawaban singkat untuk hal yang paling sering ditanyakan. Kalau pertanyaan Anda belum ada di sini, kirim lewat formulir di halaman Chip & Harga.","ko":"가장 많이 묻는 질문에 대한 짧은 답변입니다. 찾는 질문이 없으면 ‘칩 및 가격’ 페이지의 양식으로 보내세요.","ja":"よく寄せられる質問への短い回答です。ここに質問がない場合は、「チップと価格」ページのフォームから送信してください。","ar":"إجابات قصيرة عن أكثر ما يسأل عنه الناس. إذا لم تجد سؤالك هنا، أرسله عبر النموذج في صفحة «الشرائح والأسعار»."}},
+"faq/tentang.judul-1":{"type":"judul","text":{"en":"About ABHITEK","id":"Tentang ABHITEK","ko":"ABHITEK 소개","ja":"ABHITEK について","ar":"عن ABHITEK"}},
+"situs/tanya.apa":{"type":"butir","text":{"en":"What is ABHITEK?","id":"Apa itu ABHITEK?","ko":"ABHITEK은 무엇입니까?","ja":"ABHITEK とは何ですか？","ar":"ما هو ABHITEK؟"}},
+"situs/tanya.apa-jawaban":{"type":"paragraf","text":{"en":"ABHITEK is an app that keeps the records of safety equipment and office inventory. Each item gets one NFC chip that is locked to it. Tap a phone on the chip and the record of the item opens: its holder, inspections, maintenance and condition.","id":"ABHITEK adalah aplikasi pencatatan alat keselamatan dan inventaris kantor. Setiap barang diberi satu chip NFC yang dikunci ke barang itu. Tempelkan ponsel ke chip, dan rekam barangnya terbuka: pemegang, inspeksi, perawatan, dan kondisinya.","ko":"ABHITEK은 안전 장비와 사무실 비품의 기록을 보관하는 앱입니다. 물품마다 NFC 칩 하나가 붙고, 칩은 그 물품에 잠깁니다. 휴대폰으로 칩을 탭하면 물품의 기록이 열립니다. 보관자, 점검, 유지보수, 상태를 볼 수 있습니다.","ja":"ABHITEK は、安全用具とオフィス備品の記録を保管するアプリです。物品ごとに NFC チップを1枚付け、その物品にロックします。スマートフォンでチップをタップすると、物品の記録が開きます。保管者、点検、保守、状態がわかります。","ar":"ABHITEK تطبيق يحفظ سجلات معدات السلامة وموجودات المكتب. لكل عنصر شريحة NFC واحدة مقفلة عليه. المس الشريحة بالهاتف فيُفتح سجل العنصر: صاحب عهدته وفحوصاته وصيانته وحالته."}},
+"situs/tanya.siapa":{"type":"butir","text":{"en":"Who is ABHITEK for?","id":"Untuk siapa ABHITEK dibuat?","ko":"ABHITEK은 누구를 위한 것입니까?","ja":"ABHITEK は誰のためのものですか？","ar":"لمن ABHITEK؟"}},
+"situs/tanya.siapa-jawaban":{"type":"paragraf","text":{"en":"For safety and rope access teams that manage harnesses, helmets, carabiners and rope, and for General Affairs teams that manage office laptops, phones, printers, desks and chairs. One person with their own gear can use it too.","id":"Untuk tim K3 dan rope access yang mengelola harness, helm, karabiner, dan tali, serta tim General Affairs yang mengelola laptop, ponsel, printer, meja, dan kursi kantor. Perorangan dengan alat milik sendiri juga bisa memakainya.","ko":"하네스, 헬멧, 카라비너, 로프를 관리하는 안전팀과 로프 액세스팀, 그리고 사무실의 노트북, 휴대폰, 프린터, 책상, 의자를 관리하는 총무팀을 위한 것입니다. 자신의 장비를 가진 개인도 사용할 수 있습니다.","ja":"ハーネス、ヘルメット、カラビナ、ロープを管理する安全チームとロープアクセスチーム、そしてオフィスのノートパソコン、スマートフォン、プリンター、机、椅子を管理する総務チームのためのものです。自分の用具を持つ個人も使えます。","ar":"لفرق السلامة والوصول بالحبال التي تدير أحزمة الأمان والخوذ وحلقات الكارابينر والحبال، ولفرق الشؤون الإدارية التي تدير الحواسيب المحمولة والهواتف والطابعات والمكاتب والكراسي في المكتب. ويمكن أن يستخدمه أيضًا شخص واحد لديه معداته الخاصة."}},
+"situs/tanya.demo":{"type":"butir","text":{"en":"How can we try ABHITEK?","id":"Bagaimana cara mencoba ABHITEK?","ko":"ABHITEK을 어떻게 체험할 수 있습니까?","ja":"ABHITEK はどうすれば試せますか？","ar":"كيف نجرّب ABHITEK؟"}},
+"situs/tanya.demo-jawaban":{"type":"paragraf","text":{"en":"Sign up free at app.abhitek.net with your email. The app is free for up to 100 active items per organisation. When it fits, start with a Pilot Pack: chips and a reader for your first 50 tools.","id":"Daftar gratis di app.abhitek.net dengan email Anda. Aplikasinya gratis sampai 100 barang aktif per organisasi. Kalau cocok, mulai dengan Paket Pilot: chip dan reader untuk 50 alat pertama.","ko":"app.abhitek.net에서 이메일로 무료 가입하세요. 조직당 활성 장비 100개까지 앱이 무료입니다. 잘 맞는다면 파일럿 팩으로 시작하세요. 첫 장비 50개를 위한 칩과 리더기입니다.","ja":"app.abhitek.net でメールアドレスを使って無料で登録してください。1つの組織につき有効な品目100点までアプリは無料です。合うと感じたら、パイロットパックから始めてください。最初の用具50点分のチップとリーダーです。","ar":"سجّل مجانًا على app.abhitek.net ببريدك الإلكتروني. التطبيق مجاني حتى 100 عنصر نشط لكل مؤسسة. إذا ناسبتك، فابدأ بباقة التجربة الأولية: شرائح وقارئ لأول 50 أداة لديك."}},
+"situs/tanya.bahasa":{"type":"butir","text":{"en":"Which languages does the app come in?","id":"Aplikasi tersedia dalam bahasa apa saja?","ko":"앱은 어떤 언어를 지원합니까?","ja":"アプリはどの言語で使えますか？","ar":"بأي اللغات يتوفر التطبيق؟"}},
+"situs/tanya.bahasa-jawaban":{"type":"paragraf","text":{"en":"Six languages: Indonesian, English, Chinese, Japanese, Korean and Arabic. Each person picks their own language.","id":"Enam bahasa: Indonesia, Inggris, Mandarin, Jepang, Korea, dan Arab. Tiap orang memilih bahasanya sendiri.","ko":"6개 언어입니다. 인도네시아어, 영어, 중국어, 일본어, 한국어, 아랍어. 각자 자신의 언어를 선택합니다.","ja":"6言語です。インドネシア語、英語、中国語、日本語、韓国語、アラビア語。一人ひとりが自分の言語を選択します。","ar":"ست لغات: الإندونيسية والإنجليزية والصينية واليابانية والكورية والعربية. يختار كل شخص لغته."}},
+"situs/tanya.pasangapp":{"type":"butir","text":{"en":"Does the app have to be downloaded from an app store?","id":"Apakah aplikasinya harus diunduh dari toko aplikasi?","ko":"앱 스토어에서 앱을 다운로드해야 합니까?","ja":"アプリはアプリストアからダウンロードする必要がありますか？","ar":"هل يجب تنزيل التطبيق من متجر تطبيقات؟"}},
+"situs/tanya.pasangapp-jawaban":{"type":"paragraf","text":{"en":"No. The desk app and the phone app open in a browser. The phone app can be added to the home screen from that browser.","id":"Tidak. Aplikasi meja kerja dan aplikasi ponsel dibuka dari browser. Aplikasi ponsel bisa dipasang ke layar utama dari browser itu.","ko":"아니요. 데스크 앱과 휴대폰 앱은 브라우저에서 열립니다. 휴대폰 앱은 그 브라우저에서 홈 화면에 추가할 수 있습니다.","ja":"いいえ。デスクアプリもスマートフォンアプリも、ブラウザーで開きます。スマートフォンアプリは、そのブラウザーからホーム画面に追加できます。","ar":"لا. تطبيق المكتب وتطبيق الهاتف يُفتحان في المتصفح. ويمكن إضافة تطبيق الهاتف إلى الشاشة الرئيسية من ذلك المتصفح."}},
+"faq/harga-kuota.judul-1":{"type":"judul","text":{"en":"Pricing and quota","id":"Harga dan kuota","ko":"가격 및 할당량","ja":"価格と上限数","ar":"الأسعار والحصة"}},
+"faq/chip-ponsel.judul-1":{"type":"judul","text":{"en":"Chips and phones","id":"Chip dan ponsel","ko":"칩 및 휴대폰","ja":"チップとスマートフォン","ar":"الشرائح والهواتف"}},
+"faq/inspeksi.judul-1":{"type":"judul","text":{"en":"Inspections","id":"Inspeksi","ko":"점검","ja":"点検","ar":"الفحوصات"}},
+"faq/data.judul-1":{"type":"judul","text":{"en":"Your data","id":"Data Anda","ko":"내 데이터","ja":"あなたのデータ","ar":"بياناتك"}},
+"faq/baca-juga.paragraf-1":{"type":"paragraf","text":{"en":"Read next","id":"Baca juga","ko":"다음 읽을거리","ja":"次に読む","ar":"اقرأ أيضًا"}},
+"faq/baca-juga.ke-inspeksi-apd":{"type":"tombol","text":{"en":"PPE Inspections","id":"Inspeksi APD","ko":"보호구 점검","ja":"保護具の点検","ar":"فحوصات معدات الوقاية الشخصية"},"link":"/inspeksi-apd.html"},
+"faq/baca-juga.ke-inventaris-kantor":{"type":"tombol","text":{"en":"Office Inventory","id":"Inventaris Kantor","ko":"사무실 비품 관리","ja":"オフィス備品管理","ar":"جرد المكتب"},"link":"/inventaris-kantor.html"},
+"faq/baca-juga.ke-nfc-vs-qr-barcode":{"type":"tombol","text":{"en":"NFC, QR or Barcode","id":"NFC, QR, atau Barcode","ko":"NFC, QR 또는 바코드","ja":"NFC、QR、バーコード","ar":"NFC أم QR أم الباركود"},"link":"/nfc-vs-qr-barcode.html"},
+"faq/baca-juga.ke-istilah":{"type":"tombol","text":{"en":"Glossary","id":"Istilah","ko":"용어집","ja":"用語集","ar":"مسرد المصطلحات"},"link":"/istilah.html"},
+"faq/baca-juga.ke-pembaruan":{"type":"tombol","text":{"en":"Updates","id":"Pembaruan","ko":"업데이트","ja":"更新情報","ar":"التحديثات"},"link":"/pembaruan.html"},
+"faq/baca-juga.tombol-1":{"type":"tombol","text":{"en":"Chips & Pricing","id":"Chip & Harga","ko":"칩 및 가격","ja":"チップと価格","ar":"الشرائح والأسعار"},"link":"/harga.html"},
+"istilah/meta.judul":{"type":"teks","text":{"en":"Glossary of Equipment Records and Inventory Terms | ABHITEK","id":"Istilah Pencatatan Alat Keselamatan dan Inventaris | ABHITEK","ko":"장비 기록 및 비품 관리 용어집 | ABHITEK","ja":"用具の記録と備品管理の用語集 | ABHITEK","ar":"مسرد مصطلحات سجلات المعدات والجرد | ABHITEK"}},
+"istilah/pembuka.judul-1":{"type":"judul","text":{"en":"Terms used in equipment records","id":"Istilah dalam pencatatan alat","ko":"장비 기록에 쓰이는 용어","ja":"用具の記録で使う用語","ar":"المصطلحات المستخدمة في سجلات المعدات"}},
+"istilah/pembuka.paragraf-1":{"type":"paragraf","text":{"en":"Short meanings of the terms used in ABHITEK and in the records of safety equipment and office inventory.","id":"Arti singkat istilah yang dipakai di ABHITEK dan dalam pencatatan alat keselamatan serta inventaris kantor.","ko":"ABHITEK과 안전 장비 및 사무실 비품 기록에 쓰이는 용어의 짧은 뜻풀이입니다.","ja":"ABHITEK と、安全用具やオフィス備品の記録で使う用語の短い説明です。","ar":"معانٍ موجزة للمصطلحات المستخدمة في ABHITEK وفي سجلات معدات السلامة وموجودات المكتب."}},
+"istilah/alat.judul-1":{"type":"judul","text":{"en":"Equipment and its checks","id":"Alat dan pemeriksaannya","ko":"장비와 점검","ja":"用具とその点検","ar":"المعدات وفحوصاتها"}},
+"istilah/alat.butir-1":{"type":"butir","text":{"en":"PPE (personal protective equipment)","id":"APD (alat pelindung diri)","ko":"PPE(개인 보호구)","ja":"PPE（個人用保護具）","ar":"معدات الوقاية الشخصية (PPE)"}},
+"istilah/alat.butir-2":{"type":"butir","text":{"en":"Equipment a person wears for protection against hazards at work, for example a helmet, a harness and gloves.","id":"Alat yang dipakai seseorang untuk melindungi diri dari bahaya kerja, misalnya helm, harness, dan sarung tangan.","ko":"작업 중 위험으로부터 보호하기 위해 사람이 착용하는 장비입니다. 예를 들면 헬멧, 하네스, 장갑입니다.","ja":"作業中の危険から身を守るために、人が身に着ける用具です。例：ヘルメット、ハーネス、手袋。","ar":"معدات يرتديها الشخص للوقاية من مخاطر العمل، مثل الخوذة وحزام الأمان والقفازات."}},
+"istilah/alat.butir-3":{"type":"butir","text":{"en":"Rope access","id":"Rope access","ko":"로프 액세스","ja":"ロープアクセス","ar":"الوصول بالحبال"}},
+"istilah/alat.butir-4":{"type":"butir","text":{"en":"A way to work at height with ropes as the means to go up, to go down and to be held. Its equipment includes harnesses, descenders, ascenders, carabiners and rope.","id":"Cara bekerja di ketinggian dengan tali sebagai jalan naik, turun, dan penahan. Alatnya antara lain harness, descender, ascender, karabiner, dan tali.","ko":"로프를 오르고, 내려가고, 몸을 지지하는 수단으로 삼아 높은 곳에서 작업하는 방법입니다. 장비로는 하네스, 디센더, 어센더, 카라비너, 로프가 있습니다.","ja":"ロープを、登る、降りる、体を支える手段として使い、高所で作業する方法です。用具には、ハーネス、ディッセンダー、アッセンダー、カラビナ、ロープがあります。","ar":"طريقة للعمل على ارتفاعات تُستخدم فيها الحبال وسيلةً للصعود والنزول والتثبيت. تشمل معداتها أحزمة الأمان وأدوات النزول وأدوات الصعود وحلقات الكارابينر والحبال."}},
+"istilah/alat.butir-5":{"type":"butir","text":{"en":"Pre-use check","id":"Inspeksi sebelum pakai","ko":"사용 전 점검","ja":"使用前点検","ar":"فحص ما قبل الاستخدام"}},
+"istilah/alat.butir-6":{"type":"butir","text":{"en":"A short check by the user before the equipment is used.","id":"Pemeriksaan singkat oleh pemakai sebelum alat digunakan.","ko":"장비를 사용하기 전에 사용자가 하는 간단한 점검입니다.","ja":"用具を使う前に、使用者が行う短い点検です。","ar":"فحص قصير يجريه المستخدم قبل استخدام المعدات."}},
+"istilah/alat.butir-7":{"type":"butir","text":{"en":"Periodic inspection","id":"Inspeksi berkala","ko":"정기 점검","ja":"定期点検","ar":"الفحص الدوري"}},
+"istilah/alat.butir-8":{"type":"butir","text":{"en":"A thorough examination at set intervals by a competent person, with a recorded result.","id":"Pemeriksaan menyeluruh pada jarak waktu tertentu oleh orang yang kompeten, dengan hasil yang dicatat.","ko":"자격을 갖춘 사람이 정해진 주기로 실시하는 정밀 검사이며, 결과를 기록합니다.","ja":"適任者が決まった間隔で行う詳細な検査で、結果を記録します。","ar":"فحص شامل على فترات محددة يجريه شخص مختص، مع تسجيل النتيجة."}},
+"istilah/alat.butir-9":{"type":"butir","text":{"en":"Inspection checklist","id":"Checklist inspeksi","ko":"점검 체크리스트","ja":"点検チェックリスト","ar":"قائمة تحقق الفحص"}},
+"istilah/alat.butir-10":{"type":"butir","text":{"en":"The list of points to check for one type of equipment. In ABHITEK the checklist follows the type of equipment.","id":"Daftar poin yang diperiksa untuk satu jenis alat. Di ABHITEK, checklist mengikuti jenis alatnya.","ko":"한 종류의 장비에 대해 확인할 항목의 목록입니다. ABHITEK에서는 체크리스트가 장비 종류에 따라 정해집니다.","ja":"1つの種類の用具について、確認する項目の一覧です。ABHITEK では、チェックリストは用具の種類に合わせて決まります。","ar":"قائمة البنود التي تُفحص لنوع واحد من المعدات. في ABHITEK تتبع قائمة التحقق نوع المعدات."}},
+"istilah/alat.butir-11":{"type":"butir","text":{"en":"Held back","id":"Alat ditahan","ko":"보류","ja":"保留","ar":"محجوزة"}},
+"istilah/alat.butir-12":{"type":"butir","text":{"en":"The status of a tool that is damaged or failed its inspection. It cannot be handed over until its repair is recorded as done.","id":"Status alat yang rusak atau tidak lulus inspeksi. Alat ini tidak bisa diserahkan sampai perbaikannya dicatat selesai.","ko":"파손되었거나 점검에서 불합격한 장비의 상태입니다. 수리가 완료된 것으로 기록될 때까지 인수인계할 수 없습니다.","ja":"破損した用具、または点検で不合格になった用具のステータスです。修理が完了したと記録されるまで、引き渡しできません。","ar":"حالة الأداة التالفة أو التي لم تجتز الفحص. لا يمكن تسليمها حتى يُسجَّل اكتمال إصلاحها."}},
+"istilah/rekam.judul-1":{"type":"judul","text":{"en":"Records and identity","id":"Rekam dan identitas","ko":"기록과 식별","ja":"記録と識別","ar":"السجلات والهوية"}},
+"istilah/rekam.butir-1":{"type":"butir","text":{"en":"Equipment record","id":"Rekam alat","ko":"장비 기록","ja":"用具の記録","ar":"سجل المعدات"}},
+"istilah/rekam.butir-2":{"type":"butir","text":{"en":"One sheet of history for one tool: purchase, registration, holders, inspections, maintenance, until the tool is disposed of.","id":"Satu lembar riwayat untuk satu alat: pembelian, pendaftaran, pemegang, inspeksi, perawatan, sampai alat dilepas.","ko":"장비 하나에 대한 한 장의 이력입니다. 구매, 등록, 보관자, 점검, 유지보수가 장비가 폐기될 때까지 이어집니다.","ja":"1つの用具についての、1枚の履歴です。購入、登録、保管者、点検、保守と、用具が廃棄されるまで続きます。","ar":"صفحة تاريخ واحدة لأداة واحدة: الشراء، والتسجيل، وأصحاب العهدة، والفحوصات، والصيانة، إلى أن تُستبعد الأداة."}},
+"istilah/rekam.butir-3":{"type":"butir","text":{"en":"NFC chip","id":"Chip NFC","ko":"NFC 칩","ja":"NFC チップ","ar":"شريحة NFC"}},
+"istilah/rekam.butir-4":{"type":"butir","text":{"en":"A small chip without a battery that a phone or a reader reads from a few centimetres away.","id":"Chip kecil tanpa baterai yang dibaca dari jarak beberapa sentimeter oleh ponsel atau reader.","ko":"배터리가 없는 작은 칩으로, 휴대폰이나 리더기가 몇 센티미터 거리에서 읽습니다.","ja":"電池のない小さなチップで、スマートフォンやリーダーが数センチの距離から読み取ります。","ar":"شريحة صغيرة بلا بطارية يقرؤها الهاتف أو القارئ من مسافة بضعة سنتيمترات."}},
+"istilah/rekam.butir-5":{"type":"butir","text":{"en":"UID","id":"UID","ko":"UID","ja":"UID","ar":"UID"}},
+"istilah/rekam.butir-6":{"type":"butir","text":{"en":"The unique number that the factory puts into an NFC chip. This number cannot be changed.","id":"Nomor unik yang ditanam pabrik ke dalam chip NFC. Nomor ini tidak bisa diubah.","ko":"공장에서 NFC 칩에 넣는 고유 번호입니다. 이 번호는 변경할 수 없습니다.","ja":"工場が NFC チップに入れる固有の番号です。この番号は変更できません。","ar":"الرقم الفريد الذي يضعه المصنع في شريحة NFC. لا يمكن تغيير هذا الرقم."}},
+"istilah/rekam.butir-7":{"type":"butir","text":{"en":"Internal code","id":"Kode internal","ko":"내부 코드","ja":"内部コード","ar":"الرمز الداخلي"}},
+"istilah/rekam.butir-8":{"type":"butir","text":{"en":"The code your organisation gives to an item, for example ORG1-APD-0451. It is not the serial number of the maker.","id":"Kode yang diberikan organisasi Anda ke sebuah barang, misalnya ORG1-APD-0451. Berbeda dari nomor seri pabrikan.","ko":"조직이 물품에 부여하는 코드입니다. 예: ORG1-APD-0451. 제조사 일련번호가 아닙니다.","ja":"組織が物品に付けるコードです。例：ORG1-APD-0451。メーカーのシリアル番号ではありません。","ar":"الرمز الذي تعطيه مؤسستك لعنصر، مثل ORG1-APD-0451. وهو ليس الرقم التسلسلي من المصنّع."}},
+"istilah/rekam.butir-9":{"type":"butir","text":{"en":"Maker serial number","id":"Nomor seri pabrikan","ko":"제조사 일련번호","ja":"メーカーのシリアル番号","ar":"الرقم التسلسلي من المصنّع"}},
+"istilah/rekam.butir-10":{"type":"butir","text":{"en":"The number the maker prints on the equipment. It is kept in its own field, apart from the internal code.","id":"Nomor yang dicetak pabrikan pada alat. Disimpan di kolom tersendiri, terpisah dari kode internal.","ko":"제조사가 장비에 인쇄하는 번호입니다. 내부 코드와 별도로 자체 필드에 보관됩니다.","ja":"メーカーが用具に印字する番号です。内部コードとは別の、専用の項目に保管されます。","ar":"الرقم الذي يطبعه المصنّع على المعدات. يُحفظ في حقل خاص به، منفصل عن الرمز الداخلي."}},
+"istilah/rekam.butir-11":{"type":"butir","text":{"en":"Main catalogue","id":"Katalog utama","ko":"중앙 카탈로그","ja":"中央カタログ","ar":"الكتالوج الرئيسي"}},
+"istilah/rekam.butir-12":{"type":"butir","text":{"en":"The list of models from makers that can be picked when an item is registered, so nobody types the specification again.","id":"Daftar model alat dari pabrikan yang bisa dipilih saat mendaftarkan barang, supaya spesifikasi tidak diketik ulang.","ko":"물품을 등록할 때 선택할 수 있는 제조사 모델의 목록입니다. 누구도 사양을 다시 입력하지 않습니다.","ja":"物品の登録時に選べる、メーカーの型式の一覧です。誰も仕様を入力し直す必要がありません。","ar":"قائمة طرازات المصنّعين التي يمكن الاختيار منها عند تسجيل عنصر، فلا يكتب أحد المواصفات من جديد."}},
+"istilah/proses.judul-1":{"type":"judul","text":{"en":"People and process","id":"Orang dan proses","ko":"사람과 절차","ja":"人と手順","ar":"الأشخاص والإجراءات"}},
+"istilah/proses.butir-1":{"type":"butir","text":{"en":"Handover","id":"Serah-terima","ko":"인수인계","ja":"引き渡し","ar":"التسليم"}},
+"istilah/proses.butir-2":{"type":"butir","text":{"en":"The move of an item from one holder to another. It is recorded after the receiver confirms.","id":"Perpindahan barang dari satu pemegang ke pemegang lain. Tercatat setelah penerima mengonfirmasi.","ko":"물품이 한 보관자에서 다른 보관자로 넘어가는 것입니다. 받는 사람이 확인한 뒤에 기록됩니다.","ja":"物品が、ある保管者から別の保管者へ移ることです。受取人が確認した後に記録されます。","ar":"انتقال عنصر من صاحب عهدة إلى آخر. يُسجَّل بعد أن يؤكد المستلم."}},
+"istilah/proses.butir-3":{"type":"butir","text":{"en":"Holder","id":"Pemegang","ko":"보관자","ja":"保管者","ar":"صاحب العهدة"}},
+"istilah/proses.butir-4":{"type":"butir","text":{"en":"The person who is responsible for an item at the moment.","id":"Orang yang sedang bertanggung jawab atas sebuah barang.","ko":"현재 물품을 책임지고 있는 사람입니다.","ja":"現在、その物品に責任を持つ人です。","ar":"الشخص المسؤول عن العنصر في الوقت الحالي."}},
+"istilah/proses.butir-5":{"type":"butir","text":{"en":"Audit trail","id":"Jejak audit","ko":"감사 기록","ja":"監査ログ","ar":"سجل التدقيق"}},
+"istilah/proses.butir-6":{"type":"butir","text":{"en":"The record of every change: who, when and what was changed. ABHITEK keeps it at least 5 years.","id":"Catatan setiap perubahan: siapa, kapan, dan apa yang diubah. Di ABHITEK disimpan minimal 5 tahun.","ko":"모든 변경에 대한 기록입니다. 누가, 언제, 무엇을 변경했는지 남습니다. ABHITEK은 이를 최소 5년간 보관합니다.","ja":"すべての変更の記録です。誰が、いつ、何を変更したかが残ります。ABHITEK はこれを5年以上保管します。","ar":"سجل كل تغيير: مَن، ومتى، وما الذي تغيّر. يحفظه ABHITEK 5 سنوات على الأقل."}},
+"istilah/proses.butir-7":{"type":"butir","text":{"en":"General Affairs","id":"General Affairs","ko":"총무","ja":"総務","ar":"الشؤون الإدارية"}},
+"istilah/proses.butir-8":{"type":"butir","text":{"en":"The office department that looks after items, rooms and work facilities.","id":"Bagian di kantor yang mengurus barang, ruang, dan fasilitas kerja.","ko":"물품, 공간, 업무 시설을 관리하는 사무 부서입니다.","ja":"物品、部屋、業務用の設備を管理する、オフィスの部門です。","ar":"قسم في المكتب يعتني بالعناصر والغرف ومرافق العمل."}},
+"istilah/proses.butir-9":{"type":"butir","text":{"en":"Occupational safety and health","id":"K3","ko":"산업안전보건","ja":"労働安全衛生","ar":"السلامة والصحة المهنية"}},
+"istilah/proses.butir-10":{"type":"butir","text":{"en":"The safety and health of people at work. The safety team looks after safety equipment and its inspections.","id":"Keselamatan dan kesehatan kerja. Tim K3 mengurus alat keselamatan dan inspeksinya.","ko":"일하는 사람들의 안전과 건강입니다. 안전팀이 안전 장비와 그 점검을 관리합니다.","ja":"働く人の安全と健康のことです。安全チームが、安全用具とその点検を管理します。","ar":"سلامة الأشخاص وصحتهم في العمل. يعتني فريق السلامة بمعدات السلامة وفحوصاتها."}},
+"istilah/proses.butir-11":{"type":"butir","text":{"en":"Item quota","id":"Kuota barang","ko":"물품 할당량","ja":"物品の上限数","ar":"حصة العناصر"}},
+"istilah/proses.butir-12":{"type":"butir","text":{"en":"The number of active items an account can record. The free quota is 100 items per organisation; a quota pack adds to that number for 6, 12 or 24 months.","id":"Jumlah barang aktif yang bisa dicatat sebuah akun. Kuota gratis 100 barang per organisasi; paket kuota menambah jumlah itu untuk 6, 12, atau 24 bulan.","ko":"계정이 기록할 수 있는 활성 물품의 수입니다. 무료 할당량은 조직당 물품 100개이며, 할당량 팩은 6, 12 또는 24개월 동안 그 수에 더해집니다.","ja":"1つのアカウントで記録できる有効な物品の数です。無料枠は1組織あたり物品100件で、上限追加パックは6か月、12か月、または24か月の間、その数に加算されます。","ar":"عدد العناصر النشطة التي يستطيع الحساب تسجيلها. الحصة المجانية 100 عنصر لكل مؤسسة؛ وباقة الحصة تزيد هذا العدد لمدة 6 أو 12 أو 24 شهرًا."}},
+"istilah/baca-juga.paragraf-1":{"type":"paragraf","text":{"en":"Read next","id":"Baca juga","ko":"다음 읽을거리","ja":"次に読む","ar":"اقرأ أيضًا"}},
+"istilah/baca-juga.ke-inspeksi-apd":{"type":"tombol","text":{"en":"PPE Inspections","id":"Inspeksi APD","ko":"보호구 점검","ja":"保護具の点検","ar":"فحوصات معدات الوقاية الشخصية"},"link":"/inspeksi-apd.html"},
+"istilah/baca-juga.ke-inventaris-kantor":{"type":"tombol","text":{"en":"Office Inventory","id":"Inventaris Kantor","ko":"사무실 비품 관리","ja":"オフィス備品管理","ar":"جرد المكتب"},"link":"/inventaris-kantor.html"},
+"istilah/baca-juga.ke-nfc-vs-qr-barcode":{"type":"tombol","text":{"en":"NFC, QR or Barcode","id":"NFC, QR, atau Barcode","ko":"NFC, QR 또는 바코드","ja":"NFC、QR、バーコード","ar":"NFC أم QR أم الباركود"},"link":"/nfc-vs-qr-barcode.html"},
+"istilah/baca-juga.ke-faq":{"type":"tombol","text":{"en":"FAQ","id":"Pertanyaan Umum","ko":"자주 묻는 질문","ja":"よくある質問","ar":"الأسئلة الشائعة"},"link":"/faq.html"},
+"istilah/baca-juga.ke-pembaruan":{"type":"tombol","text":{"en":"Updates","id":"Pembaruan","ko":"업데이트","ja":"更新情報","ar":"التحديثات"},"link":"/pembaruan.html"},
+"istilah/baca-juga.tombol-1":{"type":"tombol","text":{"en":"Chips & Pricing","id":"Chip & Harga","ko":"칩 및 가격","ja":"チップと価格","ar":"الشرائح والأسعار"},"link":"/harga.html"},
+"pembaruan/meta.judul":{"type":"teks","text":{"en":"ABHITEK Updates: What Is New in the App and the Site | ABHITEK","id":"Pembaruan ABHITEK: Yang Baru di Aplikasi dan Situs | ABHITEK","ko":"ABHITEK 업데이트: 앱과 사이트의 새로운 내용 | ABHITEK","ja":"ABHITEK 更新情報：アプリとサイトの新着 | ABHITEK","ar":"تحديثات ABHITEK: الجديد في التطبيق والموقع | ABHITEK"}},
+"pembaruan/pembuka.judul-1":{"type":"judul","text":{"en":"ABHITEK updates","id":"Pembaruan ABHITEK","ko":"ABHITEK 업데이트","ja":"ABHITEK の更新情報","ar":"تحديثات ABHITEK"}},
+"pembaruan/pembuka.paragraf-1":{"type":"paragraf","text":{"en":"Short notes on what changed in the app, the catalogue and the site. The newest is on top.","id":"Catatan singkat tentang yang berubah di aplikasi, katalog, dan situs. Yang terbaru ada di atas.","ko":"앱, 카탈로그, 사이트에서 바뀐 내용을 짧게 적었습니다. 최신 항목이 맨 위에 있습니다.","ja":"アプリ、カタログ、サイトの変更点を短くまとめています。新しいものが上です。","ar":"ملاحظات قصيرة عما تغيّر في التطبيق والكتالوج والموقع. الأحدث في الأعلى."}},
+"pembaruan/desember-2026.judul-1":{"type":"judul","text":{"en":"December 2026","id":"Desember 2026","ko":"2026년 12월","ja":"2026年12月","ar":"ديسمبر 2026"}},
+"pembaruan/desember-2026.2026-12-03-1":{"type":"teks","text":{"en":"The demo is closed","id":"Demo ditutup","ko":"데모 종료","ja":"デモの終了","ar":"إغلاق النسخة التجريبية"}},
+"pembaruan/desember-2026.2026-12-03-1-isi":{"type":"paragraf","text":{"en":"The demo at app.abhitek.co is closed. Its links now open the app at app.abhitek.net, where you can sign up free.","id":"Demo di app.abhitek.co ditutup. Tautannya kini membuka aplikasi di app.abhitek.net, tempat Anda bisa mendaftar gratis.","ko":"app.abhitek.co의 데모는 종료되었습니다. 이제 해당 링크는 app.abhitek.net의 앱을 열며, 그곳에서 무료로 가입할 수 있습니다.","ja":"app.abhitek.co のデモは終了しました。そのリンクは現在 app.abhitek.net のアプリを開き、そこで無料で登録できます。","ar":"أُغلقت النسخة التجريبية على app.abhitek.co. تفتح روابطها الآن التطبيق على app.abhitek.net، حيث يمكنك التسجيل مجانًا."}},
+"pembaruan/november-2026.judul-1":{"type":"judul","text":{"en":"November 2026","id":"November 2026","ko":"2026년 11월","ja":"2026年11月","ar":"نوفمبر 2026"}},
+"pembaruan/november-2026.2026-11-24-2":{"type":"teks","text":{"en":"New addresses","id":"Alamat baru","ko":"새 주소","ja":"新しいアドレス","ar":"عناوين جديدة"}},
+"pembaruan/november-2026.2026-11-24-2-isi":{"type":"paragraf","text":{"en":"The site moved to abhitek.co and the app demo to app.abhitek.co. Old links are forwarded to the new addresses.","id":"Situs pindah ke abhitek.co dan demo aplikasi ke app.abhitek.co. Tautan lama diteruskan ke alamat baru.","ko":"사이트는 abhitek.co로, 앱 데모는 app.abhitek.co로 옮겼습니다. 이전 링크는 새 주소로 전달됩니다.","ja":"サイトは abhitek.co に、アプリのデモは app.abhitek.co に移りました。古いリンクは新しいアドレスに転送されます。","ar":"انتقل الموقع إلى abhitek.co والنسخة التجريبية من التطبيق إلى app.abhitek.co. تُحوَّل الروابط القديمة إلى العناوين الجديدة."}},
+"pembaruan/november-2026.2026-11-24-1":{"type":"teks","text":{"en":"The site in five languages","id":"Situs dalam lima bahasa","ko":"5개 언어로 제공되는 사이트","ja":"サイトが5言語に対応","ar":"الموقع بخمس لغات"}},
+"pembaruan/november-2026.2026-11-24-1-isi":{"type":"paragraf","text":{"en":"The site is available in Indonesian, English, Korean, Japanese and Arabic, with guide pages and a questions page.","id":"Situs tersedia dalam bahasa Indonesia, Inggris, Korea, Jepang, dan Arab, dengan halaman panduan dan pertanyaan umum.","ko":"사이트는 인도네시아어, 영어, 한국어, 일본어, 아랍어로 제공되며, 가이드 페이지와 질문 페이지가 있습니다.","ja":"サイトは、インドネシア語、英語、韓国語、日本語、アラビア語で利用できます。ガイドページと質問ページもあります。","ar":"الموقع متاح بالإندونيسية والإنجليزية والكورية واليابانية والعربية، مع صفحات أدلة وصفحة أسئلة."}},
+"pembaruan/november-2026.2026-11-21-1":{"type":"teks","text":{"en":"A shorter menu","id":"Menu yang lebih ringkas","ko":"더 짧아진 메뉴","ja":"短くなったメニュー","ar":"قائمة أقصر"}},
+"pembaruan/november-2026.2026-11-21-1-isi":{"type":"paragraf","text":{"en":"The site menu has three items: Tool Catalogue, The App, and Chips & Pricing. The chip page joined the pricing page.","id":"Menu situs menjadi tiga: Katalog Alat, Aplikasi, serta Chip & Harga. Halaman chip bergabung dengan halaman harga.","ko":"사이트 메뉴는 ‘장비 카탈로그’, ‘앱’, ‘칩 및 가격’ 세 항목입니다. 칩 페이지는 가격 페이지에 합쳐졌습니다.","ja":"サイトのメニューは、「用具カタログ」「アプリ」「チップと価格」の3項目です。チップのページは価格のページに統合されました。","ar":"في قائمة الموقع ثلاثة بنود: «كتالوج الأدوات» و«التطبيق» و«الشرائح والأسعار». وانضمت صفحة الشرائح إلى صفحة الأسعار."}},
+"pembaruan/november-2026.2026-11-20-2":{"type":"teks","text":{"en":"Office equipment joins the catalogue","id":"Alat kantor masuk katalog","ko":"사무실 비품이 카탈로그에 추가되었습니다","ja":"オフィス備品がカタログに加わりました","ar":"معدات المكتب تنضم إلى الكتالوج"}},
+"pembaruan/november-2026.2026-11-20-2-isi":{"type":"paragraf","text":{"en":"The main catalogue gained 275 office models from 12 makers: laptops, monitors, phones, printers, chairs, desks and more.","id":"Katalog utama bertambah 275 model alat kantor dari 12 pabrikan: laptop, monitor, ponsel, printer, kursi, meja, dan lainnya.","ko":"중앙 카탈로그에 12개 제조사의 사무실 비품 모델 275개가 추가되었습니다. 노트북, 모니터, 휴대폰, 프린터, 의자, 책상 등입니다.","ja":"中央カタログに、12メーカーのオフィス備品275型式が加わりました。ノートパソコン、モニター、スマートフォン、プリンター、椅子、机などです。","ar":"أُضيف إلى الكتالوج الرئيسي 275 طرازًا مكتبيًا من 12 شركة مصنّعة: الحواسيب المحمولة والشاشات والهواتف والطابعات والكراسي والمكاتب وغيرها."}},
+"pembaruan/november-2026.2026-11-20-1":{"type":"teks","text":{"en":"A new look for the phone app","id":"Tampilan baru aplikasi ponsel","ko":"휴대폰 앱의 새로운 모습","ja":"スマートフォンアプリの新しいデザイン","ar":"مظهر جديد لتطبيق الهاتف"}},
+"pembaruan/november-2026.2026-11-20-1-isi":{"type":"paragraf","text":{"en":"The bottom buttons of the phone app were tidied: yellow marks actions only, and the buttons no longer cover the page.","id":"Tombol bawah aplikasi ponsel dirapikan: kuning hanya untuk tindakan, dan isi halaman tidak lagi tertutup tombol.","ko":"휴대폰 앱의 하단 버튼을 정리했습니다. 노란색은 동작에만 쓰이고, 버튼이 더 이상 페이지를 가리지 않습니다.","ja":"スマートフォンアプリの下部のボタンを整理しました。黄色は操作だけを示し、ボタンがページを覆うこともなくなりました。","ar":"رُتّبت الأزرار السفلية في تطبيق الهاتف: الأصفر يميّز الإجراءات فقط، ولم تعد الأزرار تغطي الصفحة."}},
+"pembaruan/november-2026.2026-11-19-1":{"type":"teks","text":{"en":"Item list with location and photos","id":"Daftar barang dengan lokasi dan foto","ko":"위치와 사진이 있는 물품 목록","ja":"場所と写真付きの物品一覧","ar":"قائمة العناصر مع الموقع والصور"}},
+"pembaruan/november-2026.2026-11-19-1-isi":{"type":"paragraf","text":{"en":"In the desk app the location of an item shows as a path, and the item list can be seen as a photo gallery.","id":"Di aplikasi meja kerja, lokasi barang tampil sebagai jalur, dan daftar barang bisa dilihat sebagai galeri foto.","ko":"데스크 앱에서는 물품의 위치가 경로로 표시되고, 물품 목록을 사진 갤러리로 볼 수 있습니다.","ja":"デスクアプリでは、物品の場所が階層で表示され、物品一覧を写真ギャラリーとして見られます。","ar":"في تطبيق المكتب يظهر موقع العنصر على شكل مسار، ويمكن عرض قائمة العناصر كمعرض صور."}},
+"pembaruan/baca-juga.paragraf-1":{"type":"paragraf","text":{"en":"Read next","id":"Baca juga","ko":"다음 읽을거리","ja":"次に読む","ar":"اقرأ أيضًا"}},
+"pembaruan/baca-juga.ke-inspeksi-apd":{"type":"tombol","text":{"en":"PPE Inspections","id":"Inspeksi APD","ko":"보호구 점검","ja":"保護具の点検","ar":"فحوصات معدات الوقاية الشخصية"},"link":"/inspeksi-apd.html"},
+"pembaruan/baca-juga.ke-inventaris-kantor":{"type":"tombol","text":{"en":"Office Inventory","id":"Inventaris Kantor","ko":"사무실 비품 관리","ja":"オフィス備品管理","ar":"جرد المكتب"},"link":"/inventaris-kantor.html"},
+"pembaruan/baca-juga.ke-nfc-vs-qr-barcode":{"type":"tombol","text":{"en":"NFC, QR or Barcode","id":"NFC, QR, atau Barcode","ko":"NFC, QR 또는 바코드","ja":"NFC、QR、バーコード","ar":"NFC أم QR أم الباركود"},"link":"/nfc-vs-qr-barcode.html"},
+"pembaruan/baca-juga.ke-faq":{"type":"tombol","text":{"en":"FAQ","id":"Pertanyaan Umum","ko":"자주 묻는 질문","ja":"よくある質問","ar":"الأسئلة الشائعة"},"link":"/faq.html"},
+"pembaruan/baca-juga.ke-istilah":{"type":"tombol","text":{"en":"Glossary","id":"Istilah","ko":"용어집","ja":"用語集","ar":"مسرد المصطلحات"},"link":"/istilah.html"},
+"pembaruan/baca-juga.tombol-1":{"type":"tombol","text":{"en":"Chips & Pricing","id":"Chip & Harga","ko":"칩 및 가격","ja":"チップと価格","ar":"الشرائح والأسعار"},"link":"/harga.html"},
+"index/meta.deskripsi":{"type":"paragraf","text":{"en":"Each tool gets one locked NFC chip. Tap a phone on it to see its holder, its inspections and whether it is fit for use. Free up to 100 items per organisation.","id":"Setiap alat diberi satu chip NFC yang dikunci. Tempelkan ponsel untuk melihat pemegang, inspeksi, dan kelayakannya. Gratis sampai 100 barang per organisasi.","ko":"장비마다 잠긴 NFC 칩이 하나씩 붙습니다. 휴대폰으로 탭하면 보관자, 점검 내역, 사용 가능 여부를 볼 수 있습니다. 조직당 물품 100개까지 무료입니다.","ja":"用具ごとに、ロックされた NFC チップを1枚付けます。スマートフォンでタップすると、保管者、点検、使用できる状態かどうかがわかります。1組織あたり物品100件まで無料です。","ar":"لكل أداة شريحة NFC واحدة مقفلة. المسها بالهاتف لترى صاحب عهدتها وفحوصاتها وهل هي صالحة للاستخدام. مجانًا حتى 100 عنصر لكل مؤسسة."}},
+"katalog/meta.deskripsi":{"type":"paragraf","text":{"en":"Search 3,515 models of harnesses, helmets, carabiners, rope, laptops and printers from 36 brands. Pick a model when you register an item, so nobody types the specification again.","id":"Cari 3.515 model harness, helm, karabiner, tali, laptop, dan printer dari 36 merek. Model dipilih saat mendaftarkan barang, jadi spesifikasi tidak diketik ulang.","ko":"36개 브랜드의 하네스, 헬멧, 카라비너, 로프, 노트북, 프린터 모델 3,515개를 검색하세요. 물품을 등록할 때 모델을 선택하므로 누구도 사양을 다시 입력하지 않습니다.","ja":"36ブランドのハーネス、ヘルメット、カラビナ、ロープ、ノートパソコン、プリンターの3,515型式を検索できます。物品の登録時に型式を選択するので、誰も仕様を入力し直す必要がありません。","ar":"ابحث في 3,515 من طرازات أحزمة الأمان والخوذ وحلقات الكارابينر والحبال والحواسيب المحمولة والطابعات من 36 علامة تجارية. اختر الطراز عند تسجيل عنصر، فلا يكتب أحد المواصفات من جديد."}},
+"aplikasi/meta.deskripsi":{"type":"paragraf","text":{"en":"A web app for admins and HSE managers, a phone app for inspectors and technicians. Inspections, handovers and damage reports in six languages.","id":"Aplikasi web untuk admin dan manajer HSE, aplikasi ponsel untuk inspektur dan teknisi. Inspeksi, serah-terima, dan laporan kerusakan dalam enam bahasa.","ko":"관리자와 HSE 관리자를 위한 웹 앱, 점검자와 기술자를 위한 휴대폰 앱. 점검, 인수인계, 손상 보고를 6개 언어로 사용할 수 있습니다.","ja":"管理者と HSE マネージャーにはウェブアプリ、点検者と技術者にはスマートフォンアプリ。点検、引き渡し、損傷報告を6言語で使えます。","ar":"تطبيق ويب للمسؤولين ومديري HSE، وتطبيق هاتف للمفتشين والفنيين. الفحوصات وعمليات التسليم وبلاغات التلف بست لغات."}},
+"harga/meta.deskripsi":{"type":"paragraf","text":{"en":"No subscription fee. Free up to 100 items per organisation, NFC chips from Rp20,000, a laptop NFC reader for Rp1,000,000 and a Pilot Pack at Rp2,500,000 for your first 50 tools.","id":"Tanpa biaya langganan. Gratis sampai 100 barang per organisasi, chip NFC mulai Rp20,000, reader NFC laptop Rp1,000,000, dan Paket Pilot Rp2,500,000 untuk 50 alat pertama.","ko":"구독료가 없습니다. 조직당 물품 100개까지 무료이며, NFC 칩은 Rp20,000부터, 노트북용 NFC 리더기는 Rp1,000,000, 첫 장비 50개를 위한 파일럿 팩은 Rp2,500,000입니다.","ja":"サブスクリプション料金はありません。1組織あたり物品100件まで無料、NFC チップは Rp20,000 から、ノートPC用 NFC リーダーは Rp1,000,000、最初の用具50点向けのパイロットパックは Rp2,500,000 です。","ar":"بلا رسوم اشتراك. مجانًا حتى 100 عنصر لكل مؤسسة، وشرائح NFC بدءًا من Rp20,000، وقارئ NFC للحاسوب المحمول بسعر Rp1,000,000، وباقة التجربة الأولية بسعر Rp2,500,000 لأول 50 أداة لديك."}},
+"inspeksi-apd/meta.deskripsi":{"type":"paragraf","text":{"en":"Record inspections of harnesses, helmets, carabiners and rope from a phone. One NFC chip per tool, a checklist per type, and damaged tools held back until repaired.","id":"Catat inspeksi harness, helm, karabiner, dan tali dari ponsel. Satu chip NFC per alat, checklist per jenis alat, dan alat rusak ditahan sampai diperbaiki.","ko":"하네스, 헬멧, 카라비너, 로프의 점검을 휴대폰으로 기록하세요. 장비마다 NFC 칩 하나와 종류별 체크리스트가 있으며, 파손된 장비는 수리될 때까지 보류됩니다.","ja":"ハーネス、ヘルメット、カラビナ、ロープの点検をスマートフォンから記録できます。用具ごとに NFC チップ1枚と種類ごとのチェックリストがあり、破損した用具は修理が済むまで保留されます。","ar":"سجّل فحوصات أحزمة الأمان والخوذ وحلقات الكارابينر والحبال من الهاتف. شريحة NFC واحدة لكل أداة، وقائمة تحقق لكل نوع، وحجز الأدوات التالفة حتى إصلاحها."}},
+"inventaris-kantor/meta.deskripsi":{"type":"paragraf","text":{"en":"Record office laptops, phones, printers, desks and chairs: who holds each one, in which room, and its condition. Free up to 100 items per organisation.","id":"Catat laptop, ponsel, printer, meja, dan kursi kantor: siapa pemegangnya, di ruang mana, dan kondisinya. Gratis sampai 100 barang per organisasi.","ko":"사무실의 노트북, 휴대폰, 프린터, 책상, 의자를 기록하세요. 누가 보관하는지, 어느 방에 있는지, 상태는 어떤지 남습니다. 조직당 물품 100개까지 무료입니다.","ja":"オフィスのノートパソコン、スマートフォン、プリンター、机、椅子を記録できます。誰が保管しているか、どの部屋にあるか、どんな状態かが残ります。1組織あたり物品100件まで無料です。","ar":"سجّل الحواسيب المحمولة والهواتف والطابعات والمكاتب والكراسي في المكتب: مَن صاحب عهدة كل منها، وفي أي غرفة هو، وما حالته. مجانًا حتى 100 عنصر لكل مؤسسة."}},
+"nfc-vs-qr-barcode/meta.deskripsi":{"type":"paragraf","text":{"en":"A barcode or a QR code holds a number that can be copied. An NFC chip has a factory number that cannot be changed. See the comparison and when each one is enough.","id":"Barcode dan QR menyimpan nomor yang bisa disalin. Chip NFC punya nomor pabrik yang tidak bisa diubah. Lihat perbandingannya dan kapan masing-masing cukup.","ko":"바코드나 QR 코드에는 복사할 수 있는 번호가 들어 있습니다. NFC 칩에는 변경할 수 없는 공장 번호가 있습니다. 비교 내용과 각각 어떤 경우에 충분한지 확인하세요.","ja":"バーコードや QR コードには、コピーできる番号が入っています。NFC チップには、変更できない、工場で付けられた番号があります。比較と、それぞれで十分な場合をご覧ください。","ar":"الباركود أو رمز QR يحمل رقمًا يمكن نسخه. أما شريحة NFC فلها رقم من المصنع لا يمكن تغييره. اطّلع على المقارنة ومتى يكفي كل منها."}},
+"faq/meta.deskripsi":{"type":"paragraf","text":{"en":"Short answers about ABHITEK: what it is, who it is for, cost, supported phones, inspections without a signal, who sees the data and how to start.","id":"Jawaban singkat tentang ABHITEK: apa itu, untuk siapa, biaya, ponsel yang didukung, inspeksi tanpa sinyal, siapa yang melihat data, dan cara memulai.","ko":"ABHITEK에 관한 짧은 답변: 무엇인지, 누구를 위한 것인지, 비용, 지원 휴대폰, 신호 없는 점검, 누가 데이터를 보는지, 시작하는 방법.","ja":"ABHITEK についての短い回答：どんなものか、誰のためのものか、費用、対応するスマートフォン、電波がないときの点検、誰がデータを見るか、始め方。","ar":"إجابات قصيرة عن ABHITEK: ما هو، ولمن هو، والتكلفة، والهواتف المدعومة، والفحص بدون إشارة، ومن يرى البيانات، وكيف تبدأ."}},
+"istilah/meta.deskripsi":{"type":"paragraf","text":{"en":"What the terms of equipment records mean: PPE, periodic inspection, handover, NFC chip, UID, internal code, audit trail and more.","id":"Arti istilah yang dipakai dalam pencatatan alat: APD, inspeksi berkala, serah-terima, chip NFC, UID, kode internal, jejak audit, dan lainnya.","ko":"장비 기록 용어의 뜻: PPE, 정기 점검, 인수인계, NFC 칩, UID, 내부 코드, 감사 기록 등.","ja":"用具の記録で使う用語の意味：PPE、定期点検、引き渡し、NFC チップ、UID、内部コード、監査ログなど。","ar":"معاني مصطلحات سجلات المعدات: معدات الوقاية الشخصية، الفحص الدوري، التسليم، شريحة NFC، UID، الرمز الداخلي، سجل التدقيق وغيرها."}},
+"pembaruan/meta.deskripsi":{"type":"paragraf","text":{"en":"Dated notes on changes to the ABHITEK app, the tool catalogue and the abhitek.co site.","id":"Catatan bertanggal tentang perubahan di aplikasi ABHITEK, katalog alat, dan situs abhitek.co.","ko":"ABHITEK 앱, 장비 카탈로그, abhitek.co 사이트의 변경 사항을 날짜별로 적은 기록입니다.","ja":"ABHITEK アプリ、用具カタログ、abhitek.co サイトの変更を、日付付きで記録しています。","ar":"ملاحظات مؤرخة عن التغييرات في تطبيق ABHITEK وكتالوج الأدوات وموقع abhitek.co."}}
+}}

@@ -288,7 +288,13 @@
     for (const img of twin.querySelectorAll('img')) img.alt = ''
     for (const li of twin.querySelectorAll('li')) li.removeAttribute('tabindex')
     rail.append(belt); belt.append(list, twin)
+    // A finger has no hover: a tap gives the logo the focus, which turns it to its number.
+    rail.addEventListener('click', (e) => { const li = e.target.closest('li'); if (li) { li.tabIndex = li.closest('[aria-hidden]') ? -1 : 0; li.focus({ preventScroll: true }) } })
   }
+
+  // ---- rows that are swiped on a phone: the arrow keys scroll them too, so they take the focus while there is more to see ----
+  const geser = new ResizeObserver((es) => { for (const { target: t } of es) t.scrollWidth > t.clientWidth + 1 ? (t.tabIndex = 0) : t.removeAttribute('tabindex') })
+  for (const row of document.querySelectorAll('.audlist, .stepgrid')) geser.observe(row)
   const pauseBtn = document.querySelector('.railpause')
   if (pauseBtn) pauseBtn.addEventListener('click', () => { const on = pauseBtn.getAttribute('aria-pressed') !== 'true'; pauseBtn.setAttribute('aria-pressed', String(on)); for (const r of rails) r.dataset.paused = String(on) })
 

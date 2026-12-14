@@ -234,7 +234,8 @@ section { padding-block: clamp(72px, 8.5vw, 120px); }
 
 /* ---------- Chips (white): the products stand on the page, no tiles ---------- */
 .pack { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(20px, 4vw, 56px); align-items: center; padding: clamp(8px, 2vw, 24px) 0 clamp(28px, 4vw, 48px); border-bottom: 1px solid var(--hair); }
-.pack img { width: 100%; max-height: 460px; object-fit: contain; }
+/* The ground of the photo goes on to the edges of the column, so the box stays whole and the corners are the tile's. */
+.pack img { width: 100%; max-height: 480px; object-fit: contain; border-radius: 24px; background: #FDFDFD; }
 .pack .t { display: grid; gap: 18px; justify-items: start; }
 .pack h3 { font-size: clamp(24px, 2.6vw, 32px); letter-spacing: -0.02em; }
 .price b, .price { font-size: clamp(26px, 2.8vw, 34px); font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
@@ -288,7 +289,7 @@ footer a { text-decoration: none; }
 footer a:hover { color: var(--ink); }
 
 /* ---------- Round 3 (19 Nov): the product stands on the black, one panel tone, uniform product tiles ---------- */
-section:not(.invert):not(.paper) + section:not(.invert):not(.paper) { padding-top: 0; }
+section:not(.invert):not(.paper) + section:not(.invert):not(.paper):not(.pblock) { padding-top: 0; }
 .panel { padding: 0; background: var(--panel); }
 .panel > .label { min-height: 0; padding: 20px clamp(18px, 2.4vw, 28px) 0; }
 .panel > .body, .panel > .body:first-child { background: none; height: auto; }
@@ -467,7 +468,6 @@ section:has(+ .extra) { padding-bottom: 16px; }
 .extra .rows dd { white-space: normal; }
 .extra .panel > .body { max-width: none; }
 .screen > img { -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 64px), transparent); mask-image: linear-gradient(180deg, #000 calc(100% - 64px), transparent); }
-.pack img { object-position: left center; }
 .more .link { align-items: baseline; }
 
 /* ---------- Round 6 (20 Nov): defects from the fifth critique ---------- */
@@ -486,10 +486,7 @@ section:has(+ .extra) { padding-bottom: 16px; }
 .aside-uid span { color: var(--grey); font-size: 13px; }
 .aside-cut { width: clamp(220px, 30vw, 400px); height: auto; margin-bottom: calc(clamp(22px, 3.4vw, 48px) * -1.6); filter: drop-shadow(0 24px 34px rgb(0 0 0 / 0.4)); }
 .aside-kit { width: clamp(180px, 22vw, 290px); height: auto; border-radius: 22px; margin-bottom: calc(clamp(22px, 3.4vw, 48px) * -1.4); }
-.aside-phone { width: clamp(150px, 16vw, 210px); padding: 7px 7px 0; border-radius: 30px 30px 0 0; background: #0E0E10; box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / 0.24); margin-bottom: calc(clamp(22px, 3.4vw, 48px) * -1); max-height: 300px; overflow: hidden; }
-.aside-phone img { border-radius: 23px 23px 0 0; width: 100%; }
 [data-theme='light'] .paper { background: var(--tintbg); }
-.pack img { border-radius: 24px; }
 .pack .note { color: var(--grey); }
 .extra .head { margin-top: clamp(48px, 6vw, 72px); }
 .art-chip img { transform: scale(1.9); transform-origin: 27% 35%; }
@@ -560,8 +557,8 @@ section { padding-block: clamp(48px, 5.6vw, 84px); }
 h2 { font-size: clamp(26px, 2.9vw, 38px); }
 [data-theme='light'] .paper { background: var(--strip); }
 .invert + .cta-band, .paper + .cta-band, .tint + .cta-band { padding-top: clamp(48px, 5.6vw, 84px); }
-/* Reeded glass: fine vertical ribs over a warm glow. The brand panels share it, so the site has one material. */
-.herobox, .pagebox, .bandbox, .typetile, .showcase { background: var(--reed), var(--reed-glow), var(--reed-base); }
+/* Reeded glass: fine vertical ribs over a warm glow. It belongs to the opener of a page and to the app showcase. */
+.herobox, .pagebox, .showcase { background: var(--reed), var(--reed-glow), var(--reed-base); }
 .tex::before, section[data-first]::before { display: none; }
 .sheet { background: var(--panel); box-shadow: none; }
 .stagebox .uid { background: var(--surface); }
@@ -569,10 +566,11 @@ h2 { font-size: clamp(26px, 2.9vw, 38px); }
 .sticker input { background: color-mix(in srgb, var(--tile) 70%, #fff); }
 /* Product pictures have a white ground: on a grey tile they are multiplied, so the ground takes the tile's grey. */
 .gear .shot, .art-chip, .recap img, .railtrack .logo { background: var(--tile); }
-.gear .shot img, .art-chip img, .pack img, .recap img, .aside-kit, .railtrack .logo img { mix-blend-mode: multiply; }
-.pack img, .aside-kit { background: var(--tile); }
+.gear .shot img, .art-chip img, .recap img, .aside-kit, .railtrack .logo img { mix-blend-mode: multiply; }
+.aside-kit { background: var(--tile); }
 /* Pictures that stand alone (no tile behind them) cannot be multiplied against the page: their white ground is dimmed to grey instead. */
-.pack img, .aside-kit, .recap img { mix-blend-mode: normal; background: none; filter: brightness(0.76) contrast(1.08); }
+.pack img, .aside-kit, .recap img { filter: brightness(0.76) contrast(1.08); }
+.aside-kit, .recap img { mix-blend-mode: normal; background: none; }
 [data-theme='light'] .pack img, [data-theme='light'] .aside-kit, [data-theme='light'] .recap img { filter: brightness(0.9); }
 .railtrack .logo.on-dark { background: #2A2A2F; }
 .railtrack .logo.on-dark img { mix-blend-mode: normal; }
@@ -595,11 +593,13 @@ h2 { font-size: clamp(26px, 2.9vw, 38px); }
 
 /* Equipment types: textured tiles with the count, like the category tiles of a catalogue. */
 .typegrid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
-.typetile { position: relative; display: grid; align-content: space-between; min-height: 156px; padding: 16px 18px; border-radius: 22px; color: var(--ink); text-decoration: none; overflow: hidden; transition: transform 240ms var(--ease); }
+.typetile { display: grid; grid-template-rows: auto 1fr; padding: 8px; border-radius: 22px; background: var(--panel); color: var(--ink); text-decoration: none; transition: transform 240ms var(--ease); }
 .typetile:hover { transform: translateY(-4px); }
 .typetile:active { transform: scale(0.98); }
-.typetile .tt { display: flex; justify-content: space-between; color: var(--ink); }
-.typetile b { display: block; font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
+.typetile .tt { display: flex; justify-content: space-between; gap: 8px; padding: 14px 8px 10px 10px; }
+.typetile .tt svg { flex: none; margin-top: 2px; color: var(--grey); }
+.typetile .tt > span { display: grid; align-content: space-between; gap: 4px; min-width: 0; }
+.typetile b { display: block; font-size: 17px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; }
 .typetile span.c { color: var(--grey); font-size: 13px; }
 .linkrow { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: clamp(18px, 2.4vw, 28px); }
 .linkrow h2 { max-width: 22ch; }
@@ -673,7 +673,7 @@ h2 { font-size: clamp(26px, 2.9vw, 38px); }
 .audtabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .audtab, .grouptab { display: flex; align-items: center; gap: 16px; min-height: 112px; padding: 18px 22px; border: 0; border-radius: 24px; background: var(--panel); color: var(--ink); text-align: start; cursor: pointer; transition: transform 100ms ease-out, box-shadow var(--dur-fast) ease; }
 .audtab:active, .grouptab:active { transform: scale(0.99); }
-.audtab[aria-selected='true'], .grouptab[aria-selected='true'] { background: var(--reed), var(--reed-glow), var(--reed-base); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--gold) 70%, transparent); }
+.audtab[aria-selected='true'], .grouptab[aria-selected='true'] { background: color-mix(in srgb, var(--gold) 9%, var(--panel)); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--gold) 70%, transparent); }
 .audtab b, .grouptab b { display: block; font-size: clamp(17px, 1.7vw, 21px); letter-spacing: -0.01em; line-height: 1.25; }
 .audtab span span, .grouptab span span { display: block; margin-top: 4px; color: var(--grey); font-size: 14px; }
 .audicon { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 18px; background: var(--surface-2); }
@@ -704,12 +704,10 @@ h2 { font-size: clamp(26px, 2.9vw, 38px); }
 .ip-status span { display: inline-flex; align-items: center; gap: 1.2cqw; }
 .ip-status svg { width: 4.6cqw; height: 4.6cqw; }
 .ip-screen { display: flex; flex-direction: column; }
-.ip-screen img { flex: 1; min-height: 0; width: 100%; border-radius: 0; object-fit: cover; object-position: top; }
+.ip-screen img { flex: 1; min-height: 0; width: 100%; border-radius: 0; object-fit: contain; object-position: top; }
 .iphone .hscreen .ip-status { position: absolute; inset: 0 0 auto; }
 .phone.iphone { padding: 2.3%; background: linear-gradient(#050506, #050506) padding-box, linear-gradient(142deg, #DAD7D1 0%, #8D8984 20%, #4F4C49 46%, #BEBAB3 72%, #7B7772 100%) border-box; box-shadow: none; }
 .phone.iphone img { border-radius: 0; }
-.aside-phone.iphone { width: clamp(150px, 17vw, 220px); max-height: none; overflow: visible; padding: 2.3%; margin-bottom: -22%; border-radius: 15.4% / 7.1%; background: linear-gradient(#050506, #050506) padding-box, linear-gradient(142deg, #DAD7D1 0%, #8D8984 20%, #4F4C49 46%, #BEBAB3 72%, #7B7772 100%) border-box; box-shadow: none; }
-.aside-phone.iphone img { border-radius: 0; }
 
 /* The hero phone: a little smaller and less tilted, so it reads as the device. Its screen is laid out in cqw. */
 .herobox .stage.flip .product { margin-inline: 0 25%; aspect-ratio: 1382 / 929; }
@@ -799,8 +797,7 @@ h2 { font-size: clamp(26px, 2.9vw, 38px); }
   .top .brand { font-size: 15px; gap: 8px; }
   .lang button { min-width: 36px; }
   .hero, .pagehead { padding-top: 84px; }
-  .stepgrid, .ready, .jobs { grid-template-columns: minmax(0, 1fr); }
-  .audtabs, .audlist { grid-template-columns: minmax(0, 1fr); }
+  .ready, .jobs, .audtabs { grid-template-columns: minmax(0, 1fr); }
   .audtab, .grouptab { min-height: 92px; }
   .devnote { display: block; }
   .herobox .stage.flip .product { margin-inline: 0 26%; }
@@ -811,7 +808,6 @@ h2 { font-size: clamp(26px, 2.9vw, 38px); }
   .iphone::after { right: -4px; }
   .phone.iphone { width: min(250px, 70%); }
   .typegrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .typetile { min-height: 124px; }
   .modelgrid { grid-template-columns: minmax(0, 1fr); }
   .hsearch { grid-template-columns: minmax(0, 1fr); }
   .hsearch .btn { width: 100%; }
@@ -947,8 +943,8 @@ footer .wrap { display: block; }
 /* Closing band: three lights that app.js moves. The lead light (--mx/--my) follows the pointer on a spring and
    stretches along its travel (--gw/--gh); a softer one (--nx/--ny) trails behind it; the corner light (--bx/--by)
    leans the other way. Without a pointer the lead light drifts slowly. With no script, or with reduced motion, every
-   value falls back to the still picture the other reeded boxes show. */
-.bandbox { background: var(--reed),
+   value falls back to one still light. The ribs stay with the opener of the page. */
+.bandbox { background:
   radial-gradient(var(--gw, 54%) var(--gh, 78%) at var(--mx, 74%) var(--my, 0%), rgb(247 197 49 / var(--band-a, 0.44)), transparent 62%),
   radial-gradient(48% 72% at var(--nx, 74%) var(--ny, 0%), rgb(247 197 49 / calc(var(--band-a, 0.44) * var(--band-t, 0))), transparent 66%),
   radial-gradient(40% 62% at var(--bx, 8%) var(--by, 100%), rgb(247 197 49 / 0.16), transparent 70%), var(--reed-base); }
@@ -978,7 +974,7 @@ footer .wrap { display: block; }
 .lf-step:has([aria-selected='true']) .lf-b { grid-template-rows: 1fr; }
 .lf-step:has([aria-selected='true']) .lf-b > p { padding-bottom: 8px; }
 
-.lf-stage { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(236px, 0.78fr); align-items: center; min-width: 0; padding: 20px 22px 20px 6px; border-radius: 26px; background: var(--reed), var(--reed-glow), var(--reed-base); container-type: size; perspective: 1600px; }
+.lf-stage { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(236px, 0.78fr); align-items: center; min-width: 0; padding: 20px 22px 20px 6px; border-radius: 26px; background: var(--reed-glow), var(--reed-base); container-type: size; perspective: 1600px; }
 .lf-scene { position: relative; justify-self: start; width: min(118%, 94cqh); aspect-ratio: 1; container-type: inline-size; perspective: 1500px; }
 .lf-obj { position: absolute; opacity: 0; pointer-events: none; transition: opacity 480ms ease, transform 900ms cubic-bezier(0.22, 0.75, 0.2, 1), filter 900ms ease; }
 .lf-obj.on { opacity: 1; }
@@ -1018,7 +1014,7 @@ footer .wrap { display: block; }
 .lf-lock.on { transform: none; }
 .lf-lock b, .lf-lock small { display: block; }
 .lf-lock small { font-size: 0.8em; opacity: 0.78; }
-.lf-phone.iphone { position: absolute; left: 60cqw; top: 12cqw; width: 26cqw; transform: translate3d(14cqw, 4cqw, 0) rotateY(-44deg); }
+.lf-phone.iphone { position: absolute; left: 60cqw; top: 12cqw; width: 26cqw; padding: 0.6cqw; transform: translate3d(14cqw, 4cqw, 0) rotateY(-44deg); }
 .lf-phone .ip-screen { display: block; }
 .lf-phone .ip-status { height: 6.75%; }
 .lf-scr { position: absolute; top: 6.75%; left: 0; width: 100%; height: 93.25%; object-fit: cover; object-position: top; opacity: 0; transition: opacity 420ms ease; }
@@ -1105,7 +1101,6 @@ footer .wrap { display: block; }
 }
 @media (max-width: 640px) {
   .herobox { padding-top: 25vw; }
-  .audlist { grid-template-columns: minmax(0, 1fr); }
   .gcount { display: none; }
   .packpanel .body { grid-template-columns: 96px minmax(0, 1fr); }
   .packpanel img { width: 96px; height: 96px; }
@@ -1149,14 +1144,14 @@ footer .wrap { display: block; }
 .pagehead { padding-bottom: clamp(28px, 4vw, 48px); }
 .pagebox { min-height: clamp(190px, 20vw, 260px); }
 .pagebox h1 { font-size: clamp(34px, 4.4vw, 56px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.05; }
-.pagebox .lead { font-size: clamp(16px, 1.3vw, 18px); max-width: 48ch; }
+.pagebox .lead { font-size: clamp(16px, 1.3vw, 18px); max-width: 48ch; text-wrap: pretty; }
 .pagetext { gap: 14px; }
 .aside-fig b { font-size: clamp(30px, 3.4vw, 46px); }
 .aside-kit { width: clamp(140px, 15vw, 200px); }
-.aside-phone.iphone { width: clamp(118px, 11.5vw, 156px); }
-/* The phone beside "Aplikasi" stood in the grid and made that opener half as tall again as the others. It hangs
-   from the top edge now and the box cuts it off, so every opener has the same height. */
-.pagebox .aside-phone.iphone { position: absolute; inset-inline-end: clamp(28px, 6vw, 96px); top: clamp(22px, 2.6vw, 34px); margin: 0; }
+/* The phone beside "Aplikasi" shows its whole screen. The frame is a share of the phone, not of the box around it:
+   a padding in % is measured on the box, and at 1440 px that frame covered the sides of the screen. */
+.pagebox .aside-phone { --w: clamp(176px, 15.5vw, 224px); width: var(--w); padding: calc(var(--w) * 0.023); margin-inline-end: clamp(0px, 5vw, 80px); }
+.pagebox:has(> .aside-phone) { align-content: center; align-items: center; padding-block: clamp(22px, 2.4vw, 34px); }
 /* The phone menu hangs from the bar, not from its own button: the button sits left of the theme and language
    switches, so a panel wider than 200 px ran off the left edge of the screen. */
 .top .bar { position: relative; }
@@ -1168,7 +1163,13 @@ footer .wrap { display: block; }
 /* Four steps on a phone: the number sits beside its title, so four cards are not four screens. */
 @media (max-width: 640px) {
   .steps4 .head { margin-bottom: 32px; }
-  .stepgrid { --sp: 22px; gap: 12px; }
+  .stepgrid { --sp: 22px; }
+  /* Benefits and steps are swiped sideways: the row runs to the edge of its panel and the next card shows. */
+  .audlist, .stepgrid { --tepi: 20px; display: flex; gap: 10px; margin-inline: calc(var(--tepi) * -1); padding-inline: var(--tepi); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--tepi); scrollbar-width: none; }
+  .stepgrid { --tepi: var(--gutter); }
+  .audlist li, .stepgrid li { flex: 0 0 82%; scroll-snap-align: start; }
+  .audlist::-webkit-scrollbar, .stepgrid::-webkit-scrollbar { display: none; }
+  .audlist:focus-visible, .stepgrid:focus-visible { outline-offset: -2px; }
   .stepgrid li { grid-template-columns: 40px minmax(0, 1fr); column-gap: 14px; align-items: center; row-gap: 12px; }
   .stepgrid i { margin-bottom: 0; }
   .stepgrid p { grid-column: 1 / -1; max-width: none; }
@@ -1233,7 +1234,7 @@ footer .wrap { display: block; }
 /* Right to left (Arabic): text and layout follow the page direction; the drawn scenes keep their own geometry. */
 [dir='rtl'] .stage, [dir='rtl'] .lf-scene, [dir='rtl'] .iphone, [dir='rtl'] .rail { direction: ltr; }
 [dir='rtl'] .hs-rec, [dir='rtl'] .lf-obj, [dir='rtl'] .sheet { direction: rtl; }
-[dir='rtl'] .btn .arr svg, [dir='rtl'] .link > svg, [dir='rtl'] .sticky .go svg { transform: scaleX(-1); }
+[dir='rtl'] .btn .arr svg, [dir='rtl'] .link > svg, [dir='rtl'] .sticky .go svg, [dir='rtl'] .typetile .tt svg { transform: scaleX(-1); }
 [dir='rtl'] body { letter-spacing: 0; }
 [dir='rtl'] h1, [dir='rtl'] h2, [dir='rtl'] h3, [dir='rtl'] .pagebox h1, [dir='rtl'] .herobox h1 { letter-spacing: 0; line-height: 1.3; }
 
@@ -1259,9 +1260,10 @@ footer .wrap { display: block; }
 
 /* Catalogue cards carry the product picture (owner, 24 Nov 2026): a grey tile the white-ground photo is multiplied on,
    the same way the site shows its own products. A model without a picture keeps the tile, so the rows stay even. */
-.model .mpic { display: grid; place-items: center; aspect-ratio: 4 / 3; border-radius: 14px; background: var(--tile); overflow: hidden; }
-.model .mpic img { width: 100%; height: 100%; padding: 10px; object-fit: contain; mix-blend-mode: multiply; }
-.model .mpic svg { color: rgb(0 0 0 / 0.3); }
+/* The one cell is named 100%: in an automatic row the height of the picture is its own, and the tile cut it off. */
+.mpic { display: grid; grid-template: 100% / 100%; place-items: center; aspect-ratio: 4 / 3; border-radius: 14px; background: var(--tile); overflow: hidden; }
+.mpic img { width: 100%; height: 100%; padding: 10px; object-fit: contain; mix-blend-mode: multiply; }
+.mpic svg { color: rgb(0 0 0 / 0.3); }
 @media (max-width: 640px) {
   /* With pictures the cards read as a catalogue two abreast; one per row made each card a screen tall. */
   .modelgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
@@ -1321,3 +1323,13 @@ footer .wrap { display: block; }
   .gear article, .gear .shot, .gear .more svg { transition: none; }
   .gear article:hover, .gear article:active { transform: none; }
 }
+
+/* ---------- content from the console (tools/konten.mjs) ---------- */
+/* A part the team switched off stays off, whatever display its own rule sets. */
+[data-bag][hidden], [data-k][hidden], [data-kt][hidden] { display: none !important; }
+/* The announcement sits under the fixed menu and scrolls away with the page. */
+.umum { padding-top: 92px; }
+.umum p { margin-block: 0; padding: 12px 20px; border-radius: var(--r-sm); background: var(--surface); box-shadow: inset 0 0 0 1px var(--hair); font-size: 15px; font-weight: 500; text-align: center; text-wrap: balance; }
+.umum .link { margin-inline-start: 8px; text-decoration: underline; text-underline-offset: 4px; }
+.umum:not([hidden]) ~ main > :is(.hero, .pagehead) { padding-top: 16px; }
+@media (max-width: 760px) { .umum { padding-top: 84px; } }
