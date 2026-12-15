@@ -82,24 +82,108 @@ window.ABHITEK_KONTEN = (() => {
     return out
   }
 
+  // Shop prices and photos (K618): what the platform admin saves at admin.abhitek.net reaches the page within a
+  // minute. A price sits on `data-sku` (a shop variant SKU), a main photo on `data-sku-foto`. Only an uploaded photo
+  // replaces the page's own; a price of 0 means "in the quote" and leaves the baked price.
+  // The shop in the console (K618) rules the cards that name a SKU: price, photos, sold out, and whether the card shows
+  // at all. The public list holds active products only, so a SKU missing from an answer is switched off or gone.
+  // No answer changes nothing. Photos follow photoSrc in the app: an upload or a picture the app ships (`produk/…`).
+  const fotoToko = (f) => (/^https:\/\//.test(f) ? f : `${HOST}/${f.replace(/^\//, '')}`)
+  const HABIS = { id: 'Stok habis', en: 'Out of stock', ko: '품절', ja: '在庫切れ', ar: 'نفد المخزون' }
+  const rupiah = (sen) => `Rp${Math.round(sen / 100).toLocaleString('en-US')}`
+  const tandaHabis = (el, habis) => {
+    let tanda = el.nextElementSibling?.classList.contains('habis') ? el.nextElementSibling : null
+    if (habis && !tanda) { tanda = document.createElement('span'); tanda.className = 'habis'; tanda.textContent = HABIS[lang] ?? HABIS.en; el.after(tanda); return tanda }
+    if (!habis) tanda?.remove()
+    return null
+  }
+  // Every active product in the console without a card here gets one at the end of the row (owner, 16 Dec: "keseluruhan
+  // list"), chips first, in the console's own words (one language: the console holds no translations).
+  const URUT = ['nfc_sticker', 'nfc_microchip', 'nfc_scanner', 'gps_tracker', 'aksesoris', 'layanan', 'paket']
+  const urut = (p) => (URUT.indexOf(p.category) + URUT.length + 1) % (URUT.length + 1)
+  function kartuBaru(produk) {
+    const baris = document.querySelector('.gear'), contoh = baris?.querySelector('article:not([data-produk])')
+    if (!contoh) return []
+    for (const a of semua('article[data-produk]', baris)) a.remove()
+    const ada = new Set(semua('[data-sku]').map((el) => el.dataset.sku))
+    const baru = produk.filter((p) => !(p.variants ?? []).some((v) => ada.has(v.sku))).sort((a, b) => urut(a) - urut(b))
+    return baru.map((p) => {
+      const k = contoh.cloneNode(true), [utama, pakai] = p.photos ?? []
+      k.hidden = false; k.dataset.produk = p.id
+      for (const el of semua('[data-en], [data-en-alt], [data-sku], [data-sku-foto]', k)) if (!el.closest('.more')) for (const a of ['data-en', 'data-en-alt', 'data-k', 'data-sku', 'data-sku-foto']) el.removeAttribute(a)
+      const img = k.querySelector('.shot img:not(.use)'), kedua = k.querySelector('.shot img.use')
+      img.alt = p.name
+      if (utama) { img.src = fotoToko(utama); img.srcset = '' }
+      else {
+        // No photo in the console: an icon, never another product's picture.
+        const ikon = k.querySelector('.more svg').cloneNode(true), u = ikon.querySelector('use')
+        u.setAttribute('href', u.getAttribute('href').replace(/#.*/, p.category === 'layanan' ? '#tool' : '#nfc'))
+        ikon.setAttribute('width', '48'); ikon.setAttribute('height', '48'); img.replaceWith(ikon)
+      }
+      if (kedua && pakai) kedua.src = fotoToko(pakai)
+      else kedua?.remove()
+      k.querySelector('h3').textContent = p.name
+      k.querySelector('p:not(.p)').textContent = p.description ?? ''
+      const harga = (p.variants ?? []).map((v) => v.price_cents).filter((s) => s > 0)
+      const sen = harga.length ? Math.min(...harga) : p.price_cents
+      const hp = k.querySelector('p.p')
+      hp.textContent = sen > 0 ? rupiah(sen) : ''
+      k.querySelector('.habis')?.remove()
+      tandaHabis(hp, p.sold_out)
+      k.querySelector('.spec').replaceChildren(document.createElement('dl'))
+      baris.append(k)
+      return k
+    })
+  }
+  function hargaToko(produk) {
+    if (!Array.isArray(produk)) return []
+    const per = new Map()
+    for (const p of produk) for (const v of p.variants ?? []) per.set(v.sku, { sen: v.price_cents, foto: p.photos ?? [], habis: p.sold_out })
+    const berubah = kartuBaru(produk)
+    for (const el of semua('[data-sku]')) {
+      const p = per.get(el.dataset.sku)
+      ;(el.closest('article, .recap') ?? el).hidden = !p
+      if (!p) continue
+      if (p.sen > 0 && ubah(el.textContent, rupiah(p.sen), (x) => { el.textContent = x })) berubah.push(el)
+      const tanda = tandaHabis(el, p.habis)
+      if (tanda) berubah.push(tanda)
+    }
+    for (const el of semua('img[data-sku-foto]')) {
+      const [utama, pakai] = per.get(el.dataset.skuFoto)?.foto ?? []
+      if (!utama) continue
+      if (ubah(el.getAttribute('src'), fotoToko(utama), (x) => { el.src = x; el.srcset = '' })) berubah.push(el)
+      // The second photo is the card's in-use picture on hover; a product with one photo has none.
+      const kedua = el.parentElement.querySelector('img.use')
+      if (kedua && pakai) kedua.src = fotoToko(pakai)
+      else kedua?.remove()
+    }
+    // The row's width changed without a resize: its arrows (app.js) look again.
+    document.querySelector('.gear')?.dispatchEvent(new Event('scroll'))
+    return berubah
+  }
+
   const simpanan = () => { try { return JSON.parse(localStorage.getItem(SIMPAN)) } catch { return null } }
   const putus = new AbortController()
   const jawaban = API && !pratinjau ? fetch(`${API}/v1/public/site-content`, { signal: putus.signal }).then((r) => (r.ok ? r.json() : null)).then((j) => j?.data).catch(() => null) : null
   if (jawaban) setTimeout(() => putus.abort(), 2000)
 
   function mulai() {
-    if (pratinjau) { const s = document.createElement('script'); s.src = '/pratinjau.js'; document.body.append(s); return }
-    if (!jawaban) return
+    // Asked here, at the end of the body: only a page with shop cards (K618) asks, the console preview too.
+    const toko = API && document.querySelector('[data-sku]') ? fetch(`${API}/v1/public/products`).then((r) => (r.ok ? r.json() : null)).then((j) => j?.data).catch(() => null) : null
+    if (pratinjau) { toko?.then(hargaToko); const s = document.createElement('script'); s.src = '/pratinjau.js'; document.body.append(s); return }
+    const lembut = (els) => { if (!matchMedia('(prefers-reduced-motion: reduce)').matches) for (const el of els) el.animate?.([{ opacity: 0 }, { opacity: 1 }], 240) }
     let versi = Number(akar.dataset.konten ?? 0)
-    const lama = simpanan()
+    const lama = jawaban && simpanan()
     if (lama?.version > versi) { versi = lama.version; pasang(lama.content) }
-    jawaban.then((baru) => {
+    const teks = jawaban?.then((baru) => {
       if (!baru || baru.version === versi) return
       const berubah = pasang(baru.content)
       try { localStorage.setItem(SIMPAN, JSON.stringify(baru)) } catch { /* the next visit asks again */ }
       // The page is on screen already: what changed arrives with a short fade instead of a jump of letters.
-      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) for (const el of berubah) el.animate?.([{ opacity: 0 }, { opacity: 1 }], 240)
+      lembut(berubah)
     })
+    // After the console copy, so a shop price wins over a price typed in Konten Situs.
+    toko?.then((produk) => Promise.resolve(teks).then(() => lembut(hargaToko(produk))))
   }
   return { mulai, pasang, lang }
 })()

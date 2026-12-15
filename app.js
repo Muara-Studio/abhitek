@@ -293,8 +293,27 @@
   }
 
   // ---- rows that are swiped on a phone: the arrow keys scroll them too, so they take the focus while there is more to see ----
-  const geser = new ResizeObserver((es) => { for (const { target: t } of es) t.scrollWidth > t.clientWidth + 1 ? (t.tabIndex = 0) : t.removeAttribute('tabindex') })
-  for (const row of document.querySelectorAll('.audlist, .stepgrid')) geser.observe(row)
+  // The shop row (K618) scrolls at every width; the buttons are for a mouse without a sideways wheel.
+  const ujung = (row) => {
+    const lebih = row.scrollWidth > row.clientWidth + 1, nav = row.nextElementSibling, x = Math.abs(row.scrollLeft)
+    lebih ? (row.tabIndex = 0) : row.removeAttribute('tabindex')
+    if (!nav?.classList.contains('geser-nav')) return
+    nav.hidden = !lebih
+    $('[data-geser="-1"]', nav).disabled = x < 2
+    $('[data-geser="1"]', nav).disabled = x > row.scrollWidth - row.clientWidth - 2
+  }
+  const geser = new ResizeObserver((es) => { for (const { target } of es) ujung(target) })
+  for (const row of document.querySelectorAll('.audlist, .stepgrid, .gear')) geser.observe(row)
+  for (const nav of document.querySelectorAll('.geser-nav')) {
+    const row = nav.previousElementSibling
+    row.addEventListener('scroll', () => ujung(row), { passive: true })
+    nav.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-geser]')
+      if (!b) return
+      const rtl = getComputedStyle(row).direction === 'rtl' ? -1 : 1
+      row.scrollBy({ left: Number(b.dataset.geser) * rtl * row.clientWidth * 0.8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+    })
+  }
   const pauseBtn = document.querySelector('.railpause')
   if (pauseBtn) pauseBtn.addEventListener('click', () => { const on = pauseBtn.getAttribute('aria-pressed') !== 'true'; pauseBtn.setAttribute('aria-pressed', String(on)); for (const r of rails) r.dataset.paused = String(on) })
 
@@ -325,6 +344,36 @@
     let grp = OFFICE_SET.has(kind) || params.get('kelompok') === 'kantor' ? 'o' : 'k', officeBrands = new Set()
     const inGrp = (r, g = grp) => officeBrands.has(r[0]) === (g === 'o')
     const num = (n) => n.toLocaleString(LOCALE)
+    const lower = (x) => x.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+    // The kind counts too, in both languages: most makers leave "harness" out of the model's name.
+    const kindOf = new Map([...KINDS.slice(1), ...OFFICE_KINDS].map((x) => [x[0], `${x[1]} ${x[2]}`]))
+    const hay = (r) => (r[7] ??= lower([r[0], r[1], r[2], r[5], kindOf.get(r[3])].filter(Boolean).join(' ')))
+    // A word of no model becomes the nearest word of the list (K617, the same rule as the app's web/src/lib/search.ts):
+    // no typo under four letters or in a word with a digit, one up to seven letters, two from eight.
+    const ejaan = (words, texts) => words.map((w) => {
+      const max = w.length < 4 || /\d/.test(w) ? 0 : w.length < 8 ? 1 : 2
+      if (!max || texts.some((x) => x.includes(w))) return w
+      const n = new Map()
+      for (const x of texts) for (const y of x.split(/[^\p{L}\p{N}]+/u)) if (y) n.set(y, (n.get(y) ?? 0) + 1)
+      let best = w, score = (max + 1) * 8
+      for (const [y] of [...n].sort((i, j) => j[1] - i[1] || (i[0] < j[0] ? -1 : 1))) {
+        const m = Math.min(y.length, w.length + max)
+        let two = [], last = Array.from({ length: m + 1 }, (_, j) => j)
+        for (let i = 1; i <= w.length; i++) {
+          const now = [i]
+          for (let j = 1; j <= m; j++) {
+            now[j] = Math.min(last[j] + 1, now[j - 1] + 1, last[j - 1] + Number(w[i - 1] !== y[j - 1]))
+            if (i > 1 && j > 1 && w[i - 1] === y[j - 2] && w[i - 2] === y[j - 1]) now[j] = Math.min(now[j], two[j - 2] + 1)
+          }
+          two = last; last = now
+        }
+        let end = 0
+        last.forEach((d, j) => { if (d <= last[end]) end = j })
+        const sc = last[end] * 8 + (end === 0 || w[0] !== y[0] ? 4 : 0) + (end < y.length ? 2 : 0) + (end < w.length ? 1 : 0)
+        if (sc < score) { best = y.slice(0, end); score = sc }
+      }
+      return best
+    })
     const fillBrands = () => {
       const names = [...new Set(rows.filter((r) => inGrp(r)).map((r) => r[0]))].filter(Boolean).sort((a, b) => a.localeCompare(b))
       brand.innerHTML = `<option value="">${t('Semua merek', 'All brands')}</option>` + names.map((n) => `<option>${esc(n)}</option>`).join('')
@@ -337,10 +386,10 @@
       chips.innerHTML = (grp === 'o' ? [KINDS[0], ...OFFICE_KINDS] : KINDS).map(chip).join('')
       for (const b of gtabs) b.setAttribute('aria-selected', String(b.dataset.g === grp))
       if (!rows.length) { count.textContent = t('Memuat katalog...', 'Loading the catalogue...'); return }
-      const words = q.value.toLowerCase().split(/\s+/).filter(Boolean)
       const pool = rows.filter((r) => inGrp(r))
+      const words = ejaan(lower(q.value).split(/\s+/).filter(Boolean), pool.map(hay))
       for (const g of ['k', 'o']) { const part = rows.filter((r) => inGrp(r, g)); document.querySelector(`#fg-${g}-n`).textContent = tf('{n} model, {b} merek', '{n} models, {b} brands', { n: num(part.length), b: new Set(part.map((r) => r[0])).size }) }
-      const hit = pool.filter((r) => (!kind || r[3] === kind) && (!brand.value || r[0] === brand.value || r[5] === brand.value) && words.every((w) => (r[0] + ' ' + r[1] + ' ' + r[2] + ' ' + (r[5] ?? '')).toLowerCase().includes(w)))
+      const hit = pool.filter((r) => (!kind || r[3] === kind) && (!brand.value || r[0] === brand.value || r[5] === brand.value) && words.every((w) => hay(r).includes(w)))
         // Models with a picture first, each part still in the order of the list: a page of empty tiles tells nothing.
         .sort((x, y) => (y[4] ? 1 : 0) - (x[4] ? 1 : 0))
       const n = num(hit.length), all = num(pool.length), what = grp === 'o' ? t('alat kantor', 'office equipment') : t('alat keselamatan', 'safety equipment')
@@ -397,7 +446,9 @@
       $('.item-spec', itemDlg).prepend(...$$('dl > div', spec))
       const note = $('.note', spec); if (note) $('.item-spec', itemDlg).after(note)
     }
-    for (const card of $$('.gear article')) $('.more', card)?.addEventListener('click', () => {
+    for (const row of $$('.gear')) row.addEventListener('click', (e) => {
+      const card = e.target.closest('.more')?.closest('article')
+      if (!card) return
       from = card
       const open = () => { fill(card); itemDlg.showModal() }
       if (calm || !document.startViewTransition) return open()
