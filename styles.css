@@ -581,14 +581,10 @@ h2 { font-size: clamp(26px, 2.9vw, 38px); }
 .stagebox .uid { background: var(--surface); }
 .sticker { background: var(--tile); box-shadow: inset 0 0 0 1.5px #151515; }
 .sticker input { background: color-mix(in srgb, var(--tile) 70%, #fff); }
-/* Product pictures have a white ground: on a grey tile they are multiplied, so the ground takes the tile's grey. */
-.gear .shot, .art-chip, .recap img, .railtrack .logo { background: var(--tile); }
-.gear .shot img, .art-chip img, .recap img, .aside-kit, .railtrack .logo img { mix-blend-mode: multiply; }
-.aside-kit { background: var(--tile); }
-/* Pictures that stand alone (no tile behind them) cannot be multiplied against the page: their white ground is dimmed to grey instead. */
-.pack img, .aside-kit, .recap img { filter: brightness(0.76) contrast(1.08); }
+/* Product pictures keep their white ground in both themes, never dimmed to grey (owner, 16 Dec 2026: grey tires the eye). */
+.gear .shot, .art-chip, .recap img, .railtrack .logo { background: #fff; }
+.gear .shot img, .art-chip img, .railtrack .logo img { mix-blend-mode: multiply; }
 .aside-kit, .recap img { mix-blend-mode: normal; background: none; }
-[data-theme='light'] .pack img, [data-theme='light'] .aside-kit, [data-theme='light'] .recap img { filter: brightness(0.9); }
 .railtrack .logo.on-dark { background: #2A2A2F; }
 .railtrack .logo.on-dark img { mix-blend-mode: normal; }
 .hscreen { background: var(--screen); color: var(--screen-ink); }
@@ -927,7 +923,7 @@ h2 { font-size: clamp(26px, 2.9vw, 38px); }
 .plan-biz .audicon { background: var(--gold); color: var(--gold-ink); }
 .plans + .two { margin-top: 12px; }
 .packpanel .body { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 20px; align-items: center; }
-.packpanel img { width: 148px; height: 148px; border-radius: 16px; object-fit: cover; filter: brightness(0.93); }
+.packpanel img { width: 148px; height: 148px; border-radius: 16px; object-fit: cover; }
 .packpanel .body > div { display: grid; gap: 8px; justify-items: start; }
 .packpanel h3 { font-size: 21px; letter-spacing: -0.01em; }
 .packpanel .price { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; }
@@ -1279,7 +1275,7 @@ footer .wrap { display: block; }
 /* Catalogue cards carry the product picture (owner, 24 Nov 2026): a grey tile the white-ground photo is multiplied on,
    the same way the site shows its own products. A model without a picture keeps the tile, so the rows stay even. */
 /* The one cell is named 100%: in an automatic row the height of the picture is its own, and the tile cut it off. */
-.mpic { display: grid; grid-template: 100% / 100%; place-items: center; aspect-ratio: 4 / 3; border-radius: 14px; background: var(--tile); overflow: hidden; }
+.mpic { display: grid; grid-template: 100% / 100%; place-items: center; aspect-ratio: 4 / 3; border-radius: 14px; background: #fff; overflow: hidden; }
 .mpic img { width: 100%; height: 100%; padding: 10px; object-fit: contain; mix-blend-mode: multiply; }
 .mpic svg { color: rgb(0 0 0 / 0.3); }
 @media (max-width: 640px) {
@@ -1320,7 +1316,7 @@ footer .wrap { display: block; }
 .item-dlg form { display: contents; }
 .item-dlg .modal-x { right: auto; inset-inline-end: 18px; }
 .item-shots { display: grid; gap: 10px; border-radius: 18px; }
-.item-shots > div { aspect-ratio: 1; padding: 9%; overflow: hidden; border-radius: 18px; background: var(--tile); }
+.item-shots > div { aspect-ratio: 1; padding: 9%; overflow: hidden; border-radius: 18px; background: #fff; }
 .item-shots img { width: 100%; height: 100%; object-fit: contain; margin: 0; mix-blend-mode: multiply; }
 .item-shots > .use { padding: 0; }
 .item-shots .use img { object-fit: cover; mix-blend-mode: normal; }
