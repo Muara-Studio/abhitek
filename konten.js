@@ -113,7 +113,8 @@ window.ABHITEK_KONTEN = (() => {
       for (const el of semua('[data-en], [data-en-alt], [data-sku], [data-sku-foto]', k)) if (!el.closest('.more')) for (const a of ['data-en', 'data-en-alt', 'data-k', 'data-sku', 'data-sku-foto']) el.removeAttribute(a)
       const img = k.querySelector('.shot img:not(.use)'), kedua = k.querySelector('.shot img.use')
       img.alt = p.name
-      if (utama) { img.src = fotoToko(utama); img.srcset = '' }
+      // A service photo is a scene (people at work), shown edge to edge (owner, 16 Dec); products are cut-outs on the tile.
+      if (utama) { img.src = fotoToko(utama); img.srcset = ''; img.classList.toggle('penuh', p.category === 'layanan') }
       else {
         // No photo in the console: an icon, never another product's picture.
         const ikon = k.querySelector('.more svg').cloneNode(true), u = ikon.querySelector('use')
@@ -152,8 +153,10 @@ window.ABHITEK_KONTEN = (() => {
       const [utama, pakai] = per.get(el.dataset.skuFoto)?.foto ?? []
       if (!utama) continue
       if (ubah(el.getAttribute('src'), fotoToko(utama), (x) => { el.src = x; el.srcset = '' })) berubah.push(el)
-      // The second photo is the card's in-use picture on hover; a product with one photo has none.
-      const kedua = el.parentElement.querySelector('img.use')
+      // The second photo is the card's picture on hover; a product with one photo has none. A card built without one
+      // (the reader) gets it when the console has a second photo, so no photo saved there goes unseen.
+      let kedua = el.parentElement.querySelector('img.use')
+      if (pakai && !kedua && el.closest('.gear .shot')) { kedua = el.cloneNode(); kedua.className = 'use'; kedua.removeAttribute('data-sku-foto'); kedua.alt = ''; el.after(kedua) }
       if (kedua && pakai) kedua.src = fotoToko(pakai)
       else kedua?.remove()
     }

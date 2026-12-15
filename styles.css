@@ -260,6 +260,8 @@ section { padding-block: clamp(72px, 8.5vw, 120px); }
 .gear article[hidden], .pack[hidden], .recap[hidden] { display: none; }
 .habis { color: var(--grey); font-size: 13px; font-weight: 500; }
 .gear .shot > svg { color: rgb(0 0 0 / 0.5); }
+.gear .shot:has(> img.penuh), .item-shots > .penuh { padding: 0; }
+.gear .shot img.penuh, .item-shots .penuh img { object-fit: cover; mix-blend-mode: normal; }
 .price .habis { margin-left: 10px; }
 .once { margin-top: clamp(24px, 3vw, 36px); padding: 16px 20px; border-radius: var(--r-sm); background: var(--strip); color: var(--grey); font-size: 14px; display: flex; gap: 12px; align-items: start; }
 .once svg { flex: none; margin-top: 2px; color: var(--ink); }
