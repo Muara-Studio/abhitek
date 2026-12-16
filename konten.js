@@ -34,7 +34,7 @@ window.ABHITEK_KONTEN = (() => {
     }
     for (const el of semua('[data-kt]')) {
       const asli = bawaan(el, '-ke', () => el.getAttribute('href')), mau = links[el.dataset.kt]
-      const v = (mau && tautan(mau)) || (/^[a-z0-9-]+\.html/.test(asli) ? `/${lang === 'en' ? '' : `${lang}/`}${asli}` : asli)
+      const v = (mau && tautan(mau)) || (/^[a-z0-9-]+\.html/.test(asli) ? `/${lang === 'en' ? '' : `${lang}/`}${asli.replace(/^index\.html|\.html/, '')}` : asli)
       if (!ubah(el.getAttribute('href'), v, (x) => el.setAttribute('href', x))) continue
       if (mau && 'demo' in el.dataset) { delete el.dataset.demo; el.dataset.demoLama = '' } else if (!mau && 'demoLama' in el.dataset) { delete el.dataset.demoLama; el.dataset.demo = '' }
     }
