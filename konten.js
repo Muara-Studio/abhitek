@@ -99,6 +99,22 @@ window.ABHITEK_KONTEN = (() => {
   }
   // Every active product in the console without a card here gets one at the end of the row (owner, 16 Dec: "keseluruhan
   // list"), chips first, in the console's own words (one language: the console holds no translations).
+  // K645: the description typed in the console (Indonesian) and its translations, on `data-sku-ket` (a line) and
+  // `data-sku-daftar` (a list, one item per comma). A language the console has no translation for keeps the page's
+  // own copy, written for it, rather than show Indonesian.
+  const ketToko = (p) => (lang === 'id' ? p.description : p.description_i18n?.[lang])?.trim() || ''
+  const butir = (s) => s.split(/(?<!\d)[,，、،](?!\d)|\n/).map((x) => x.trim().replace(/[.。．]$/, '')).filter(Boolean)
+  function daftarToko(el, ket, berubah) {
+    const asli = bawaan(el, '-daftar', () => el.innerHTML), isi = ket ? butir(ket) : []
+    if (!isi.length) {
+      if ('dariToko' in el.dataset) { el.innerHTML = asli; delete el.dataset.dariToko; berubah.push(el) }
+      return
+    }
+    if (el.dataset.dariToko === isi.join('\n')) return
+    const contoh = el.querySelector('li')
+    el.replaceChildren(...isi.map((t) => { const li = contoh.cloneNode(true); li.querySelector('span').textContent = t; return li }))
+    el.dataset.dariToko = isi.join('\n'); berubah.push(el)
+  }
   const URUT = ['nfc_sticker', 'nfc_microchip', 'nfc_scanner', 'gps_tracker', 'aksesoris', 'layanan', 'paket']
   const urut = (p) => (URUT.indexOf(p.category) + URUT.length + 1) % (URUT.length + 1)
   function kartuBaru(produk) {
@@ -110,7 +126,7 @@ window.ABHITEK_KONTEN = (() => {
     return baru.map((p) => {
       const k = contoh.cloneNode(true), [utama, pakai] = p.photos ?? []
       k.hidden = false; k.dataset.produk = p.id
-      for (const el of semua('[data-en], [data-en-alt], [data-sku], [data-sku-foto]', k)) if (!el.closest('.more')) for (const a of ['data-en', 'data-en-alt', 'data-k', 'data-sku', 'data-sku-foto']) el.removeAttribute(a)
+      for (const el of semua('[data-en], [data-en-alt], [data-sku], [data-sku-foto], [data-sku-ket]', k)) if (!el.closest('.more')) for (const a of ['data-en', 'data-en-alt', 'data-k', 'data-sku', 'data-sku-foto', 'data-sku-ket']) el.removeAttribute(a)
       const img = k.querySelector('.shot img:not(.use)'), kedua = k.querySelector('.shot img.use')
       img.alt = p.name
       // A service photo is a scene (people at work), shown edge to edge (owner, 16 Dec); products are cut-outs on the tile.
@@ -124,7 +140,7 @@ window.ABHITEK_KONTEN = (() => {
       if (kedua && pakai) kedua.src = fotoToko(pakai)
       else kedua?.remove()
       k.querySelector('h3').textContent = p.name
-      k.querySelector('p:not(.p)').textContent = p.description ?? ''
+      k.querySelector('p:not(.p)').textContent = ketToko(p) || p.description || ''
       const harga = (p.variants ?? []).map((v) => v.price_cents).filter((s) => s > 0)
       const sen = harga.length ? Math.min(...harga) : p.price_cents
       const hp = k.querySelector('p.p')
@@ -139,7 +155,7 @@ window.ABHITEK_KONTEN = (() => {
   function hargaToko(produk) {
     if (!Array.isArray(produk)) return []
     const per = new Map()
-    for (const p of produk) for (const v of p.variants ?? []) per.set(v.sku, { sen: v.price_cents, foto: p.photos ?? [], habis: p.sold_out })
+    for (const p of produk) for (const v of p.variants ?? []) per.set(v.sku, { sen: v.price_cents, foto: p.photos ?? [], habis: p.sold_out, ket: ketToko(p) })
     const berubah = kartuBaru(produk)
     for (const el of semua('[data-sku]')) {
       const p = per.get(el.dataset.sku)
@@ -149,6 +165,11 @@ window.ABHITEK_KONTEN = (() => {
       const tanda = tandaHabis(el, p.habis)
       if (tanda) berubah.push(tanda)
     }
+    for (const el of semua('[data-sku-ket]')) {
+      const asli = bawaan(el, '-ket', () => el.textContent), v = per.get(el.dataset.skuKet)?.ket || asli
+      if (ubah(el.textContent, v, (x) => { el.textContent = x })) berubah.push(el)
+    }
+    for (const el of semua('[data-sku-daftar]')) daftarToko(el, per.get(el.dataset.skuDaftar)?.ket, berubah)
     for (const el of semua('img[data-sku-foto]')) {
       const [utama, pakai] = per.get(el.dataset.skuFoto)?.foto ?? []
       if (!utama) continue
@@ -160,6 +181,8 @@ window.ABHITEK_KONTEN = (() => {
       if (kedua && pakai) kedua.src = fotoToko(pakai)
       else kedua?.remove()
     }
+    // A line the card cuts at two lines shows its whole text on hover, never cut with no way to read it.
+    for (const el of semua('.gear article p:not(.p)')) if (el.scrollHeight > el.clientHeight + 1) el.title = el.textContent; else el.removeAttribute('title')
     // The row's width changed without a resize: its arrows (app.js) look again.
     document.querySelector('.gear')?.dispatchEvent(new Event('scroll'))
     return berubah

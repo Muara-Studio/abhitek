@@ -1,4 +1,4 @@
-{"hash":"6e4f4739b27e",
+{"hash":"5047f690ac19",
 "pages":[
  {
   "id": "situs",
@@ -1923,7 +1923,7 @@
 "harga/chip.teks-2":{"type":"teks","text":{"en":"An ABHITEK technician can fit the chips at your location: Rp10,000 per item, minimum Rp2,000,000 per visit.","id":"Teknisi ABHITEK bisa memasang chip di lokasi Anda: Rp10,000 per barang, minimal Rp2,000,000 per kunjungan.","ko":"ABHITEK 기술자가 고객의 위치에서 칩을 부착할 수 있습니다. 물품당 Rp10,000, 방문 1회당 최소 Rp2,000,000입니다.","ja":"ABHITEK の技術者が、お客様の場所でチップを取り付けることもできます。物品1件あたり Rp10,000、1回の訪問につき最低 Rp2,000,000 です。","ar":"يمكن أن يركّب فني من ABHITEK الشرائح في موقعك: Rp10,000 لكل عنصر، بحد أدنى Rp2,000,000 لكل زيارة."}},
 "harga/chip.gambar-12":{"type":"gambar","src":"/assets/produk/pkt-pilot-50.webp","alt":{"en":"The Pilot Pack: chips, labels and a laptop NFC reader","id":"Isi Paket Pilot: chip, label, dan reader NFC laptop","ko":"파일럿 팩: 칩, 라벨, 노트북용 NFC 리더기","ja":"パイロットパック：チップ、ラベル、ノートPC用 NFC リーダー","ar":"باقة التجربة الأولية: شرائح وبطاقات تعريف وقارئ NFC للحاسوب المحمول"},"width":800,"height":800},
 "harga/chip.judul-8":{"type":"judul","text":{"en":"Pilot Pack","id":"Paket Pilot","ko":"파일럿 팩","ja":"パイロットパック","ar":"باقة التجربة الأولية"}},
-"harga/chip.paragraf-9":{"type":"paragraf","text":{"en":"A mix of chips for your first 50 tools. The free items of your account still apply.","id":"Campuran chip untuk 50 alat pertama Anda. Kuota gratis akun Anda tetap berlaku.","ko":"첫 장비 50개를 위한 여러 종류의 칩 구성입니다. 계정의 무료 물품은 그대로 적용됩니다.","ja":"最初の用具50点に使える、各種チップの組み合わせです。アカウントの無料の物品はそのまま使えます。","ar":"تشكيلة شرائح لأول 50 أداة لديك. وتبقى العناصر المجانية في حسابك سارية."}},
+"harga/chip.paragraf-9":{"type":"paragraf","text":{"en":"A starter set of chips for your first tools. The free items of your account still apply.","id":"Paket awal chip untuk alat-alat pertama Anda. Kuota gratis akun Anda tetap berlaku.","ko":"첫 장비를 위한 칩 스타터 구성입니다. 계정의 무료 물품은 그대로 적용됩니다.","ja":"最初の用具に使える、チップのスターターセットです。アカウントの無料の物品はそのまま使えます。","ar":"مجموعة شرائح أولية لأدواتك الأولى. وتبقى العناصر المجانية في حسابك سارية."}},
 "harga/chip.teks-3":{"type":"teks","text":{"en":"25 on-metal stickers","id":"25 stiker anti-logam","ko":"금속 대응 스티커 25개","ja":"金属対応ステッカー25枚","ar":"25 ملصقًا مضادًا للمعادن"}},
 "harga/chip.teks-4":{"type":"teks","text":{"en":"15 rope labels","id":"15 label tali","ko":"로프 라벨 15개","ja":"ロープ用ラベル15個","ar":"15 بطاقة تعريف للحبال"}},
 "harga/chip.teks-5":{"type":"teks","text":{"en":"10 carabiner chips","id":"10 chip karabiner","ko":"카라비너 칩 10개","ja":"カラビナ用チップ10個","ar":"10 شرائح كارابينر"}},
