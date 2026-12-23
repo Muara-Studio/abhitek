@@ -16,6 +16,9 @@ const phone = matchMedia('(max-width: 760px)').matches
 const FRAMES = 6
 // The last part of the pinned scroll, in screens: the silver pours into the next section (styles.css adds it to 560svh).
 const TAIL = 1.15
+// "Skip animation" (owner, 24 Dec 2026) opens on frame 4 with the whole sticker and its logo, holds it, then the sticker
+// comes off by itself and the story rests where the chip lies open: from and to on the path (3 is frame 4), seconds.
+const SKIP = { from: 3, to: 3.7, hold: 1.5, play: 2.4 }
 // The scene's unit is 0.135 m on a real worker (his helmet is about two units long).
 const K = 1 / 0.135
 const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t) }
@@ -275,6 +278,7 @@ void main(){ if (vD > uDraw) discard; float q = fract(vD * 1.4 - uTime * 0.22 + 
   let p = 0, shown = 0, x = 0, out = 0, last = performance.now(), visible = true, raf = 0, first = true, past = false
   const mouse = { x: 0, y: 0, tx: 0, ty: 0 }
   if (matchMedia('(pointer: fine)').matches) addEventListener('pointermove', (e) => { mouse.tx = e.clientX / innerWidth - 0.5; mouse.ty = e.clientY / innerHeight - 0.5; wake() }, { passive: true })
+  let skipAt = 0, skipP = 0
   const read = () => {
     const r = track.getBoundingClientRect()
     const tail = TAIL * innerHeight, story = Math.max(1, r.height - innerHeight - tail)
@@ -298,7 +302,13 @@ void main(){ if (vD > uDraw) discard; float q = fract(vD * 1.4 - uTime * 0.22 + 
     const dt = Math.min(0.05, Math.max(0, (now - last) / 1000))
     last = now
     read()
-    shown = reduce ? Math.round(p * (FRAMES - 1)) / (FRAMES - 1) : shown + (p - shown) * (1 - Math.exp(-dt * (past ? 60 : 7)))
+    // After a skip the page already stands at the end of that part; only the picture plays it. A scroll takes over at once.
+    if (skipAt && Math.abs(p - skipP) > 0.008) skipAt = 0
+    if (skipAt) {
+      const t = (now - skipAt) / 1000 - SKIP.hold
+      shown = (SKIP.from + (SKIP.to - SKIP.from) * sm(0, SKIP.play, t)) / (FRAMES - 1)
+      if (t > SKIP.play) skipAt = 0
+    } else shown = reduce ? Math.round(p * (FRAMES - 1)) / (FRAMES - 1) : shown + (p - shown) * (1 - Math.exp(-dt * (past ? 60 : 7)))
     out = reduce ? x : out + (x - out) * (1 - Math.exp(-dt * (past ? 60 : 9)))
     const seg = shown * (FRAMES - 1), i = Math.min(FRAMES - 2, Math.floor(seg)), e = i === 4 ? sm(0.26, 0.94, seg - i) : sm(0.12, 0.88, seg - i)
     U.uTime.value += reduce ? 0 : dt
@@ -380,6 +390,7 @@ void main(){ if (vD > uDraw) discard; float q = fract(vD * 1.4 - uTime * 0.22 + 
     if (num && num.textContent !== String(at + 1).padStart(2, '0')) num.textContent = String(at + 1).padStart(2, '0')
     bars.forEach((b, k) => b.style.setProperty('--f', Math.min(1, Math.max(0, seg - k + 0.5)).toFixed(3)))
     says[0].querySelector('.cta').inert = at !== 0
+    skip.inert = skipping || seg > 0.04
     sec.dataset.frame = at
     menu(at >= 2)
 
@@ -390,6 +401,22 @@ void main(){ if (vD > uDraw) discard; float q = fract(vD * 1.4 - uTime * 0.22 + 
     const moving = Math.abs(p - shown) > 1e-4 || Math.abs(x - out) > 1e-4 || Math.abs(mouse.tx - mouse.x) > 1e-3 || (!reduce && seg > 0.45)
     if (visible && !document.hidden && moving) raf = requestAnimationFrame(frame)
   }
+  const skip = sec.querySelector('.h3-lompat'), stage = sec.querySelector('.h3-stage')
+  let skipping = false
+  skip.addEventListener('click', async () => {
+    skipping = skip.inert = true
+    const fade = stage.animate({ opacity: [1, 0] }, { duration: reduce ? 1 : 260, easing: 'ease-in', fill: 'forwards' })
+    await fade.finished.catch(() => {})
+    const r = track.getBoundingClientRect(), story = r.height - innerHeight * (1 + TAIL)
+    scrollTo({ top: scrollY + r.top + story * (reduce ? SKIP.from : SKIP.to) / (FRAMES - 1), behavior: 'instant' })
+    read()
+    skipP = p
+    skipAt = reduce ? 0 : performance.now()
+    skipping = false
+    wake()
+    fade.cancel()
+    stage.animate({ opacity: [0, 1] }, { duration: reduce ? 150 : 500, easing: 'ease-out' })
+  })
   function wake() { if (!raf && visible) raf = requestAnimationFrame(frame) }
   new IntersectionObserver(([en]) => {
     visible = en.isIntersecting

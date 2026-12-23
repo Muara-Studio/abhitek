@@ -1559,6 +1559,16 @@ div.h3-say h1 { max-width: 15ch; }
 .h3-bar i::after { content: ''; position: absolute; inset: 0; background: var(--gold); transform: scaleX(var(--f, 0)); transform-origin: left; }
 .h3-skip { position: absolute; top: 120px; inset-inline-start: var(--gutter); padding: 10px 14px; border-radius: 8px; background: #F2F1EE; color: #0B0B0C; font-size: 13px; font-weight: 600; text-decoration: none; }
 .h3-skip:not(:focus) { width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* "Skip animation" (owner, 24 Dec 2026): a small cell in a yellow frame over the headline. It leaves with the first bit of
+   scroll, because whoever scrolls has chosen to watch. The space around it takes the tap too (44 px). */
+.h3-lompat { position: relative; justify-self: start; display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 12px; border: 1px solid var(--gold); border-radius: 6px; background: rgb(11 11 12 / 0.42); color: #F2F1EE; font: 600 11px/1.2 'Inter Variable', ui-sans-serif, system-ui, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; cursor: pointer; transition: opacity 400ms ease, transform 400ms var(--out), background-color 250ms ease, color 250ms ease; }
+.h3-lompat::after { content: ''; position: absolute; inset: -7px; }
+.h3-lompat svg { flex: none; color: var(--gold); transition: color 250ms ease; }
+.h3-lompat[inert] { opacity: 0; transform: translateY(-6px); }
+.hero3d:not(.h3-live) .h3-lompat { display: none; }
+@media (hover: hover) { .h3-lompat:hover { background: var(--gold); color: #0B0B0C; } .h3-lompat:hover svg { color: inherit; } }
+[dir='rtl'] .h3-lompat { letter-spacing: 0; }
+[dir='rtl'] .h3-lompat svg { transform: scaleX(-1); }
 /* The notched seam: the next section reaches up into the hero with a tab. */
 .hero3d::after { content: ''; position: absolute; left: 50%; bottom: -1px; z-index: 2; width: min(360px, 52vw); height: 26px; border-radius: 16px 16px 0 0; background: var(--bg); transform: translateX(-50%); }
 @media (max-width: 760px) {
@@ -1707,6 +1717,9 @@ h1, h2, h3, .h3-say, .home .stepgrid i, .home .jobs dt { font-feature-settings: 
 /* Beside a large screen the phone stands in front of its corner. */
 .dv + .dv-hp { --h: 74cqh; align-self: end; margin: 0 0 6cqh calc(-5cqw - 17cqh); }
 .dv-hp + .dv-hp { --h: 84cqh; align-self: center; margin: 0; }
+/* The map (Location) keeps its item card on the right, so there the phone stands in front of the left corner. */
+.mock.kiri { flex-direction: row-reverse; }
+.kiri .dv + .dv-hp { margin: 0 calc(-5cqw - 17cqh) 6cqh 0; }
 /* With a pointer, one row is always open and its picture hangs under the row's own line (owner, 24 Dec 2026). All pictures are
    equally high, so the rows after the open one stand one picture lower, and the height of the page never changes. The row
    moves and the picture is uncovered in the same time: no layout runs in between. */
@@ -1731,6 +1744,8 @@ h1, h2, h3, .h3-say, .home .stepgrid i, .home .jobs dt { font-feature-settings: 
   .dv-monitor { --w: 90cqw; }
   .dv + .dv-hp { --h: 62cqh; position: absolute; right: 6cqw; bottom: 6cqh; margin: 0; }
   .dv-hp + .dv-hp, .dv-hp:has(+ .dv-hp) { --h: 74cqh; position: relative; inset: auto; }
+  .kiri .dv-jendela { left: auto; right: 6cqw; }
+  .kiri .dv + .dv-hp { right: auto; left: 6cqw; }
 }
 @media (prefers-reduced-motion: reduce) {
   .top, .jobs button svg, .home .jobs > div, .home .jobs > div:first-child, .home .jobs .job-pic, .home .jobs [data-on] .job-pic { transition: none; }

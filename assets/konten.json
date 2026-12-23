@@ -1,4 +1,4 @@
-{"hash":"c2265f5b2114",
+{"hash":"991df5a541e7",
 "pages":[
  {
   "id": "situs",
@@ -189,6 +189,7 @@
     "fixed": true,
     "links": 0,
     "slots": [
+     "index/hero.lompat",
      "index/hero.judul-1",
      "index/hero.paragraf-1",
      "situs/tombol.coba",
@@ -1767,6 +1768,7 @@
 "situs/menu.menu-3":{"type":"tombol","text":{"en":"Pricing","id":"Harga","ko":"가격","ja":"価格","ar":"الأسعار"}},
 "situs/tombol.masuk":{"type":"tombol","text":{"en":"Sign in","id":"Masuk","ko":"로그인","ja":"ログイン","ar":"تسجيل الدخول"},"link":"https://app.abhitek.net/login"},
 "situs/tombol.daftar":{"type":"tombol","text":{"en":"Create account","id":"Buat akun","ko":"계정 만들기","ja":"アカウント作成","ar":"إنشاء حساب"},"link":"https://app.abhitek.net/daftar"},
+"index/hero.lompat":{"type":"tombol","text":{"en":"Skip animation","id":"Lewati animasi","ko":"애니메이션 건너뛰기","ja":"アニメーションをスキップ","ar":"تخطي الحركة"}},
 "index/hero.judul-1":{"type":"judul","text":{"en":"A new way to manage tools and inventory.","id":"Cara baru mengelola alat dan inventaris.","ko":"장비와 비품을 관리하는 새로운 방법.","ja":"用具と備品を管理する新しい方法。","ar":"طريقة جديدة لإدارة الأدوات والموجودات."}},
 "index/hero.paragraf-1":{"type":"paragraf","text":{"en":"ABHITEK locks one NFC chip to each tool. Tap your phone on the chip and the record of the tool opens.","id":"ABHITEK mengunci satu chip NFC ke tiap alat. Tempelkan ponsel ke chip, rekam alatnya langsung terbuka.","ko":"ABHITEK은 장비마다 NFC 칩 하나를 잠급니다. 휴대폰을 칩에 대면 그 장비의 기록이 열립니다.","ja":"ABHITEK は用具ごとに NFC チップを1枚ロックします。スマートフォンをチップにかざすと、その用具の記録が開きます。","ar":"يقفل ABHITEK شريحة NFC واحدة على كل أداة. المس الشريحة بهاتفك فيفتح سجل الأداة."}},
 "situs/tombol.coba":{"type":"tombol","text":{"en":"Try it free","id":"Coba gratis","ko":"무료로 써 보기","ja":"無料で試す","ar":"جرّبه مجانًا"},"link":"https://app.abhitek.net/"},
@@ -1902,8 +1904,8 @@
 "index/rekam.paragraf-1":{"type":"paragraf","text":{"en":"A sample record. The product picture is an illustration; the phone screens are from the app with sample data.","id":"Contoh rekam. Gambar produk adalah ilustrasi; layar ponsel diambil dari aplikasi dengan data contoh.","ko":"샘플 기록입니다. 제품 이미지는 예시이며, 휴대폰 화면은 샘플 데이터를 넣은 앱의 화면입니다.","ja":"サンプルの記録です。製品の画像はイメージで、スマートフォンの画面はサンプルデータを入れたアプリのものです。","ar":"سجل نموذجي. صورة المنتج توضيحية؛ وشاشات الهاتف من التطبيق ببيانات نموذجية."}},
 "index/tugas.butir-1":{"type":"tombol","text":{"en":"Inventory","id":"Inventaris","ko":"물품 대장","ja":"物品台帳","ar":"الموجودات"}},
 "index/tugas.butir-2":{"type":"butir","text":{"en":"Every tool with its code, location and condition.","id":"Setiap alat dengan kode, lokasi, dan kondisinya.","ko":"모든 장비의 코드, 위치, 상태.","ja":"すべての用具のコード、場所、状態。","ar":"كل أداة برمزها وموقعها وحالتها."}},
-"index/tugas.butir-3":{"type":"tombol","text":{"en":"Identity","id":"Identitas","ko":"식별","ja":"識別","ar":"الهوية"}},
-"index/tugas.butir-4":{"type":"butir","text":{"en":"A locked chip per tool. No retyped serial numbers.","id":"Satu chip terkunci per alat. Tidak ada nomor seri yang diketik ulang.","ko":"장비마다 잠긴 칩 하나. 일련번호를 다시 입력하지 않습니다.","ja":"用具ごとにロックされたチップが1枚。シリアル番号の打ち直しはありません。","ar":"شريحة مقفلة لكل أداة. بلا إعادة كتابة الأرقام التسلسلية."}},
+"index/tugas.butir-3":{"type":"tombol","text":{"en":"Location","id":"Lokasi","ko":"위치","ja":"場所","ar":"الموقع"}},
+"index/tugas.butir-4":{"type":"butir","text":{"en":"The last position of every tool on a map, from chip scans and GPS.","id":"Posisi terakhir setiap alat di peta, dari pindaian chip dan GPS.","ko":"장비마다 칩 스캔과 GPS로 지도에 표시되는 마지막 위치.","ja":"チップのスキャンとGPSで、すべての用具の最新の位置を地図に表示。","ar":"آخر موقع لكل أداة على الخريطة، من مسح الشريحة ونظام GPS."}},
 "index/tugas.butir-5":{"type":"tombol","text":{"en":"Handover","id":"Serah-terima","ko":"인수인계","ja":"引き渡し","ar":"التسليم"}},
 "index/tugas.butir-6":{"type":"butir","text":{"en":"Who holds which tool, confirmed by the receiver.","id":"Siapa memegang alat apa, dikonfirmasi penerimanya.","ko":"누가 어떤 장비를 보관하는지, 받는 사람이 확인합니다.","ja":"誰がどの用具を保管しているかを、受取人が確認します。","ar":"مَن صاحب عهدة كل أداة، بتأكيد المستلم."}},
 "index/tugas.butir-7":{"type":"tombol","text":{"en":"Inspection","id":"Inspeksi","ko":"점검","ja":"点検","ar":"الفحص"}},
