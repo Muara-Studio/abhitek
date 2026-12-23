@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>ABHITEK untuk barang kantor</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Riwayat satu laptop kantor, dari didaftarkan sampai dikembalikan.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="canonical" href="https://abhitek.co/promosi/kantor">
+<meta property="og:title" content="ABHITEK untuk barang kantor">
+<meta property="og:description" content="Riwayat satu laptop kantor, dari didaftarkan sampai dikembalikan.">
+<meta property="og:url" content="https://abhitek.co/promosi/kantor">
+<meta property="og:image" content="https://abhitek.co/assets/share.jpg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Jakarta;src:url(/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--tinta:#0B0B0C;--kertas:#F4F4F5;--kuning:#F7C531;--redup:#5C5C63;--garis:#D9D9DE;--muka:#fff;--bar:60px;
+--besar:clamp(2.25rem,5vw,4.25rem);--judul:clamp(1.75rem,3.4vw,3rem);--isi:clamp(1.0625rem,1.2vw,1.1875rem);--kecil:.875rem}
+*{box-sizing:border-box;margin:0}
+html{scroll-snap-type:y proximity;scroll-padding:0;-webkit-text-size-adjust:100%}
+body{font:400 var(--isi)/1.55 Inter,system-ui,sans-serif;color:var(--tinta);background:var(--tinta);padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom))}
+h1,h2{font-family:Jakarta,system-ui,sans-serif;font-weight:700;letter-spacing:-.022em;line-height:1.12;text-wrap:balance}
+h1{font-size:var(--besar)}h2{font-size:var(--judul)}
+a{color:inherit;text-underline-offset:.2em}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--kuning);outline-offset:3px;border-radius:6px}
+.hal{min-height:calc(100svh - var(--bar));scroll-snap-align:start;background:var(--kertas);display:grid;align-items:center;padding:clamp(36px,6vh,72px) max(22px,env(safe-area-inset-left))}
+.gelap{--redup:#A9A9B1;--garis:#2D2D32;--muka:#18181B;background:var(--tinta);color:#F4F4F5}
+.dua{width:100%;max-width:1180px;margin:auto;display:grid;gap:clamp(28px,5vh,40px)}
+.teks>*+*{margin-top:18px}
+.teks p{max-width:34em}
+.redup{color:var(--redup)}
+.kecil{font-size:var(--kecil);line-height:1.5}
+.titik{list-style:none;padding:0}
+.titik li{padding:13px 0;border-top:1px solid var(--garis)}
+.titik li:last-child{border-bottom:1px solid var(--garis)}
+.tombol{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:12px;background:var(--kuning);color:#0B0B0C;font-weight:600;text-decoration:none;cursor:pointer}
+.tombol:active{transform:scale(.97)}
+.aksi{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+.kartu{background:var(--muka);border-radius:18px;padding:22px;width:100%;max-width:460px;justify-self:center}
+.gelap .kartu.terang{--muka:#fff;--redup:#5C5C63;--garis:#E4E4E7;color:var(--tinta)}
+.nama{font-weight:600}
+.data{display:grid;grid-template-columns:minmax(0,1fr) fit-content(48%)}
+.data>*{padding:10px 0;border-top:1px solid var(--garis)}
+.data dd{text-align:right;font-weight:500;padding-left:18px}
+.gambar{display:block;width:100%;height:auto;border-radius:14px}
+.hp{max-width:300px;justify-self:center;border-radius:30px;border:7px solid #18181B;overflow:hidden;background:#18181B}
+.hp img{display:block;width:100%;height:auto;border-radius:23px}
+/* Medali: gambar di cakram putih, cincin NFC hanya di luar cakram, semuanya di dalam kotak sendiri. */
+.medali{position:relative;width:min(100%,var(--m,440px));aspect-ratio:1;margin-inline:auto}
+.medali svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.medali img{position:absolute;inset:0;margin:auto;width:auto;height:auto;max-width:56%;max-height:50%}
+.medali .tegak{max-height:58%}
+.ringkas{display:none}
+.riwayat{list-style:none;padding:0;counter-reset:r}
+.riwayat li{display:grid;grid-template-columns:4.6em 1fr;gap:2px 14px;padding:12px 0;border-top:1px solid var(--garis)}
+.riwayat time{color:var(--redup);font-size:var(--kecil);line-height:1.9}
+.riwayat span{grid-column:2;color:var(--redup);font-size:var(--kecil);line-height:1.5}
+.js .riwayat li.nanti>*{visibility:hidden}
+.ketuk{display:none}
+.js .ketuk{display:flex;align-items:center;gap:16px;width:100%;margin-top:18px;padding:0;border:0;background:none;text-align:left;cursor:pointer}
+.chip{flex:none;width:68px;height:68px;border-radius:50%;background:var(--kuning);display:grid;place-items:center;box-shadow:0 0 0 7px var(--muka),0 0 0 8px var(--garis);margin:8px}
+.ketuk:active .chip{transform:scale(.95)}
+.langkah{display:grid;gap:26px;list-style:none;padding:0;counter-reset:l}
+.langkah li{counter-increment:l;display:grid;grid-template-columns:52px 1fr;gap:0 16px}
+.langkah li::before{content:counter(l);grid-row:span 2;font:700 var(--judul)/1 Jakarta,sans-serif;color:var(--kuning)}
+.kertas .langkah li::before{color:var(--tinta)}
+.hitung{display:grid;gap:18px;max-width:520px}
+.hitung output{font:700 var(--judul)/1.1 Jakarta,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:32px;accent-color:var(--tinta);cursor:pointer}
+select{width:100%;min-height:48px;padding:0 12px;border:1px solid #8B8B93;border-radius:10px;background:var(--muka)}
+.pilih{display:flex;gap:8px;border:0;padding:0}
+.pilih label{flex:1;position:relative;min-height:46px;display:grid;place-items:center;border:1px solid #8B8B93;border-radius:10px;cursor:pointer}
+.pilih input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.pilih label:has(:checked){background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.pilih label:has(:focus-visible){outline:3px solid var(--kuning);outline-offset:2px}
+.tabel{width:100%;border-collapse:collapse}
+.tabel td{padding:9px 0;border-top:1px solid var(--garis)}
+.tabel td:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+[hidden]{display:none!important}
+.bar{position:fixed;inset:auto 0 0;height:calc(var(--bar) + env(safe-area-inset-bottom));padding:0 max(10px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(10px,env(safe-area-inset-left));display:flex;align-items:center;gap:6px;background:#0B0B0C;color:#F4F4F5;border-top:1px solid #2D2D32;z-index:5}
+.bar button{min-width:46px;height:46px;border:0;background:none;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 12px}
+.bar .merek{display:none;align-items:center;gap:10px;font-weight:600;margin-right:auto;padding-left:14px;text-decoration:none}
+.bar .merek img{width:26px;height:26px}
+.garis{position:absolute;left:0;top:-2px;height:3px;width:100%;background:var(--kuning);transform-origin:0 0;transform:scaleX(.1)}
+.bar .sebar{margin-left:auto}
+html:not(.js) .bar{display:none}
+dialog{border:0;border-radius:18px;padding:10px;width:min(420px,calc(100vw - 24px));max-height:80svh;margin:auto auto calc(var(--bar) + 12px);background:#fff;color:#0B0B0C}
+dialog::backdrop{background:rgb(11 11 12/.6)}
+dialog ol{list-style:none;padding:0}
+dialog a{display:flex;gap:14px;padding:12px 14px;border-radius:10px;text-decoration:none}
+dialog a[aria-current]{background:#F4F4F5;font-weight:600}
+dialog a span{width:1.4em;color:#5C5C63;font-variant-numeric:tabular-nums}
+.lebar{display:none}
+@media(max-width:899px){
+.sampul .medali{--m:clamp(190px,calc(100svh - 490px),300px)}
+.js .cerita{display:flex;flex-direction:column}
+.js .cerita .ketuk{order:1;margin:4px 0 10px}
+.js .riwayat{order:2;display:flex;flex-direction:column-reverse}
+.js .riwayat li.nanti{display:none}
+.riwayat li{grid-template-columns:3.6em 1fr}
+.harga .teks{display:contents}
+.harga h2{order:1}.harga h2+p{order:2}.harga form{order:3}.harga .tabel{order:4}.harga form .tabel{order:0}.harga .teks>.kecil{order:5}
+.harga.dua{gap:18px}.harga .teks>*+*{margin-top:0}
+}
+@media(min-width:900px){
+.hal{padding-inline:56px}
+.dua{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:72px}
+.dua.balik>.teks{order:2}
+.dua.balik{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.bar .merek{display:flex}
+.ringkas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:520px;margin:20px auto 0}
+.ringkas dt{color:var(--redup);font-size:var(--kecil)}
+.ringkas dd{font-weight:500}
+.bar .sebar{margin-left:auto}
+.lebar{display:block}.sempit{display:none!important}
+.penuh{grid-template-columns:1fr}
+.penuh .langkah{grid-template-columns:repeat(3,1fr);gap:48px}
+.penuh .langkah li{grid-template-columns:1fr;gap:10px;align-content:start}
+}
+@media(min-width:900px) and (min-height:680px){html{scroll-snap-type:y mandatory}}
+@media print{.bar,.ketuk{display:none!important}.hal{break-after:page;min-height:0}.js .riwayat li.nanti>*{visibility:visible}}
+.catat td:last-child{font-weight:400}
+.catat td,.catat th{padding:11px 10px 11px 0;font-size:max(.875rem,calc(var(--isi) - .15rem));text-align:left;white-space:normal}
+.catat th{font-weight:500;color:var(--redup)}
+.catat td:last-child,.catat th:last-child{text-align:right;padding-right:0}
+.lain{border-top:1px solid #E4E4E7;margin-top:6px;padding-top:6px}
+.aksi a:not(.tombol){display:inline-flex;align-items:center;min-height:44px;text-decoration:underline}
+input[type=range]{height:44px}
+.bar .merek{min-height:44px;align-items:center}
+@media(max-width:359px){.catat td,.catat th{padding-right:6px;font-size:.8125rem}.kartu:has(.catat){padding-inline:14px}}
+</style>
+</head>
+<body>
+<main>
+
+<section class="hal gelap sampul" id="mulai" data-judul="Sampul">
+<div class="dua">
+<div class="teks">
+<h1>Setiap barang kantor punya satu riwayat.</h1>
+<p class="redup">Tempel chip NFC, tap dengan HP. Pemegang, lokasi, dan kerusakan tercatat per barang.</p>
+<p class="aksi"><a class="tombol" href="#riwayat">Lihat riwayat satu laptop</a><a href="#harga">Langsung ke harga</a></p>
+</div>
+<div>
+<div class="medali"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><radialGradient id="g1" gradientUnits="userSpaceOnUse" cx="164" cy="164" r="190"><stop offset="0" stop-color="#F7C531"/><stop offset=".45" stop-color="#F7C531" stop-opacity=".5"/><stop offset="1" stop-color="#F7C531" stop-opacity=".1"/></radialGradient></defs><circle cx="100" cy="100" r="74" fill="#fff"/><g fill="none" stroke="url(#g1)"><circle cx="100" cy="100" r="82" stroke-width="1.6"/><circle cx="100" cy="100" r="90.5" stroke-width="1.2"/><circle cx="100" cy="100" r="99" stroke-width=".8"/></g><circle cx="164" cy="164" r="15" fill="#F7C531" stroke="#0B0B0C" stroke-width="5"/><g transform="translate(155.5 154.5) scale(.79)" fill="none" stroke="#0B0B0C" stroke-width="2" stroke-linecap="round"><path d="M6 8.5a7 7 0 0 1 0 7M10 6a11 11 0 0 1 0 12M14 3.5a15 15 0 0 1 0 17"/></g></svg><img src="/assets/deck/laptop.webp" width="460" height="324" alt="Laptop Dell Pro 14 Premium" fetchpriority="high"></div>
+<dl class="ringkas" aria-label="Contoh kartu barang"><div><dt>Pemegang</dt><dd>Andi Pratama</dd></div><div><dt>Lokasi</dt><dd>Lantai 2, Ruang Keuangan</dd></div><div><dt>Kondisi</dt><dd>Baik</dd></div></dl>
+</div>
+</div>
+</section>
+
+<section class="hal" id="riwayat" data-judul="Riwayat satu laptop">
+<div class="dua">
+<div class="teks">
+<h2>Satu laptop, dari didaftarkan sampai dikembalikan.</h2>
+<p class="redup">Setiap kejadian menjadi satu baris di riwayat laptop itu. Tim GA tidak perlu menulis ulang di spreadsheet.</p>
+</div>
+<div class="kartu cerita" style="max-width:520px">
+<p class="nama">Laptop Dell Pro 14 Premium</p>
+<p class="kecil redup" style="margin-bottom:10px">Contoh. Nama dan tanggal bukan data asli.</p>
+<ol class="riwayat" id="baris" aria-live="polite">
+<li><time>5 Jan</time><b class="nama">Didaftarkan</b><span>Chip dipasang dan dikunci ke laptop ini.</span></li>
+<li><time>6 Jan</time><b class="nama">Diterima Andi Pratama</b><span>Andi mengonfirmasi dengan tap chip.</span></li>
+<li><time>14 Mei</time><b class="nama">Pindah ke Ruang Keuangan</b><span>Kantor Pusat, Lantai 2, Ruang Keuangan.</span></li>
+<li><time>2 Sep</time><b class="nama">Kerusakan dilaporkan</b><span>Engsel longgar. Andi melapor dari HP.</span></li>
+<li><time>30 Nov</time><b class="nama">Dikembalikan</b><span>Andi resign. Laptop kembali ke Gudang IT.</span></li>
+</ol>
+<button class="ketuk" id="ketuk" type="button"><span class="chip"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8.5a7 7 0 0 1 0 7M10 6a11 11 0 0 1 0 12M14 3.5a15 15 0 0 1 0 17"/></svg></span><span><b class="nama" id="aksi">Ketuk chip</b><br><span class="kecil redup" id="sisa">untuk kejadian berikutnya</span></span></button>
+</div>
+</div>
+</section>
+
+<section class="hal gelap" id="cara" data-judul="Tiga langkah">
+<div class="dua penuh">
+<h2>Tiga langkah. Satu riwayat.</h2>
+<ol class="langkah">
+<li><b class="nama">Tempel chip</b><span class="redup">Satu chip NFC dikunci ke satu barang. Chip tidak bisa dipindah ke barang lain.</span></li>
+<li><b class="nama">Tap dengan HP</b><span class="redup">Karyawan mengonfirmasi terima barang dengan tap chip atau ketik kode.</span></li>
+<li><b class="nama">Riwayat tersimpan</b><span class="redup">Pemegang, lokasi, dan kondisi tercatat di kartu barang itu.</span></li>
+</ol>
+</div>
+</section>
+
+<section class="hal" id="kartu" data-judul="Kartu barang">
+<div class="dua">
+<div class="teks">
+<h2>Semua barang, satu daftar.</h2>
+<ul class="titik"><li>Kode barang dibuat otomatis per kategori.</li><li>Lokasi, kondisi, dan pemegang terlihat di satu kartu.</li><li>Nomor seri, garansi, dan nilai beli ikut tersimpan.</li></ul>
+</div>
+<div>
+<img class="gambar lebar" src="/assets/deck/kartu.webp" width="1600" height="833" loading="lazy" alt="Kartu laptop di aplikasi web ABHITEK: identitas, lokasi, kondisi, nomor seri, dan garansi">
+<img class="gambar sempit" src="/assets/deck/info.webp" width="640" height="343" loading="lazy" alt="Kartu laptop di HP: merek, nomor seri, dan kategori">
+<p class="kecil redup" style="margin-top:12px">Tampilan asli aplikasi dengan data contoh.</p>
+</div>
+</div>
+</section>
+
+<section class="hal gelap" id="serah-terima" data-judul="Serah-terima">
+<div class="dua">
+<div class="teks">
+<h2>Selalu jelas siapa yang memegang barang.</h2>
+<ul class="titik"><li>Serahkan ke satu orang atau satu grup.</li><li>Penerima mengonfirmasi dengan tap atau ketik kode.</li><li>Tanggal kembali dan barang lewat tempo terlihat.</li></ul>
+</div>
+<div class="kartu" style="max-width:520px">
+<p class="nama">Pemegang per barang</p>
+<p class="kecil redup" style="margin-bottom:12px">Contoh</p>
+<dl class="data"><dt>Laptop Lenovo ThinkPad T14</dt><dd>Rina Wulandari</dd><dt>Toyota Avanza 1.5 G</dt><dd>Budi Santoso</dd><dt>Bor Tangan Bosch GSB</dt><dd>Tim Gudang A</dd></dl>
+</div>
+</div>
+</section>
+
+<section class="hal" id="kerusakan" data-judul="Kerusakan">
+<div class="dua">
+<div class="teks">
+<h2>Kerusakan dilaporkan, perbaikan tercatat.</h2>
+<ul class="titik"><li>Siapa pun yang memegang barang bisa melapor dari HP, dengan tingkat kerusakannya.</li><li>Barang yang gagal inspeksi tidak bisa diserahkan sampai perbaikannya tercatat.</li><li>Pekerjaan dan biaya perbaikan tersimpan per barang.</li></ul>
+</div>
+<div class="kartu" style="max-width:520px">
+<p class="nama">Laporan kerusakan</p>
+<p class="kecil redup" style="margin-bottom:12px">Contoh</p>
+<dl class="data"><dt>Proyektor mati<br><span class="kecil redup">Ruang Rapat 1</span></dt><dd>Menunggu perbaikan</dd><dt>AC bocor<br><span class="kecil redup">Lantai 3, Ruang Arsip</span></dt><dd>Sedang diperbaiki</dd><dt>Engsel laptop longgar<br><span class="kecil redup">Lantai 2, Ruang Keuangan</span></dt><dd>Selesai</dd></dl>
+</div>
+</div>
+</section>
+
+<section class="hal gelap" id="hp" data-judul="HP dan browser">
+<div class="dua">
+<div class="teks">
+<h2>Dipakai dari HP atau browser.</h2>
+<ul class="titik"><li><b class="nama">Android:</b> tap chip NFC.</li><li><b class="nama">iPhone:</b> ketik kode barang, dan riwayat mencatatnya sebagai ketik kode.</li><li><b class="nama">Laptop:</b> kelola semua barang dari browser.</li></ul>
+</div>
+<div class="hp"><img src="/assets/deck/beranda.webp" width="600" height="1092" loading="lazy" alt="Beranda ABHITEK di HP: tugas hari ini dan jumlah barang di gudang"></div>
+</div>
+</section>
+
+<section class="hal kertas" id="excel" data-judul="Mulai dari Excel">
+<div class="dua penuh">
+<div class="teks"><h2>Mulai dari Excel yang sudah ada.</h2><p class="redup">Daftar lama tidak perlu diketik ulang. Chip bisa dipasang belakangan.</p></div>
+<ol class="langkah">
+<li><b class="nama">Unduh templat</b><span class="redup">Isi satu barang per baris. ABHITEK membuat kode barangnya.</span></li>
+<li><b class="nama">Unggah berkas</b><span class="redup">Excel atau CSV. Foto barang boleh ikut dalam satu berkas ZIP.</span></li>
+<li><b class="nama">Periksa dan impor</b><span class="redup">Baris yang bermasalah atau mungkin dobel ditandai sebelum masuk.</span></li>
+</ol>
+<p>Datanya juga bisa Anda ekspor lagi ke Excel kapan saja.</p>
+</div>
+</section>
+
+<section class="hal" id="harga" data-judul="Harga">
+<div class="dua harga">
+<div class="teks">
+<h2>100 barang pertama gratis. Tanpa langganan.</h2>
+<p class="redup">Anda membayar chip sekali. Kuota tambahan hanya perlu kalau barangnya lebih dari 100.</p>
+<table class="tabel"><tbody><tr><td>Stiker Standar, permukaan rata bukan logam</td><td>Rp25.000</td></tr><tr><td>Stiker Anti-Logam, badan logam</td><td>Rp30.000</td></tr><tr><td>Label Tali, tali dan kain</td><td>Rp20.000</td></tr><tr><td>Reader NFC laptop, kalau ingin tap dari meja</td><td>Rp1.000.000</td></tr></tbody></table>
+<p class="kecil redup">Sudah termasuk PPN. Faktur pajak atas permintaan. Harga toko ABHITEK per 23 Desember 2026.</p>
+</div>
+<form class="kartu hitung" id="hitung" style="max-width:520px">
+<div><label for="n">Jumlah barang di kantor Anda: <b class="nama" id="nt">100</b></label><input type="range" id="n" min="0" max="29" value="9" aria-valuetext="100 barang"></div>
+<div><label for="c">Jenis chip</label><select id="c"><option value="25000">Stiker Standar, Rp25.000</option><option value="30000">Stiker Anti-Logam, Rp30.000</option><option value="20000">Label Tali, Rp20.000</option></select></div>
+<fieldset class="pilih" id="masa" hidden><legend style="margin-bottom:6px">Masa kuota tambahan</legend><label><input type="radio" name="m" value="6" checked>6 bulan</label><label><input type="radio" name="m" value="12">12 bulan</label><label><input type="radio" name="m" value="24">24 bulan</label></fieldset>
+<table class="tabel"><tbody><tr><td>Chip, dibayar sekali</td><td id="hc">Rp2.500.000</td></tr><tr><td id="kt">Aplikasi sampai 100 barang</td><td id="hk">Gratis</td></tr></tbody></table>
+<div><p class="redup">Perkiraan biaya awal</p><output id="ht" for="n c masa">Rp2.500.000</output></div>
+</form>
+</div>
+</section>
+
+<section class="hal gelap" id="coba" data-judul="Mulai">
+<div class="dua">
+<div class="teks">
+<h2>Coba dengan barang kantor Anda sendiri.</h2>
+<p class="redup">Buat akun dengan email, lalu daftarkan barang pertama. Gratis sampai 100 barang.</p>
+<p class="aksi"><a class="tombol" href="https://app.abhitek.net/daftar">Coba gratis</a><a href="mailto:hello@abhitek.co?subject=Tanya%20ABHITEK%20untuk%20kantor">Tanya lewat email</a></p>
+<p class="kecil redup">ABHITEK, <a href="https://abhitek.co/id/">abhitek.co</a>, hello@abhitek.co</p>
+</div>
+<div class="kartu terang">
+<p class="nama">Paket Pilot</p>
+<p style="font:700 var(--judul)/1.3 Jakarta,sans-serif;letter-spacing:-.02em">Rp3.000.000</p>
+<p class="kecil redup" style="margin-bottom:12px">Sekali bayar, sudah termasuk PPN.</p>
+<ul class="titik"><li>80 chip dalam empat jenis</li><li>Pemasangan dan registrasi barang ke chip</li><li>Premium Organisasi 6 bulan, sampai 300 barang</li></ul>
+</div>
+</div>
+</section>
+
+</main>
+
+<nav class="bar" aria-label="Halaman deck">
+<i class="garis" id="garis"></i>
+<a class="merek" href="/promosi"><img src="/assets/logo.svg" width="26" height="26" alt="">ABHITEK</a>
+<button type="button" id="mundur" aria-label="Halaman sebelumnya"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" id="isi" aria-haspopup="dialog"><span id="nomor">1 / 10</span><span class="lebar redup" id="judul" style="--redup:#A9A9B1">Sampul</span></button>
+<button type="button" id="maju" aria-label="Halaman berikutnya"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+<button type="button" class="sebar" id="bagi"><span id="bagit" aria-live="polite">Bagikan</span></button>
+</nav>
+<dialog id="daftar" aria-label="Isi deck"><ol id="menu"></ol><p class="lain"><a href="/promosi/alatkeselamatan">Buka deck alat keselamatan</a></p></dialog>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},hal=[].slice.call(document.querySelectorAll('.hal')),kini=0;
+document.documentElement.classList.add('js');
+var tenang=matchMedia('(prefers-reduced-motion: reduce)');
+function ke(i){i=Math.max(0,Math.min(hal.length-1,i));hal[i].scrollIntoView({behavior:tenang.matches?'auto':'smooth',block:'start'})}
+function tandai(i){kini=i;$('nomor').textContent=(i+1)+' / '+hal.length;$('judul').textContent=hal[i].dataset.judul;
+$('garis').style.transform='scaleX('+(i+1)/hal.length+')';
+[].forEach.call($('menu').querySelectorAll('a'),function(a,k){if(k===i)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+history.replaceState(null,'',i?'#'+hal[i].id:location.pathname+location.search)}
+hal.forEach(function(h,i){var l=document.createElement('li'),a=document.createElement('a'),n=document.createElement('span');a.href='#'+h.id;n.textContent=i+1;a.append(n,h.dataset.judul);l.append(a);$('menu').append(l)});
+document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;var i=hal.findIndex(function(h){return '#'+h.id===a.getAttribute('href')});if(i<0)return;e.preventDefault();$('daftar').close();ke(i)});
+function langkah(d){var r=hal[kini].getBoundingClientRect(),t=innerHeight-60,s=d>0?r.bottom-t:r.top;
+if(d*s>40)scrollBy({top:d*Math.min(d*s,t*.8),behavior:tenang.matches?'auto':'smooth'});else ke(kini+d)}
+$('mundur').onclick=function(){langkah(-1)};$('maju').onclick=function(){langkah(1)};
+$('isi').onclick=function(){$('daftar').showModal()};
+$('daftar').onclick=function(e){if(e.target===this)this.close()};
+var tunggu;addEventListener('scroll',function(){if(tunggu)return;tunggu=requestAnimationFrame(function(){tunggu=0;var t=innerHeight*.45,i=0;hal.forEach(function(h,k){if(h.getBoundingClientRect().top<=t)i=k});if(i!==kini)tandai(i)})},{passive:true});
+addEventListener('keydown',function(e){if($('daftar').open||e.altKey||e.ctrlKey||e.metaKey||/^(INPUT|SELECT)$/.test(e.target.tagName))return;
+var d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();langkah(d)}});
+$('bagi').onclick=function(){var u=document.querySelector('[rel=canonical]').href+(kini?'#'+hal[kini].id:''),t=$('bagit');
+if(navigator.share&&matchMedia('(pointer: coarse)').matches){navigator.share({title:document.title,url:u}).catch(function(){});return}
+function kata(s){t.textContent=s;setTimeout(function(){t.textContent='Bagikan'},2500)}
+navigator.clipboard?navigator.clipboard.writeText(u).then(function(){kata('Tautan disalin')},function(){kata(u)}):kata(u)};
+
+var baris=[].slice.call($('baris').children),buka=1;
+function riwayat(){baris.forEach(function(b,i){b.classList.toggle('nanti',i>=buka);b.setAttribute('aria-hidden',i>=buka)});
+var habis=buka>=baris.length;$('aksi').textContent=habis?'Ulangi dari awal':'Ketuk chip';
+$('sisa').textContent=habis?'Riwayat laptop ini lengkap.':buka+' dari '+baris.length+' kejadian'}
+$('ketuk').onclick=function(){buka=buka>=baris.length?1:buka+1;riwayat()};riwayat();
+
+var N=[];for(var i=10;i<=100;i+=10)N.push(i);for(i=150;i<=1100;i+=50)N.push(i);$('n').max=N.length-1;
+var K=[[1000,1150,950,750],[500,1400,1150,950],[200,1700,1400,1150],[50,2000,1700,1400]];
+function rp(x){return 'Rp'+String(x).replace(/\B(?=(\d{3})+$)/g,'.')}
+function hitung(){var n=N[+$('n').value],c=n*+$('c').value,t=n-100,m=+document.querySelector('[name=m]:checked').value,k=0;
+if(t>0){var r=K.find(function(x){return t>=x[0]});k=t*r[{6:1,12:2,24:3}[m]]*m/6}
+var nt=n.toLocaleString('id-ID');$('nt').textContent=nt;$('n').setAttribute('aria-valuetext',nt+' barang');$('masa').hidden=t<=0;
+$('hc').textContent=rp(c);$('kt').textContent=t>0?'Kuota tambahan '+t.toLocaleString('id-ID')+' barang, '+m+' bulan':'Aplikasi sampai 100 barang';
+$('hk').textContent=t>0?rp(k):'Gratis';$('ht').textContent=rp(c+k)}
+$('hitung').addEventListener('input',hitung);$('hitung').onsubmit=function(){return false};hitung();
+
+var awal=hal.findIndex(function(h){return '#'+h.id===location.hash});tandai(awal<0?0:awal);
+})();
+</script>
+</body>
+</html>
