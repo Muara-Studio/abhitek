@@ -487,6 +487,23 @@
     document.addEventListener('visibilitychange', run)
   }
 
+  // ---- questions: the answer shows while a mouse rests on the card; a click, a tap or a key keeps it open ----
+  const lebarTq = matchMedia('(hover: hover) and (min-width: 861px)')
+  for (const q of $$('.tq')) {
+    const buka = (on) => { q.toggleAttribute('data-on', on); q.querySelector('button').setAttribute('aria-expanded', on) }
+    let tetap = false
+    q.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse' && lebarTq.matches) buka(true) })
+    q.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse' && lebarTq.matches && !tetap) buka(false) })
+    q.addEventListener('click', (e) => {
+      if (e.target.closest('.tq-j') && String(getSelection())) return
+      // With a mouse the card is open already: the first click keeps it, the next one lets it go.
+      tetap = e.detail && lebarTq.matches ? !tetap : !q.hasAttribute('data-on')
+      buka(tetap)
+      if (tetap && lebarTq.matches) for (const lain of $$('.tq[data-on]')) if (lain !== q) lain.dispatchEvent(new CustomEvent('tutup'))
+    })
+    q.addEventListener('tutup', () => { tetap = false; buka(false) })
+  }
+
   // ---- the five jobs: the screens of a row open under it, on hover with a mouse (no click), at a tap on a touch screen ----
   const rows = $$('.jobs > div')
   if (rows.length) {

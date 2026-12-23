@@ -569,13 +569,70 @@ section:has(+ .extra) { padding-bottom: 16px; }
 .ready .figure b { font-size: clamp(34px, 3.6vw, 46px); }
 .ready h3 { margin-top: 6px; }
 .ready p:not(.figure) { color: var(--grey); font-size: 14px; }
-.faq { display: grid; gap: 8px; max-width: 860px; }
-.faq details { border-radius: 8px; background: var(--panel); }
-.faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; padding: 14px 22px; font-weight: 600; font-size: 16px; cursor: pointer; list-style: none; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: '+'; flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--edge); font-weight: 400; font-size: 18px; line-height: 1; }
-.faq details[open] summary::after { content: '\2212'; }
-.faq details p { padding: 0 22px 20px; color: var(--grey); max-width: 68ch; }
+/* Questions (owner, 24 Dec 2026): cards with the question in front and the answer behind it. Both sides share one grid
+   cell, so a card is as tall as its longer side and nothing moves when it turns. */
+.faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.head:has(+ .faq-bento) { max-width: none; justify-items: center; text-align: center; }
+.faq-bento { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.2vw, 18px); }
+.tq, .tq-tim { position: relative; isolation: isolate; overflow: hidden; min-height: clamp(204px, 16.5vw, 248px); border-radius: 12px; background: var(--panel); }
+.tq::after, .tq-tim::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--hair); pointer-events: none; transition: box-shadow 260ms ease; }
+.tq { display: grid; cursor: pointer; }
+.faq:not(.faq-bento) > .tq { min-height: 172px; }
+.faq:not(.faq-bento) > .tq:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.tq-t, .tq-j { grid-area: 1 / 1; padding: clamp(20px, 1.9vw, 28px); transition: opacity 260ms ease, transform 380ms var(--out), visibility 0s; }
+.tq-t { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+.tq h3 { margin: 0; }
+.tq button { display: block; padding: 0; border: 0; background: none; color: inherit; font: 600 clamp(18px, 1.5vw, 21px)/1.3 var(--head); letter-spacing: -0.02em; text-align: start; cursor: pointer; }
+.tq-l { display: flex; align-items: center; gap: 12px; margin: 0; color: var(--grey); font-size: 14px; }
+.tq-l i { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--surface-2); color: var(--ink); }
+.tq-j { display: flex; flex-direction: column; gap: 10px; }
+.tq-j b { color: var(--gold); font-size: 14px; font-weight: 600; line-height: 1.4; }
+[data-theme='light'] .tq:not(.tq-foto) .tq-j b { color: var(--ink); }
+.tq-j p { margin: 0; color: var(--grey); font-size: 15px; line-height: 1.55; max-width: 62ch; }
+.tq-foto { --ink: #F2F1EE; --grey: rgb(255 255 255 / 0.78); --hair: rgb(255 255 255 / 0.09); --surface-2: rgb(255 255 255 / 0.16); background: #0B0B0C; color: var(--ink); }
+.tq-foto img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%; transition: opacity 380ms ease, transform 900ms var(--out); }
+.tq-foto::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgb(11 11 12 / 0.88), rgb(11 11 12 / 0.55) 45%, transparent 78%); }
+.tq-chip::before { background: linear-gradient(90deg, rgb(11 11 12 / 0.9), rgb(11 11 12 / 0.74) 58%, transparent); }
+[dir='rtl'] .tq-foto img { scale: -1 1; }
+[dir='rtl'] .tq-foto::before { transform: scaleX(-1); }
+.tq-lebar button { max-width: 14ch; font-size: clamp(22px, 2.3vw, 32px); line-height: 1.18; letter-spacing: -0.03em; }
+.tq-lebar .tq-j p { max-width: 50ch; }
+.tq-tim { display: grid; align-content: center; justify-items: start; gap: 8px; padding: clamp(20px, 1.9vw, 28px); background: radial-gradient(120% 150% at 100% 0%, rgb(247 197 49 / 0.17), transparent 58%), var(--panel); }
+[dir='rtl'] .tq-tim { background: radial-gradient(120% 150% at 0% 0%, rgb(247 197 49 / 0.17), transparent 58%), var(--panel); }
+.tq-tim > svg { color: var(--gold); }
+[data-theme='light'] .tq-tim > svg { color: var(--ink); }
+[data-theme='light'] .tq-tim .btn-plain { background: var(--ink); color: var(--bg); }
+.tq-tim h3 { margin: 6px 0 0; font-size: clamp(18px, 1.5vw, 21px); }
+.tq-tim p { margin: 0; color: var(--grey); font-size: 15px; }
+.tq-tim .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 12px; }
+@media (min-width: 861px) {
+  .tq-lebar, .faq-bento .tq-tim { grid-column: span 2; }
+  .faq-bento { grid-auto-rows: 1fr; }
+  .tq:not([data-on]) .tq-j { opacity: 0; visibility: hidden; transform: translateY(10px); transition-delay: 0s, 0s, 260ms; }
+  .tq[data-on] .tq-t { opacity: 0; transform: translateY(-10px); }
+  .tq[data-on]::after { box-shadow: inset 0 0 0 1px var(--edge); }
+  .tq-foto[data-on] img { opacity: 0.5; transform: scale(1.04); }
+  .tq-chip[data-on] img { opacity: 0.22; }
+}
+/* On a phone a card is a row that opens. */
+@media (max-width: 860px) {
+  .faq, .faq-bento { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .tq, .faq:not(.faq-bento) > .tq { display: block; min-height: 0; }
+  .tq-t { flex-direction: row; align-items: center; gap: 16px; min-height: 68px; padding: 12px 14px 12px 20px; padding-inline: 20px 14px; }
+  .tq button, .tq-lebar button { max-width: none; font-size: 17px; line-height: 1.3; letter-spacing: -0.015em; }
+  .tq-l span { display: none; }
+  .tq-l i { transition: transform 300ms var(--out); }
+  .tq[data-on] .tq-l i { transform: rotate(45deg); }
+  .tq-j { display: none; padding: 0 20px 20px; }
+  .tq[data-on] .tq-j { display: block; animation: job-in 320ms var(--out); }
+  .tq-j b { display: none; }
+  .tq-foto[data-on] img { opacity: 0.28; }
+  .tq-foto .tq-l i { background: rgb(11 11 12 / 0.72); }
+  .tq-foto::before { background: linear-gradient(90deg, rgb(11 11 12 / 0.92), rgb(11 11 12 / 0.78) 66%, rgb(11 11 12 / 0.2)); }
+  .tq-tim { min-height: 0; padding: 24px 20px; margin-top: 4px; }
+}
+@media (scripting: none) { .tq .tq-j { display: block; opacity: 1; visibility: visible; transform: none; grid-area: auto; } .tq-l { display: none; } }
+@media (prefers-reduced-motion: reduce) { .tq *, .tq::after { transition: none !important; animation: none !important; } .tq[data-on] :is(.tq-t, img) { transform: none; } }
 
 /* ---------- Round 8 (20 Nov): reeded brand panels, no white in dark, a softer light theme, denser pages ---------- */
 section { padding-block: clamp(48px, 5.6vw, 84px); }
@@ -1248,7 +1305,6 @@ footer .wrap { display: block; }
 .plog li:first-child { border-top: 0; padding-top: 0; }
 .plog time { color: var(--quiet); font-size: 14px; }
 .plog div { display: grid; gap: 4px; }
-.pblock .faq { max-width: none; }
 .pmore { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; padding-top: clamp(22px, 3vw, 34px); border-top: 1px solid var(--hair); }
 .pmore .kicker { flex-basis: 100%; }
 
