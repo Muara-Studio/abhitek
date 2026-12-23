@@ -47,8 +47,14 @@ button,select,input{font:inherit;color:inherit}
 .data>*{padding:10px 0;border-top:1px solid var(--garis)}
 .data dd{text-align:right;font-weight:500;padding-left:18px}
 .gambar{display:block;width:100%;height:auto;border-radius:14px}
-.hp{max-width:300px;justify-self:center;border-radius:30px;border:7px solid #18181B;overflow:hidden;background:#18181B}
-.hp img{display:block;width:100%;height:auto;border-radius:23px}
+/* HP setinggi HP asli (390 x 844). Isinya digulir di dalam bingkai, bar bawah tetap menempel. Di ujung isi, guliran lanjut ke halaman. */
+.hpk{justify-self:center;display:grid;justify-items:center;gap:12px}
+.hp{position:relative;width:min(280px,76vw);aspect-ratio:390/844;box-sizing:content-box;border-radius:38px;border:8px solid #18181B;overflow:hidden;background:#F1F1F4}
+.layar{height:100%;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#B9B9C2 transparent}
+.layar:focus-visible{outline:3px solid var(--kuning);outline-offset:-3px}
+.hp img{display:block;width:100%;height:auto}
+.hp .bawah{position:absolute;inset:auto 0 0;pointer-events:none}
+.gelap .hp{border-color:#3A3A40}
 /* Medali: gambar di cakram putih, cincin NFC hanya di luar cakram, semuanya di dalam kotak sendiri. */
 .medali{position:relative;width:min(100%,var(--m,440px));aspect-ratio:1;margin-inline:auto}
 .medali svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
@@ -62,7 +68,11 @@ button,select,input{font:inherit;color:inherit}
 .js .riwayat li.nanti>*{visibility:hidden}
 .ketuk{display:none}
 .js .ketuk{display:flex;align-items:center;gap:16px;width:100%;margin-top:18px;padding:0;border:0;background:none;text-align:left;cursor:pointer}
-.chip{flex:none;width:68px;height:68px;border-radius:50%;background:var(--kuning);display:grid;place-items:center;box-shadow:0 0 0 7px var(--muka),0 0 0 8px var(--garis);margin:8px}
+.chip{flex:none;width:68px;height:68px;border-radius:50%;background:var(--kuning);display:grid;place-items:center;margin:8px;position:relative}
+/* Garis luar berdenyut besar kecil sampai semua kejadian terbuka. Paling besar 16px dari chip, teks mulai di 24px. */
+.chip::before{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid var(--kuning)}
+@media(prefers-reduced-motion:no-preference){.ketuk:not(.habis) .chip::before{animation:denyut .8s ease-in-out infinite alternate}}
+@keyframes denyut{from{transform:scale(.95)}to{transform:scale(1.19)}}
 .ketuk:active .chip{transform:scale(.95)}
 .langkah{display:grid;gap:26px;list-style:none;padding:0;counter-reset:l}
 .langkah li{counter-increment:l;display:grid;grid-template-columns:52px 1fr;gap:0 16px}
@@ -96,7 +106,8 @@ dialog a[aria-current]{background:#F4F4F5;font-weight:600}
 dialog a span{width:1.4em;color:#5C5C63;font-variant-numeric:tabular-nums}
 .lebar{display:none}
 @media(max-width:899px){
-.sampul .medali{--m:clamp(190px,calc(100svh - 490px),300px)}
+.sampul{padding-top:72px}
+.sampul .medali{--m:clamp(180px,calc(100svh - 520px),300px)}
 .js .cerita{display:flex;flex-direction:column}
 .js .cerita .ketuk{order:1;margin:4px 0 10px}
 .js .riwayat{order:2;display:flex;flex-direction:column-reverse}
@@ -112,6 +123,7 @@ dialog a span{width:1.4em;color:#5C5C63;font-variant-numeric:tabular-nums}
 .dua.balik>.teks{order:2}
 .dua.balik{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
 .bar .merek{display:flex}
+.hp{width:min(330px,calc((100svh - var(--bar) - 150px)*.462))}
 .ringkas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:520px;margin:20px auto 0}
 .ringkas dt{color:var(--redup);font-size:var(--kecil)}
 .ringkas dd{font-weight:500}
@@ -122,6 +134,8 @@ dialog a span{width:1.4em;color:#5C5C63;font-variant-numeric:tabular-nums}
 .penuh .langkah li{grid-template-columns:1fr;gap:10px;align-content:start}
 }
 @media(min-width:900px) and (min-height:680px){html{scroll-snap-type:y mandatory}}
+/* Mouse dan trackpad: merapatnya diatur deck.js, karena snap bawaan menarik balik beberapa klik roda. */
+@media(min-width:900px) and (min-height:680px) and (hover:hover) and (pointer:fine){html{scroll-snap-type:none}}
 @media print{.bar,.ketuk{display:none!important}.hal{break-after:page;min-height:0}.js .riwayat li.nanti>*{visibility:visible}}
 .catat td:last-child{font-weight:400}
 .catat td,.catat th{padding:11px 10px 11px 0;font-size:max(.875rem,calc(var(--isi) - .15rem));text-align:left;white-space:normal}
@@ -132,6 +146,11 @@ dialog a span{width:1.4em;color:#5C5C63;font-variant-numeric:tabular-nums}
 input[type=range]{height:44px}
 .bar .merek{min-height:44px;align-items:center}
 @media(max-width:359px){.catat td,.catat th{padding-right:6px;font-size:.8125rem}.kartu:has(.catat){padding-inline:14px}}
+.sampul{position:relative}
+.ganti{position:absolute;top:12px;left:max(14px,env(safe-area-inset-left));display:inline-flex;align-items:center;gap:6px;min-height:44px;padding-right:12px;color:#D6D6DB;font-size:max(.9375rem,calc(var(--isi) - .1rem));font-weight:500;text-decoration:none}
+.ganti span{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#6B6B73}
+@media(hover:hover){.ganti:hover{color:#fff}.ganti:hover span{text-decoration-color:var(--kuning)}}
+@media(min-width:900px){.ganti{top:28px;left:max(50px,calc((100vw - 1180px)/2 - 6px))}}
 body{padding:0;color:#F4F4F5;--redup:#A9A9B1;min-height:100svh;display:flex;flex-direction:column}
 header{width:100%;max-width:1240px;margin:0 auto;padding:18px 22px 0}
 .merek{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;min-height:44px}
