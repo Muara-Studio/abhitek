@@ -32,89 +32,77 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://abhitek.co/#org","name":"ABHITEK","url":"https://abhitek.co/","logo":"https://abhitek.co/assets/logo.svg","description":"هوية رقمية لمعدات السلامة وموجودات المكتب: شريحة NFC واحدة مقفلة على كل عنصر.","email":"hello@abhitek.co","contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"hello@abhitek.co","url":"https://abhitek.co/harga#pilot"}},{"@type":"WebSite","@id":"https://abhitek.co/#site","name":"ABHITEK","url":"https://abhitek.co/","inLanguage":"ar","publisher":{"@id":"https://abhitek.co/#org"}},{"@type":"SoftwareApplication","name":"ABHITEK","applicationCategory":"BusinessApplication","operatingSystem":"Web, Android, iOS","url":"https://app.abhitek.net/","description":"لكل أداة شريحة NFC واحدة مقفلة. المسها بالهاتف لترى صاحب عهدتها وفحوصاتها وهل هي صالحة للاستخدام. مجانًا حتى 100 عنصر لكل مؤسسة.","inLanguage":["id","en","zh","ja","ko","ar"],"publisher":{"@id":"https://abhitek.co/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"IDR","description":"مجانًا حتى 100 عنصر لكل مؤسسة"}}]}</script>
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/produk/helm-cut.webp" as="image" fetchpriority="high">
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="importmap">{"imports":{"three":"/assets/three-0.187.0/three.module.min.js"}}</script>
+<link rel="preload" href="/assets/hero/film/d/01.webp" as="fetch" crossorigin media="(min-aspect-ratio: 9/10)">
+<link rel="preload" href="/assets/hero/film/m/01.webp" as="fetch" crossorigin media="(max-aspect-ratio: 9/10)">
+<script>try{if(!sessionStorage.getItem('abhitek.pemuat')){var h=document.documentElement;h.classList.add('memuat');setTimeout(function(){h.classList.remove('memuat')},8000)}}catch(e){}</script>
 <script>try{var t=localStorage.getItem('abhitek.profil.theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>(function(h){h.classList.add('menu-nanti');setTimeout(function(){if(!document.querySelector('.h3-live'))h.classList.remove('menu-nanti')},9000)})(document.documentElement)</script>
 <script src="/konten.js"></script>
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body class="home" data-hal="index">
 <aside class="umum" data-bag="situs/pengumuman" data-mati hidden><p class="wrap"><span data-k="situs/pengumuman.teks"></span> <a data-kt="situs/pengumuman.tombol" class="link" href="/ar/"><span data-k="situs/pengumuman.tombol"></span></a></p></aside>
+<div class="pemuat" aria-hidden="true"><canvas></canvas><p class="pemuat-n"><b>0</b><span>%</span></p></div>
 <header class="top" data-bag="situs/menu">
   <div class="wrap">
     <div class="bar">
       <a class="brand" href="/ar/" aria-label="ABHITEK"><img src="/assets/logo.svg" alt="" width="28" height="28">ABHITEK</a>
-      <nav class="nav" aria-label="الصفحات"><a href="/ar/katalog"><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#books"/></svg><span data-k="situs/menu.menu-1">كتالوج الأدوات</span></a><a href="/ar/aplikasi"><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#device-mobile"/></svg><span data-k="situs/menu.menu-2">التطبيق</span></a><a href="/ar/harga"><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#nfc"/></svg><span data-k="situs/menu.menu-3">الشرائح والأسعار</span></a></nav>
-      <details class="menu">
-        <summary aria-label="Menu"><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#menu-2"/></svg></summary>
-        <nav aria-label="الصفحات"><a href="/ar/katalog"><span class="mi"><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#books"/></svg></span><span><b data-k="situs/menu.menu-1">كتالوج الأدوات</b><small data-k="situs/menu.menu-1-keterangan">طرازات الأدوات، جاهزة للاختيار</small></span></a><a href="/ar/aplikasi"><span class="mi"><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#device-mobile"/></svg></span><span><b data-k="situs/menu.menu-2">التطبيق</b><small data-k="situs/menu.menu-2-keterangan">المكتب وهاتف الميدان</small></span></a><a href="/ar/harga"><span class="mi"><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#nfc"/></svg></span><span><b data-k="situs/menu.menu-3">الشرائح والأسعار</b><small data-k="situs/menu.menu-3-keterangan">الشرائح والقارئات والحصة وباقة التجربة الأولية</small></span></a></nav>
-      </details>
-      <button class="theme" type="button" aria-label="التبديل بين الوضع الفاتح والداكن"><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#sun"/></svg><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#moon"/></svg></button>
-      <details class="langmenu">
+      <nav class="nav" aria-label="الصفحات"><a href="/ar/katalog"><span data-k="situs/menu.menu-1">الكتالوج</span></a><a href="/ar/aplikasi"><span data-k="situs/menu.menu-2">التطبيق</span></a><a href="/ar/harga"><span data-k="situs/menu.menu-3">الأسعار</span></a></nav>
+      <div class="acts">
+        <details class="langmenu">
         <summary aria-label="اللغة"><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#world"/></svg><span>AR</span><svg width="14" height="14" aria-hidden="true"><use href="/assets/icons.svg#chevron-down"/></svg></summary>
         <nav><a href="/" hreflang="en" lang="en">English</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/ar/" hreflang="ar" lang="ar" aria-current="true">العربية</a></nav>
       </details>
-      <a data-kt="situs/tombol.coba" class="btn btn-gold small" href="https://app.abhitek.net/" data-demo target="_blank" rel="noopener"><span data-k="situs/tombol.coba">جرّبه مجانًا</span><span class="arr"><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></span></a>
+        <a data-kt="situs/tombol.masuk" class="btn btn-quiet small" href="https://app.abhitek.net/login" data-demo><span data-k="situs/tombol.masuk">تسجيل الدخول</span></a>
+        <a data-kt="situs/tombol.daftar" class="btn btn-gold small" href="https://app.abhitek.net/daftar" data-demo><span data-k="situs/tombol.daftar">إنشاء حساب</span></a>
+      </div>
+      <details class="menu">
+        <summary aria-label="Menu"><i></i><i></i></summary>
+        <nav aria-label="الصفحات"><a href="/ar/katalog"><span class="mi"><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#books"/></svg></span><b data-k="situs/menu.menu-1">الكتالوج</b></a><a href="/ar/aplikasi"><span class="mi"><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#device-mobile"/></svg></span><b data-k="situs/menu.menu-2">التطبيق</b></a><a href="/ar/harga"><span class="mi"><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#nfc"/></svg></span><b data-k="situs/menu.menu-3">الأسعار</b></a>
+          <div class="menu-acts"><a data-kt="situs/tombol.daftar" class="btn btn-gold " href="https://app.abhitek.net/daftar" data-demo><span data-k="situs/tombol.daftar">إنشاء حساب</span></a><a data-kt="situs/tombol.masuk" class="btn btn-quiet " href="https://app.abhitek.net/login" data-demo><span data-k="situs/tombol.masuk">تسجيل الدخول</span></a></div>
+        </nav>
+      </details>
     </div>
   </div>
 </header>
 
 <main id="atas">
 
-<section data-urut="0" class="hero" data-bag="hero" data-tetap>
-  <div class="wrap">
-    <div class="herobox tex">
-      <div class="stage flip" data-open="false">
-        <div class="product" style="--tap-x: 76.1%; --tap-y: 54.4%">
-          <img src="/assets/produk/helm-cut.webp" width="1382" height="929" alt="خوذة موقع بيضاء عليها شريحة ABHITEK صفراء" fetchpriority="high" data-kg="index/hero.gambar-1">
-          <button class="tap" type="button" aria-expanded="false" aria-controls="rekam-contoh" aria-label="المس الشريحة لفتح السجل"></button>
-          <span class="tap-hint" aria-hidden="true" data-k="index/hero.teks-1">المس هنا</span>
-        </div>
-        <div class="hphone iphone" data-kx id="rekam-contoh">
-          <div class="hscreen">
-            <p class="ip-status" aria-hidden="true"><b>9.41</b><span><svg aria-hidden="true"><use href="/assets/icons.svg#antenna-bars-5"/></svg><svg aria-hidden="true"><use href="/assets/icons.svg#wifi"/></svg><svg aria-hidden="true"><use href="/assets/icons.svg#battery-4"/></svg></span></p>
-            <div class="hs-idle">
-              <span class="disc"><svg width="26" height="26" aria-hidden="true"><use href="/assets/icons.svg#nfc"/></svg></span>
-              <b>جاهز للمسح</b>
-              <span>قرّب الهاتف من الشريحة</span>
-            </div>
-            <div class="hs-rec">
-              <p class="hs-top"><span><svg width="14" height="14" aria-hidden="true"><use href="/assets/icons.svg#chevron-left"/></svg><span>العناصر</span></span><span><svg width="14" height="14" aria-hidden="true"><use href="/assets/icons.svg#dots"/></svg></span></p>
-              <div class="hs-photo"><img src="/assets/produk/stk-std-25.webp" width="800" height="800" alt=""></div>
-              <b>خوذة الموقع MSA V-Gard</b>
-              <span class="hs-code">ORG1-APD-0127 · APD</span>
-              <p class="hs-pills"><span class="pill ok">نشط</span><span class="pill">الشريحة مركّبة</span></p>
-              <dl class="hs-tiles">
-                <div><dt>الحالة</dt><dd>جيدة</dd></div>
-                <div><dt>الموقع</dt><dd>رف معدات الوقاية</dd></div>
-                <div><dt>صاحب العهدة</dt><dd>Andi P.</dd></div>
-              </dl>
-              <p class="hs-next"><span>الفحص القادم</span><b>2 ديسمبر 2026</b></p>
-              <p class="hs-actions"><span><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#arrows-exchange"/></svg><span>التسليم</span></span><span><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#clipboard-check"/></svg><span>الفحص</span></span><span><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#alert-triangle"/></svg><span>الإبلاغ</span></span></p>
-            </div>
+<section data-urut="0" class="hero hero3d" data-bag="hero" data-tetap data-hero3d>
+  <div class="h3-track">
+    <div class="h3-stage">
+      <div class="h3-bg">
+        <canvas class="h3-film" aria-hidden="true"></canvas>
+        <div class="h3-ground" aria-hidden="true"></div>
+      </div>
+      <canvas class="h3-canvas" aria-hidden="true"></canvas>
+      <div class="wrap h3-copy">
+        <div class="h3-say" data-on>
+          <h1 data-k="index/hero.judul-1">طريقة جديدة لإدارة الأدوات والموجودات.</h1>
+          <p class="lead" data-k="index/hero.paragraf-1">يقفل ABHITEK شريحة NFC واحدة على كل أداة. المس الشريحة بهاتفك فيفتح سجل الأداة.</p>
+          <div class="cta">
+            <a data-kt="situs/tombol.coba" class="btn btn-gold " href="https://app.abhitek.net/" data-demo target="_blank" rel="noopener"><span data-k="situs/tombol.coba">جرّبه مجانًا</span><span class="arr"><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></span></a>
+            <a data-kt="situs/tombol.pilot" class="btn btn-plain" href="/ar/harga#pilot"><span data-k="situs/tombol.pilot">طلب باقة التجربة الأولية</span></a>
           </div>
+          <p class="note apknote" data-android hidden><a data-kt="index/hero.tombol-1" class="link" href="https://app.abhitek.net/unduh/android/abhitek.apk"><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#device-mobile"/></svg><span data-k="index/hero.tombol-1">تستخدم Android؟ نزّل التطبيق</span></a></p>
         </div>
+        <p class="h3-say" data-k="index/hero.bingkai-2">كل أداة، يمكن تتبعها الآن.</p>
+        <p class="h3-say" data-k="index/hero.bingkai-3">أدواتك. متصلة ومسجلة.</p>
+        <p class="h3-say" data-k="index/hero.bingkai-4">كل تسليم، مسجل بالكامل.</p>
+        <p class="h3-say" data-k="index/hero.bingkai-5">من أول استخدام إلى التقرير النهائي. كل ذلك في سجل واحد.</p>
+        <p class="h3-say" data-k="index/hero.bingkai-6">شريحة واحدة على الأداة. وكل بياناتها في ABHITEK.</p>
+        <div class="h3-meter" aria-hidden="true"><span class="h3-n"><b>01</b> / 06</span><span class="h3-bar"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
       </div>
-      <div class="copy">
-        <h1 data-k="index/hero.judul-1">كل أداة في موجوداتك مسجّلة ومفحوصة ويمكن تتبّعها.</h1>
-        <p class="lead" data-k="index/hero.paragraf-1">اعرف أي أداة صالحة للاستخدام، ومَن صاحب عهدتها، ومتى يحين موعد فحصها. يقفل ABHITEK شريحة NFC واحدة على كل أداة: المسها بهاتفك فيُفتح سجلها.</p>
-        <div class="cta">
-          <a data-kt="situs/tombol.coba" class="btn btn-gold " href="https://app.abhitek.net/" data-demo target="_blank" rel="noopener"><span data-k="situs/tombol.coba">جرّبه مجانًا</span><span class="arr"><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></span></a>
-          <a data-kt="situs/tombol.pilot" class="btn btn-plain" href="/ar/harga#pilot"><span data-k="situs/tombol.pilot">طلب باقة التجربة الأولية</span></a>
-        </div>
-        <p class="note devnote" data-k="index/hero.paragraf-2">على الهاتف يفتح التطبيق واجهة الميدان. أما لوحة معلومات المكتب فيُفضَّل فتحها على حاسوب مكتبي أو محمول.</p>
-        <p class="note apknote" data-android hidden><a data-kt="index/hero.tombol-1" class="link" href="https://app.abhitek.net/unduh/android/abhitek.apk"><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#device-mobile"/></svg><span data-k="index/hero.tombol-1">تستخدم Android؟ نزّل التطبيق</span></a></p>
-      </div>
-      <form class="hsearch" action="/ar/katalog" method="get" role="search">
-        <label><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#search"/></svg><span class="sr">البحث في الكتالوج</span><input name="q" type="search" autocomplete="off" placeholder="ابحث في 3,511 من الطرازات: AVAO، RIG، Zenith، كارابينر..."></label>
-        <p class="chiprow"><span data-k="index/hero.sering-dicari">الأكثر بحثًا</span><a href="/ar/katalog?jenis=harness" data-k="index/hero.cari-harness">حزام أمان</a><a href="/ar/katalog?jenis=konektor" data-k="index/hero.cari-konektor">كارابينر</a><a href="/ar/katalog?jenis=descender" data-k="index/hero.cari-descender">أداة نزول</a><a href="/ar/katalog?jenis=tali" data-k="index/hero.cari-tali">حبل</a><a href="/ar/katalog?jenis=helm" data-k="index/hero.cari-helm">خوذة</a></p>
-      </form>
+      <a class="h3-skip" href="#lanjut" data-k="index/hero.tombol-2">تخطي المقدمة</a>
     </div>
-    <p class="stage-note" data-k="index/hero.paragraf-3">السجل الظاهر على الهاتف نموذج، وليس بيانات عميل. صورة المنتج توضيحية.</p>
   </div>
 </section>
 
-<section data-urut="1" class="aud" data-bag="kebutuhan">
+<section data-urut="1" class="aud" id="lanjut" data-bag="kebutuhan">
   <div class="wrap">
+    <div class="head stack reveal"><h2 data-k="index/kebutuhan.judul-1">لمعدات السلامة ومعدات المكتب.</h2></div>
     <div class="audtabs reveal" role="tablist" aria-label="اختر ما تحتاج إليه">
       <button class="audtab" type="button" role="tab" aria-selected="true" aria-controls="aud-k" id="tab-k">
         <span class="audicon"><svg width="26" height="26" aria-hidden="true"><use href="/assets/icons.svg#shield-check"/></svg></span>
@@ -126,27 +114,33 @@
       </button>
     </div>
     <div class="audpanel reveal" id="aud-k" role="tabpanel" aria-labelledby="tab-k">
-      <ul class="audlist">
+      <div class="audbox">
+      <figure class="audpic audkit"><img src="/assets/produk/helm-cut.webp" width="1382" height="929" loading="lazy" decoding="async" alt="خوذة موقع بيضاء عليها شريحة ABHITEK صفراء" data-kg="index/kebutuhan.gambar-1"><img src="/assets/katalog/984f4a4a86.webp" width="360" height="360" loading="lazy" decoding="async" alt="Kong Beta" data-kg="index/kebutuhan.gambar-2"><img src="/assets/katalog/6cf5e9c82a.webp" width="360" height="360" loading="lazy" decoding="async" alt="Kong HMS Napik Twist Lock" data-kg="index/kebutuhan.gambar-3"><img src="/assets/katalog/2f0cdd987b.webp" width="360" height="360" loading="lazy" decoding="async" alt="Beal PRO WATER 11MM UNICORE" data-kg="index/kebutuhan.gambar-4"></figure>
+      <div class="audtext"><ul class="audlist">
         <li><span class="audic"><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#calendar-check"/></svg></span><b data-k="index/kebutuhan.teks-1">فحوصات في موعدها</b><span data-k="index/kebutuhan.teks-2">يحين موعد الفحوصات حسب التاريخ، وقائمة التحقق تتبع الطراز.</span></li>
         <li><span class="audic"><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#hand-stop"/></svg></span><b data-k="index/kebutuhan.teks-3">حجز الأدوات التالفة</b><span data-k="index/kebutuhan.teks-4">لا يمكن تسليم أداة تالفة حتى يتم إصلاحها.</span></li>
         <li><span class="audic"><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#arrows-exchange"/></svg></span><b data-k="index/kebutuhan.teks-5">تسليم من طرفين</b><span data-k="index/kebutuhan.teks-6">كل تسليم يؤكده الشخص الذي يستلم الأداة.</span></li>
       </ul>
-      <p class="more reveal"><a data-kt="index/kebutuhan.tombol-5" class="link" href="/ar/inspeksi-apd"><span data-k="index/kebutuhan.tombol-5">كيف تعمل فحوصات معدات السلامة</span><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a></p>
+      <p class="more reveal"><a data-kt="index/kebutuhan.tombol-5" class="link" href="/ar/inspeksi-apd"><span data-k="index/kebutuhan.tombol-5">كيف تعمل فحوصات معدات السلامة</span><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a></p></div>
+      </div>
       <p class="kicker audkick" data-k="index/kebutuhan.paragraf-1">العلامات التجارية للسلامة وتسلق الجبال في الكتالوج. اختر شعارًا لترى عدد الطرازات المسجّلة.</p>
-      <div class="rail" data-rail id="rail-k">
-        <ul class="railtrack"><li tabindex="0"><span class="logo text">Skylotec</span><span class="cell"><b>845</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/kong.png" alt="Kong" loading="lazy" width="400" height="429"></span><span class="cell"><b>306</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/edelrid.svg" alt="Edelrid" loading="lazy" width="141.14" height="37.5"></span><span class="cell"><b>272</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo on-dark"><img src="/assets/brands/beal.svg" alt="Beal" loading="lazy" width="135" height="129"></span><span class="cell"><b>238</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/climbing-technology.png" alt="Climbing Technology" loading="lazy" width="509" height="410"></span><span class="cell"><b>197</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/petzl.png" alt="Petzl" loading="lazy" width="329" height="163"></span><span class="cell"><b>169</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/cmc.svg" alt="CMC" loading="lazy" width="326.38" height="68.9"></span><span class="cell"><b>168</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo text">Rothoblaas</span><span class="cell"><b>165</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/dmm.svg" alt="DMM" loading="lazy" width="100" height="45.69"></span><span class="cell"><b>138</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo on-dark"><img src="/assets/brands/black-diamond.svg" alt="Black Diamond" loading="lazy" width="287" height="48"></span><span class="cell"><b>138</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo on-dark"><img src="/assets/brands/rock-exotica.png" alt="Rock Exotica" loading="lazy" width="235" height="94"></span><span class="cell"><b>76</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/teufelberger.svg" alt="Teufelberger" loading="lazy" width="142" height="30"></span><span class="cell"><b>69</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo text">Harken</span><span class="cell"><b>10</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/kask.svg" alt="Kask" loading="lazy" width="95" height="26"></span><span class="cell"><b>2</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/skedco.png" alt="Skedco" loading="lazy" width="97" height="77"></span><span class="cell"><b>2</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/servvo.png" alt="Servvo" loading="lazy" width="200" height="52"></span><span class="cell"><b>1</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/peguet.png" alt="Peguet" loading="lazy" width="84" height="41"></span><span class="cell"><b>1</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li></ul>
+      <div class="rail" id="rail-k">
+        <ul class="railtrack"><li tabindex="0"><span class="logo text">Skylotec</span><span class="cell"><b>630</b><span data-k="index/kebutuhan.teks-7">طراز مسجّل</span><small data-k="index/kebutuhan.teks-8">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/kong.png" alt="Kong" loading="lazy" width="400" height="429"></span><span class="cell"><b>305</b><span data-k="index/kebutuhan.teks-9">طراز مسجّل</span><small data-k="index/kebutuhan.teks-10">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/edelrid.svg" alt="Edelrid" loading="lazy" width="141.14" height="37.5"></span><span class="cell"><b>272</b><span data-k="index/kebutuhan.teks-11">طراز مسجّل</span><small data-k="index/kebutuhan.teks-12">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo on-dark"><img src="/assets/brands/beal.svg" alt="Beal" loading="lazy" width="135" height="129"></span><span class="cell"><b>238</b><span data-k="index/kebutuhan.teks-13">طراز مسجّل</span><small data-k="index/kebutuhan.teks-14">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/cmc.svg" alt="CMC" loading="lazy" width="326.38" height="68.9"></span><span class="cell"><b>203</b><span data-k="index/kebutuhan.teks-15">طراز مسجّل</span><small data-k="index/kebutuhan.teks-16">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/climbing-technology.png" alt="Climbing Technology" loading="lazy" width="509" height="410"></span><span class="cell"><b>192</b><span data-k="index/kebutuhan.teks-17">طراز مسجّل</span><small data-k="index/kebutuhan.teks-18">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/petzl.png" alt="Petzl" loading="lazy" width="329" height="163"></span><span class="cell"><b>169</b><span data-k="index/kebutuhan.teks-19">طراز مسجّل</span><small data-k="index/kebutuhan.teks-20">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo text">Rothoblaas</span><span class="cell"><b>164</b><span data-k="index/kebutuhan.teks-21">طراز مسجّل</span><small data-k="index/kebutuhan.teks-22">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo on-dark"><img src="/assets/brands/black-diamond.svg" alt="Black Diamond" loading="lazy" width="287" height="48"></span><span class="cell"><b>133</b><span data-k="index/kebutuhan.teks-23">طراز مسجّل</span><small data-k="index/kebutuhan.teks-24">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/dmm.svg" alt="DMM" loading="lazy" width="100" height="45.69"></span><span class="cell"><b>130</b><span data-k="index/kebutuhan.teks-25">طراز مسجّل</span><small data-k="index/kebutuhan.teks-26">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo on-dark"><img src="/assets/brands/rock-exotica.png" alt="Rock Exotica" loading="lazy" width="235" height="94"></span><span class="cell"><b>76</b><span data-k="index/kebutuhan.teks-27">طراز مسجّل</span><small data-k="index/kebutuhan.teks-28">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/teufelberger.svg" alt="Teufelberger" loading="lazy" width="142" height="30"></span><span class="cell"><b>69</b><span data-k="index/kebutuhan.teks-29">طراز مسجّل</span><small data-k="index/kebutuhan.teks-30">والعدد في ازدياد</small></span></li></ul>
       </div>
     </div>
     <div class="audpanel reveal" id="aud-o" role="tabpanel" aria-labelledby="tab-o" hidden>
-      <ul class="audlist">
-        <li><span class="audic"><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#devices"/></svg></span><b data-k="index/kebutuhan.teks-7">اعرف ما في عهدة كل شخص</b><span data-k="index/kebutuhan.teks-8">مَن صاحب عهدة كل حاسوب محمول وهاتف، وفي أي غرفة يوجد كل مكتب وكرسي.</span></li>
-        <li><span class="audic"><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#replace-user"/></svg></span><b data-k="index/kebutuhan.teks-9">الملتحقون والمنتقلون والمغادرون</b><span data-k="index/kebutuhan.teks-10">يُسجَّل التسليم عند التحاق الموظف أو انتقاله أو مغادرته.</span></li>
-        <li><span class="audic"><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#message-report"/></svg></span><b data-k="index/kebutuhan.teks-11">الإبلاغ عن التلف من الهاتف</b><span data-k="index/kebutuhan.teks-12">يُبلَّغ عن العنصر المعطّل من الهاتف، ويدخل قائمة انتظار الإصلاح.</span></li>
+      <div class="audbox">
+      <figure class="audpic audkit"><img src="/assets/katalog/3a55fe81f1.webp" width="360" height="360" loading="lazy" decoding="async" alt="Apple MacBook Air 13-inch and MacBook Air 15-inch" data-kg="index/kebutuhan.gambar-5"><img src="/assets/katalog/4e7dd4afe3.webp" width="360" height="360" loading="lazy" decoding="async" alt="Apple iPhone 17" data-kg="index/kebutuhan.gambar-6"><img src="/assets/katalog/6f909cedbf.webp" width="360" height="360" loading="lazy" decoding="async" alt="Brother DCP-L3560CDW Printer Laser" data-kg="index/kebutuhan.gambar-7"><img src="/assets/katalog/9547a5219e.webp" width="360" height="360" loading="lazy" decoding="async" alt="Chitose Achiva YW AL" data-kg="index/kebutuhan.gambar-8"></figure>
+      <div class="audtext"><ul class="audlist">
+        <li><span class="audic"><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#devices"/></svg></span><b data-k="index/kebutuhan.teks-31">اعرف ما في عهدة كل شخص</b><span data-k="index/kebutuhan.teks-32">مَن صاحب عهدة كل حاسوب محمول وهاتف، وفي أي غرفة يوجد كل مكتب وكرسي.</span></li>
+        <li><span class="audic"><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#replace-user"/></svg></span><b data-k="index/kebutuhan.teks-33">الملتحقون والمنتقلون والمغادرون</b><span data-k="index/kebutuhan.teks-34">يُسجَّل التسليم عند التحاق الموظف أو انتقاله أو مغادرته.</span></li>
+        <li><span class="audic"><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#message-report"/></svg></span><b data-k="index/kebutuhan.teks-35">الإبلاغ عن التلف من الهاتف</b><span data-k="index/kebutuhan.teks-36">يُبلَّغ عن العنصر المعطّل من الهاتف، ويدخل قائمة انتظار الإصلاح.</span></li>
       </ul>
-      <p class="more reveal"><a data-kt="index/kebutuhan.tombol-6" class="link" href="/ar/inventaris-kantor"><span data-k="index/kebutuhan.tombol-6">كيف يعمل جرد المكتب</span><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a></p>
+      <p class="more reveal"><a data-kt="index/kebutuhan.tombol-6" class="link" href="/ar/inventaris-kantor"><span data-k="index/kebutuhan.tombol-6">كيف يعمل جرد المكتب</span><svg width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a></p></div>
+      </div>
       <p class="kicker audkick" data-k="index/kebutuhan.paragraf-2">العلامات التجارية لمعدات المكتب في الكتالوج. اختر شعارًا لترى عدد الطرازات المسجّلة.</p>
-      <div class="rail" data-rail id="rail-o">
-        <ul class="railtrack"><li tabindex="0"><span class="logo"><img src="/assets/brands/lenovo.svg" alt="Lenovo" loading="lazy" width="1000" height="333.34"></span><span class="cell"><b>31</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/dell.svg" alt="Dell" loading="lazy" width="72" height="72"></span><span class="cell"><b>20</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/hp.svg" alt="HP" loading="lazy" width="1014" height="1012"></span><span class="cell"><b>36</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/apple.svg" alt="Apple" loading="lazy" width="814" height="1000"></span><span class="cell"><b>36</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/samsung.svg" alt="Samsung" loading="lazy" width="84" height="12.87"></span><span class="cell"><b>28</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/asus.svg" alt="ASUS" loading="lazy" width="501" height="107"></span><span class="cell"><span>قيد الإضافة إلى الكتالوج</span></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/acer.svg" alt="Acer" loading="lazy" width="4151.1" height="1000"></span><span class="cell"><b>28</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/epson.svg" alt="Epson" loading="lazy" width="300" height="73.75"></span><span class="cell"><b>25</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/canon.svg" alt="Canon" loading="lazy" width="1000.04" height="209.15"></span><span class="cell"><b>15</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/brother.svg" alt="Brother" loading="lazy" width="254.4" height="61.44"></span><span class="cell"><b>24</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/logitech.svg" alt="Logitech" loading="lazy" width="1000" height="304.26"></span><span class="cell"><b>30</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/ikea.svg" alt="IKEA" loading="lazy" width="100" height="40"></span><span class="cell"><b>18</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/informa.svg" alt="Informa" loading="lazy" width="160" height="54"></span><span class="cell"><span>قيد الإضافة إلى الكتالوج</span></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/chitose.png" alt="Chitose" loading="lazy" width="600" height="184"></span><span class="cell"><b>22</b><span>طراز مسجّل</span><small>والعدد في ازدياد</small></span></li></ul>
+      <div class="rail" id="rail-o">
+        <ul class="railtrack"><li tabindex="0"><span class="logo"><img src="/assets/brands/lenovo.svg" alt="Lenovo" loading="lazy" width="1000" height="333.34"></span><span class="cell"><b>31</b><span data-k="index/kebutuhan.teks-37">طراز مسجّل</span><small data-k="index/kebutuhan.teks-38">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/logitech.svg" alt="Logitech" loading="lazy" width="1000" height="304.26"></span><span class="cell"><b>30</b><span data-k="index/kebutuhan.teks-39">طراز مسجّل</span><small data-k="index/kebutuhan.teks-40">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/samsung.svg" alt="Samsung" loading="lazy" width="84" height="12.87"></span><span class="cell"><b>28</b><span data-k="index/kebutuhan.teks-41">طراز مسجّل</span><small data-k="index/kebutuhan.teks-42">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/acer.svg" alt="Acer" loading="lazy" width="4151.1" height="1000"></span><span class="cell"><b>28</b><span data-k="index/kebutuhan.teks-43">طراز مسجّل</span><small data-k="index/kebutuhan.teks-44">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/epson.svg" alt="Epson" loading="lazy" width="300" height="73.75"></span><span class="cell"><b>25</b><span data-k="index/kebutuhan.teks-45">طراز مسجّل</span><small data-k="index/kebutuhan.teks-46">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/brother.svg" alt="Brother" loading="lazy" width="254.4" height="61.44"></span><span class="cell"><b>24</b><span data-k="index/kebutuhan.teks-47">طراز مسجّل</span><small data-k="index/kebutuhan.teks-48">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/chitose.png" alt="Chitose" loading="lazy" width="600" height="184"></span><span class="cell"><b>22</b><span data-k="index/kebutuhan.teks-49">طراز مسجّل</span><small data-k="index/kebutuhan.teks-50">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/dell.svg" alt="Dell" loading="lazy" width="72" height="72"></span><span class="cell"><b>20</b><span data-k="index/kebutuhan.teks-51">طراز مسجّل</span><small data-k="index/kebutuhan.teks-52">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/ikea.svg" alt="IKEA" loading="lazy" width="100" height="40"></span><span class="cell"><b>18</b><span data-k="index/kebutuhan.teks-53">طراز مسجّل</span><small data-k="index/kebutuhan.teks-54">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/hp.svg" alt="HP" loading="lazy" width="1014" height="1012"></span><span class="cell"><b>17</b><span data-k="index/kebutuhan.teks-55">طراز مسجّل</span><small data-k="index/kebutuhan.teks-56">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/apple.svg" alt="Apple" loading="lazy" width="814" height="1000"></span><span class="cell"><b>17</b><span data-k="index/kebutuhan.teks-57">طراز مسجّل</span><small data-k="index/kebutuhan.teks-58">والعدد في ازدياد</small></span></li><li tabindex="0"><span class="logo"><img src="/assets/brands/canon.svg" alt="Canon" loading="lazy" width="1000.04" height="209.15"></span><span class="cell"><b>15</b><span data-k="index/kebutuhan.teks-59">طراز مسجّل</span><small data-k="index/kebutuhan.teks-60">والعدد في ازدياد</small></span></li></ul>
       </div>
     </div>
     <p class="note reveal" data-k="index/kebutuhan.paragraf-3">أسماء العلامات التجارية وشعاراتها ملك لأصحابها. وهي تبيّن المصنّعين الذين توجد طرازاتهم في الكتالوج؛ ولا يرتبط ABHITEK بهذه العلامات التجارية.</p>
@@ -155,8 +149,12 @@
 
 <section data-urut="2" class="types" data-bag="jenis">
   <div class="wrap">
-    <div class="linkrow reveal">
+    <div class="head reveal">
       <h2 data-k="index/jenis.judul-1">3,511 موديل، مصنّفة حسب نوع المعدّة.</h2>
+      <form class="hsearch" action="/ar/katalog" method="get" role="search">
+        <label><svg width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#search"/></svg><span class="sr">البحث في الكتالوج</span><input name="q" type="search" autocomplete="off" placeholder="ابحث في 3,511 من الطرازات: AVAO، RIG، Zenith، كارابينر..."></label>
+        <p class="chiprow"><span data-k="index/jenis.sering-dicari">الأكثر بحثًا</span><a href="/ar/katalog?jenis=harness" data-k="index/jenis.cari-harness">حزام أمان</a><a href="/ar/katalog?jenis=konektor" data-k="index/jenis.cari-konektor">كارابينر</a><a href="/ar/katalog?jenis=descender" data-k="index/jenis.cari-descender">أداة نزول</a><a href="/ar/katalog?jenis=tali" data-k="index/jenis.cari-tali">حبل</a><a href="/ar/katalog?jenis=helm" data-k="index/jenis.cari-helm">خوذة</a></p>
+      </form>
     </div>
     <div class="typegrid reveal">
       <a data-kt="index/jenis.jenis-konektor" class="typetile" href="/ar/katalog?jenis=konektor"><span class="mpic"><img src="/assets/katalog/5c4c3d0f20.webp" width="360" height="360" loading="lazy" decoding="async" alt="Kong Oval Steel Classic Screw Sleeve" data-kg="index/jenis.foto-konektor"></span><span class="tt"><span><b data-k="index/jenis.jenis-konektor">الكارابينر والموصلات</b><span class="c" data-kx>668 <span>طراز</span></span></span><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></span></a>
@@ -177,10 +175,10 @@
       <p class="lead" data-k="index/langkah.paragraf-1">تُنفَّذ كل خطوة مرة واحدة وتبقى في سجل الأداة.</p>
     </div>
     <ol class="stepgrid reveal">
-      <li><i>1</i><h3 data-k="index/langkah.judul-2">التسجيل</h3><p data-k="index/langkah.paragraf-2">اختر الطراز من الكتالوج، فتُملأ مواصفاته.</p></li>
-      <li><i>2</i><h3 data-k="index/langkah.judul-3">قفل الشريحة</h3><p data-k="index/langkah.paragraf-3">شريحة واحدة لأداة واحدة. لمسة واحدة تفتح سجلها.</p></li>
-      <li><i>3</i><h3 data-k="index/langkah.judul-4">التسليم والفحص</h3><p data-k="index/langkah.paragraf-4">يؤكد المستلم. ويملأ المفتش قائمة التحقق على الهاتف.</p></li>
-      <li><i>4</i><h3 data-k="index/langkah.judul-5">عرض التقرير</h3><p data-k="index/langkah.paragraf-5">تظهر الأدوات المتأخرة والتالفة فورًا. تصدير إلى Excel.</p></li>
+      <li><figure><img src="/assets/app/tugas/hp-bor-en.webp" width="603" height="1223" loading="lazy" decoding="async" alt="" data-kg="index/langkah.gambar-1"></figure><i>1</i><h3 data-k="index/langkah.judul-2">التسجيل</h3><p data-k="index/langkah.paragraf-2">اختر الطراز من الكتالوج، فتُملأ مواصفاته.</p></li>
+      <li><figure><img src="/assets/produk/tag-krb-pakai.webp" width="800" height="800" loading="lazy" decoding="async" alt="" data-kg="index/langkah.gambar-2"></figure><i>2</i><h3 data-k="index/langkah.judul-3">قفل الشريحة</h3><p data-k="index/langkah.paragraf-3">شريحة واحدة لأداة واحدة. لمسة واحدة تفتح سجلها.</p></li>
+      <li><figure><img src="/assets/produk/stk-lgm-pakai.webp" width="800" height="800" loading="lazy" decoding="async" alt="" data-kg="index/langkah.gambar-3"></figure><i>3</i><h3 data-k="index/langkah.judul-4">التسليم والفحص</h3><p data-k="index/langkah.paragraf-4">يؤكد المستلم. ويملأ المفتش قائمة التحقق على الهاتف.</p></li>
+      <li><figure><img src="/assets/app/tugas/hp-beranda-en.webp" width="603" height="1223" loading="lazy" decoding="async" alt="" data-kg="index/langkah.gambar-4"></figure><i>4</i><h3 data-k="index/langkah.judul-5">عرض التقرير</h3><p data-k="index/langkah.paragraf-5">تظهر الأدوات المتأخرة والتالفة فورًا. تصدير إلى Excel.</p></li>
     </ol>
   </div>
 </section>
@@ -258,21 +256,37 @@
 <section data-urut="5" class="extra" data-bag="tugas">
   <div class="wrap">
     <dl class="jobs reveal">
-      <div><dt data-k="index/tugas.butir-1">الموجودات</dt><dd data-k="index/tugas.butir-2">كل أداة برمزها وموقعها وحالتها.</dd></div>
-      <div><dt data-k="index/tugas.butir-3">الهوية</dt><dd data-k="index/tugas.butir-4">شريحة مقفلة لكل أداة. بلا إعادة كتابة الأرقام التسلسلية.</dd></div>
-      <div><dt data-k="index/tugas.butir-5">التسليم</dt><dd data-k="index/tugas.butir-6">مَن صاحب عهدة كل أداة، بتأكيد المستلم.</dd></div>
-      <div><dt data-k="index/tugas.butir-7">الفحص</dt><dd data-k="index/tugas.butir-8">جداول، وقوائم تحقق لكل طراز، ونتائج في السجل.</dd></div>
-      <div><dt data-k="index/tugas.butir-9">التقارير</dt><dd data-k="index/tugas.butir-10">ما المستحق، وما التالف، وكم التكلفة. تصدير إلى Excel.</dd></div>
+      <div data-on><dt><button type="button" aria-expanded="true" aria-controls="tugas-1"><span data-k="index/tugas.butir-1">الموجودات</span><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#plus"/></svg></button></dt><dd data-k="index/tugas.butir-2">كل أداة برمزها وموقعها وحالتها.</dd>
+        <dd class="job-pic" id="tugas-1" data-kx><span class="mock"><span class="dv dv-laptop"><img src="/assets/app/tugas/meja-inventaris-en.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="قائمة الأغراض على حاسوب محمول وهاتف: مولّد وحبل ومثقاب وجلّاخة وحاسوب محمول."></span><span class="dv dv-hp"><img src="/assets/app/tugas/hp-inventaris-en.webp" width="603" height="1223" loading="lazy" decoding="async" alt=""></span></span></dd></div>
+      <div><dt><button type="button" aria-expanded="false" aria-controls="tugas-2"><span data-k="index/tugas.butir-3">الهوية</span><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#plus"/></svg></button></dt><dd data-k="index/tugas.butir-4">شريحة مقفلة لكل أداة. بلا إعادة كتابة الأرقام التسلسلية.</dd>
+        <dd class="job-pic" id="tugas-2" data-kx><span class="mock"><span class="dv dv-jendela"><img src="/assets/app/tugas/meja-kartu-en.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="بطاقة خوذة رُكّبت شريحتها، في المتصفح وعلى الهاتف."></span><span class="dv dv-hp"><img src="/assets/app/tugas/hp-identitas-en.webp" width="603" height="1223" loading="lazy" decoding="async" alt=""></span></span></dd></div>
+      <div><dt><button type="button" aria-expanded="false" aria-controls="tugas-3"><span data-k="index/tugas.butir-5">التسليم</span><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#plus"/></svg></button></dt><dd data-k="index/tugas.butir-6">مَن صاحب عهدة كل أداة، بتأكيد المستلم.</dd>
+        <dd class="job-pic" id="tugas-3" data-kx><span class="mock"><span class="dv dv-tablet"><img src="/assets/app/tugas/meja-serah-en.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="قائمة العهد على جهاز لوحي، وتأكيد استلام مثقاب على الهاتف."></span><span class="dv dv-hp"><img src="/assets/app/tugas/hp-terima-en.webp" width="603" height="1223" loading="lazy" decoding="async" alt=""></span></span></dd></div>
+      <div><dt><button type="button" aria-expanded="false" aria-controls="tugas-4"><span data-k="index/tugas.butir-7">الفحص</span><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#plus"/></svg></button></dt><dd data-k="index/tugas.butir-8">جداول، وقوائم تحقق لكل طراز، ونتائج في السجل.</dd>
+        <dd class="job-pic" id="tugas-4" data-kx><span class="mock"><span class="dv dv-hp"><img src="/assets/app/tugas/hp-beranda-en.webp" width="603" height="1223" loading="lazy" decoding="async" alt="مهام اليوم وقائمة فحص حفّارة على هاتفين."></span><span class="dv dv-hp"><img src="/assets/app/tugas/hp-inspeksi-en.webp" width="603" height="1223" loading="lazy" decoding="async" alt=""></span></span></dd></div>
+      <div><dt><button type="button" aria-expanded="false" aria-controls="tugas-5"><span data-k="index/tugas.butir-9">التقارير</span><svg width="22" height="22" aria-hidden="true"><use href="/assets/icons.svg#plus"/></svg></button></dt><dd data-k="index/tugas.butir-10">ما المستحق، وما التالف، وكم التكلفة. تصدير إلى Excel.</dd>
+        <dd class="job-pic" id="tugas-5" data-kx><span class="mock"><span class="dv dv-monitor"><img src="/assets/app/tugas/meja-laporan-en.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="تقرير تشغيل الأغراض على شاشة: نتائج الفحص والأضرار وتكلفة الصيانة."></span></span></dd></div>
     </dl>
   </div>
 </section>
 
-<section data-urut="6" class="cta-band" data-bag="penutup">
+<section data-urut="6" class="ig" data-bag="instagram">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2 data-k="index/instagram.judul-1">ABHITEK على إنستغرام.</h2>
+      <div class="igme"><p class="lead" data-k="index/instagram.paragraf-1">ستظهر هنا المنشورات الجديدة من ‎@abhitek.id.</p>
+        <a data-kt="index/instagram.tombol-1" class="btn btn-plain" href="https://www.instagram.com/abhitek.id/" target="_blank" rel="noopener"><span data-k="index/instagram.tombol-1">فتح إنستغرام</span><span class="arr"><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#brand-instagram"/></svg></span></a></div>
+    </div>
+    <ul class="iggrid reveal"><li class="igkosong" aria-hidden="true"></li><li class="igkosong" aria-hidden="true"></li><li class="igkosong" aria-hidden="true"></li><li class="igkosong" aria-hidden="true"></li></ul>
+  </div>
+</section>
+
+<section data-urut="7" class="cta-band" data-bag="penutup">
   <div class="wrap">
     <div class="bandbox tex reveal">
       <div>
         <h2 data-k="situs/penutup.judul">ابدأ مجانًا من متصفحك.</h2>
-        <p class="lead" data-k="situs/penutup.paragraf">سجّل ببريدك الإلكتروني واستخدم التطبيق مجانًا حتى 100 عنصر نشط. إذا ناسبك، فابدأ بباقة التجربة الأولية: شرائح وقارئ لأول 50 أداة لديك، بسعر Rp2,500,000.</p>
+        <p class="lead" data-k="situs/penutup.paragraf">سجّل ببريدك الإلكتروني واستخدم التطبيق مجانًا حتى 100 عنصر نشط. إذا ناسبك، فابدأ بباقة التجربة الأولية: 80 شريحة مع التركيب، بسعر Rp3,000,000.</p>
       </div>
       <div class="cta">
         <a data-kt="situs/tombol.coba" class="btn btn-gold " href="https://app.abhitek.net/" data-demo target="_blank" rel="noopener"><span data-k="situs/tombol.coba">جرّبه مجانًا</span><span class="arr"><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></span></a>
@@ -301,12 +315,14 @@
         <a href="/ar/nfc-vs-qr-barcode" data-k="situs/kaki.ke-nfc-vs-qr-barcode">NFC أم QR أم الباركود</a><a href="/ar/faq" data-k="situs/kaki.ke-faq">الأسئلة الشائعة</a><a href="/ar/istilah" data-k="situs/kaki.ke-istilah">مسرد المصطلحات</a><a href="/ar/pembaruan" data-k="situs/kaki.ke-pembaruan">التحديثات</a>
       </nav>
       <nav aria-label="التواصل"><p class="foot-h" data-k="situs/kaki.paragraf-5">التواصل</p>
-        <a data-surel href="mailto:hello@abhitek.co">hello@abhitek.co</a><a href="/ar/harga#pilot" data-k="situs/kaki.tombol-6">طلب عرض سعر</a>
+        <a data-surel href="mailto:hello@abhitek.co">hello@abhitek.co</a><a href="https://www.instagram.com/abhitek.id/" target="_blank" rel="noopener">Instagram</a><a href="/ar/harga#pilot" data-k="situs/kaki.tombol-6">طلب عرض سعر</a>
       </nav>
     </div>
     <div class="foot-base">
+      <button class="theme" type="button" aria-label="التبديل بين الوضع الفاتح والداكن"><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#sun"/></svg><svg width="18" height="18" aria-hidden="true"><use href="/assets/icons.svg#moon"/></svg></button>
       <span>© 2026 ABHITEK</span>
       <span data-k="situs/kaki.teks-1">أسماء العلامات التجارية وشعاراتها ملك لأصحابها.</span>
+      <span><span data-k="situs/kaki.teks-2">نموذج العامل ثلاثي الأبعاد:</span> <a href="https://sketchfab.com/3d-models/construction-worker-in-training-428d8fc1ddff4e6facdd8c60bf90f246" target="_blank" rel="noopener">Construction Worker in Training</a> <span data-k="situs/kaki.teks-3">من إعداد restore50،</span> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a><span data-k="situs/kaki.teks-4">، وعدّلته ABHITEK.</span></span>
       <a href="#atas" data-k="situs/kaki.tombol-7">العودة إلى الأعلى</a>
     </div>
   </div>
@@ -316,5 +332,7 @@
 <script>window.ABHITEK_KONTEN?.mulai()</script>
 <script src="/assets/i18n/ar.js" defer></script>
 <script src="/app.js" defer></script>
+<script type="module" src="/assets/pemuat.js"></script>
+<script type="module" src="/assets/hero3d.js"></script>
 </body>
 </html>

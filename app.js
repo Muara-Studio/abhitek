@@ -26,18 +26,6 @@
     try { localStorage.setItem('abhitek.profil.theme', next) } catch { /* fine */ }
   })
 
-  // ---- hero: tap the chip, the record opens (and closes on the same path) ----
-  const stage = $('.stage')
-  if (stage) {
-    const tap = $('.tap', stage)
-    let touched = false
-    const set = (open) => { stage.dataset.open = String(open); tap.setAttribute('aria-expanded', String(open)) }
-    tap.addEventListener('pointerdown', () => { touched = true })
-    tap.addEventListener('click', () => { touched = true; set(stage.dataset.open !== 'true') })
-    // Show the idea once without asking for a click; a visitor who already tapped keeps control.
-    if (calm) set(true); else setTimeout(() => { if (!touched) set(true) }, 1500)
-  }
-
   // ---- a typed number against a chip UID ----
   const sticker = $('#sticker-no'), stickerSay = $('#sticker-say'), uid = $('.uid'), uidSay = $('#uid-say')
   if (sticker) {
@@ -99,8 +87,8 @@
     let at = 3
     const btns = $$('.steps button'), says = $$('.lf-b p'), scene = $('#lf-scene'), track = $('#lf-track'), pin = $('#lf-sticky'), rail = $('#lf-steps')
     const objs = scene ? $$('[data-on]', scene) : []
-    // With motion allowed the section is pinned, on a phone too, and the scroll moves through the stages (the pattern of
-    // the "Cara kerja" section on the Providea Loyalty site). With reduced motion a stage is picked by a tap.
+    // With motion allowed the section is pinned, on a phone too, and the scroll moves through the stages. With reduced
+    // motion a stage is picked by a tap.
     const flow = matchMedia('(prefers-reduced-motion: no-preference)')
     const nowName = $('#lf-name'), nowCount = $('#lf-count')
     let holdY = null // a click is scrolling to this position: the scroll must not pick the stages on the way
@@ -195,7 +183,7 @@
       tabs.forEach((x) => x.setAttribute('aria-selected', String(x === b)))
       shotImg.style.opacity = '0'
       const next = new Image()
-      next.onload = () => { shotImg.src = next.src; shotImg.alt = b.dataset[lang === 'en' ? 'altEn' : 'alt']; shotImg.style.opacity = '1' }
+      next.onload = () => { shotImg.src = next.src; shotImg.alt = b.dataset.alt; shotImg.style.opacity = '1' }
       next.src = b.dataset.src
     })
   }
@@ -274,23 +262,15 @@
     io.observe(pilot); if (hero) io.observe(hero)
   }
   for (const a of $$('.menu a')) a.addEventListener('click', () => a.closest('details').removeAttribute('open'))
-  // The menu and the language list close when a click lands outside them, and with Escape.
+  // The menu and the language list close when a click lands outside them, and with Escape. The drawer's
+  // dimmed backdrop is the details element itself, so a click on it closes the drawer too.
   for (const d of $$('details.menu, details.langmenu')) {
-    document.addEventListener('click', (e) => { if (d.open && !d.contains(e.target)) d.removeAttribute('open') })
+    document.addEventListener('click', (e) => { if (d.open && (!d.contains(e.target) || e.target === d)) d.removeAttribute('open') })
     d.addEventListener('keydown', (e) => { if (e.key === 'Escape' && d.open) { d.removeAttribute('open'); d.querySelector('summary').focus() } })
   }
 
-  // ---- brand rails: a second copy of each list makes the loop seamless; a button, hover or focus pauses them ----
-  const rails = [...document.querySelectorAll('[data-rail]')]
-  for (const rail of rails) {
-    const list = rail.querySelector('.railtrack'), belt = document.createElement('div'), twin = list.cloneNode(true)
-    belt.className = 'belt'; twin.setAttribute('aria-hidden', 'true')
-    for (const img of twin.querySelectorAll('img')) img.alt = ''
-    for (const li of twin.querySelectorAll('li')) li.removeAttribute('tabindex')
-    rail.append(belt); belt.append(list, twin)
-    // A finger has no hover: a tap gives the logo the focus, which turns it to its number.
-    rail.addEventListener('click', (e) => { const li = e.target.closest('li'); if (li) { li.tabIndex = li.closest('[aria-hidden]') ? -1 : 0; li.focus({ preventScroll: true }) } })
-  }
+  // ---- brand logos: a finger has no hover, so a tap gives the logo the focus, which turns it to its number ----
+  for (const rail of $$('.rail')) rail.addEventListener('click', (e) => e.target.closest('li')?.focus({ preventScroll: true }))
 
   // ---- rows that are swiped on a phone: the arrow keys scroll them too, so they take the focus while there is more to see ----
   // The shop row (K618) scrolls at every width; the buttons are for a mouse without a sideways wheel.
@@ -314,8 +294,6 @@
       row.scrollBy({ left: Number(b.dataset.geser) * rtl * row.clientWidth * 0.8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
     })
   }
-  const pauseBtn = document.querySelector('.railpause')
-  if (pauseBtn) pauseBtn.addEventListener('click', () => { const on = pauseBtn.getAttribute('aria-pressed') !== 'true'; pauseBtn.setAttribute('aria-pressed', String(on)); for (const r of rails) r.dataset.paused = String(on) })
 
   // ---- two audiences: one banner is chosen, its panel shows ----
   const audTabs = [...document.querySelectorAll('.audtab')]
@@ -325,7 +303,7 @@
 
   // ---- the demo follows the device: a phone opens the field app, a computer opens the desk dashboard ----
   const onPhone = matchMedia('(max-width: 760px)').matches || (matchMedia('(pointer: coarse)').matches && matchMedia('(max-width: 1024px)').matches)
-  if (onPhone) for (const a of document.querySelectorAll('a[data-demo]')) a.href = a.href + 'lapangan/'
+  if (onPhone) for (const a of document.querySelectorAll('a[data-demo]')) a.href = a.href.replace(/^(https:\/\/[^/]+\/)/, '$1lapangan/')
   // An Android phone is offered the Android app itself (owner, 5 Dec 2026); the APK is served beside the app.
   if (/Android/.test(navigator.userAgent)) for (const p of document.querySelectorAll('[data-android]')) p.hidden = false
 
@@ -385,6 +363,7 @@
       const chip = ([k, id, en]) => `<button class="chipbtn" type="button" data-k="${k}" aria-pressed="${k === kind}">${t(id, en)}</button>`
       chips.innerHTML = (grp === 'o' ? [KINDS[0], ...OFFICE_KINDS] : KINDS).map(chip).join('')
       for (const b of gtabs) b.setAttribute('aria-selected', String(b.dataset.g === grp))
+      for (const x of $$('[data-rail]')) x.hidden = x.dataset.rail !== grp
       if (!rows.length) { count.textContent = t('Memuat katalog...', 'Loading the catalogue...'); return }
       const pool = rows.filter((r) => inGrp(r))
       const words = ejaan(lower(q.value).split(/\s+/).filter(Boolean), pool.map(hay))
@@ -506,6 +485,41 @@
     zone.addEventListener('pointerleave', () => { aim = null; run() })
     new IntersectionObserver(([x]) => { seen = x.isIntersecting; run() }, { rootMargin: '80px' }).observe(box)
     document.addEventListener('visibilitychange', run)
+  }
+
+  // ---- the five jobs: the screens of a row open under it, on hover with a mouse (no click), at a tap on a touch screen ----
+  const rows = $$('.jobs > div')
+  if (rows.length) {
+    const jobs = $('.jobs'), hover = matchMedia('(hover: hover) and (min-width: 861px)')
+    let wait, over = null, at = ''
+    const show = (row) => { for (const r of rows) { r.toggleAttribute('data-on', r === row); r.querySelector('button').setAttribute('aria-expanded', r === row) } }
+    const start = () => show(hover.matches ? rows[0] : null)
+    start(); hover.addEventListener('change', start)
+    const point = (row) => {
+      if (row.hasAttribute('data-on')) return
+      show(row)
+      // A row below the open one moves up by a picture. Should it end behind the menu, the page follows it.
+      const gap = jobs.getBoundingClientRect().top + row.offsetTop - $('.top .bar').getBoundingClientRect().bottom - 12
+      if (gap < 0) scrollBy({ top: gap, behavior: calm ? 'instant' : 'smooth' })
+    }
+    // Only a mouse that moves opens a row, not a page that scrolls under a mouse at rest. The short wait lets the pointer
+    // cross the other rows on its way.
+    jobs.addEventListener('pointermove', (e) => {
+      const now = `${e.screenX},${e.screenY}`
+      if (!hover.matches || e.pointerType !== 'mouse' || now === at) return
+      at = now
+      const row = rows.find((r) => r.contains(e.target))
+      if (row === over) return
+      over = row; clearTimeout(wait); if (row) wait = setTimeout(point, 90, row)
+    })
+    jobs.addEventListener('pointerleave', () => { over = null; clearTimeout(wait) })
+    for (const r of rows) {
+      r.addEventListener('focusin', () => { if (hover.matches && r.querySelector(':focus-visible')) point(r) })
+      r.addEventListener('click', (e) => { if (!hover.matches && !e.target.closest('.job-pic')) show(r.hasAttribute('data-on') ? null : r) })
+    }
+    // The pictures come in before the list does, so none of them opens empty.
+    const near = new IntersectionObserver(([x]) => { if (x.isIntersecting) { near.disconnect(); for (const i of $$('.jobs img')) i.loading = 'eager' } }, { rootMargin: '600px' })
+    near.observe(jobs)
   }
 
   // ---- quiet arrival of sections ----

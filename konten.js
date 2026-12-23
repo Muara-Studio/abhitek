@@ -111,8 +111,15 @@ window.ABHITEK_KONTEN = (() => {
       return
     }
     if (el.dataset.dariToko === isi.join('\n')) return
-    const contoh = el.querySelector('li')
-    el.replaceChildren(...isi.map((t) => { const li = contoh.cloneNode(true); li.querySelector('span').textContent = t; return li }))
+    // The card's own look (owner, 23 Dec 2026): the quantity in bold, the Premium line last to the eye, with its check.
+    const [biasa, plus] = [el.querySelector('li:not(.plus)'), el.querySelector('li.plus')]
+    el.replaceChildren(...isi.map((t) => {
+      const li = (/premium|プレミアム|프리미엄|المميزة/i.test(t) ? plus : biasa).cloneNode(true), s = li.querySelector('span')
+      const n = li.className ? null : t.match(/^\d+(?=\s)|\d+[枚個개]/)
+      s.textContent = t
+      if (n) { const b = document.createElement('b'); b.textContent = n[0]; s.replaceChildren(t.slice(0, n.index), b, t.slice(n.index + n[0].length)) }
+      return li
+    }))
     el.dataset.dariToko = isi.join('\n'); berubah.push(el)
   }
   const URUT = ['nfc_sticker', 'nfc_microchip', 'nfc_scanner', 'gps_tracker', 'aksesoris', 'layanan', 'paket']
