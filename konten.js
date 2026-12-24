@@ -217,6 +217,25 @@ window.ABHITEK_KONTEN = (() => {
     })
     // After the console copy, so a shop price wins over a price typed in Konten Situs.
     toko?.then((produk) => Promise.resolve(teks).then(() => lembut(hargaToko(produk))))
+    instagram(lembut)
+  }
+
+  // Instagram (K646): the server fetches the four newest posts of @abhitek.id every hour. A place without a post keeps
+  // the mark; only instagram.com links and pictures from the API's own address go in.
+  function instagram(lembut) {
+    const ig = API && document.querySelector('.iggrid')
+    if (!ig) return
+    fetch(`${API}/v1/public/instagram`).then((r) => (r.ok ? r.json() : null)).then((j) => {
+      const baru = []
+      for (const [i, p] of (j?.data?.posts ?? []).slice(0, ig.children.length).entries()) {
+        if (!/^https:\/\/www\.instagram\.com\//.test(p.url) || !p.image?.startsWith('/v1/public/instagram-images/')) continue
+        const a = Object.assign(document.createElement('a'), { href: p.url, target: '_blank', rel: 'noopener' })
+        a.append(Object.assign(document.createElement('img'), { src: API + p.image, width: 720, height: 900, loading: 'lazy', decoding: 'async', alt: p.caption ?? '' }))
+        const li = ig.children[i]
+        li.className = ''; li.removeAttribute('aria-hidden'); li.replaceChildren(a); baru.push(li)
+      }
+      lembut(baru)
+    }).catch(() => { /* the marks stay */ })
   }
   return { mulai, pasang, lang }
 })()
