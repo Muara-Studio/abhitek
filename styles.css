@@ -1752,16 +1752,15 @@ h1, h2, h3, .h3-say, .home .stepgrid i, .home .jobs dt { font-feature-settings: 
   .home .jobs [data-on] .job-pic { animation: none; }
 }
 
-/* Instagram: four places for posts; one without a post shows the mark. */
+/* Instagram: three posts in a row at every width; a cover is 9:16, a newer post from konten.js is shown whole. */
 .igme { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; }
 @media (min-width: 961px) {
   .ig .wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(24px, 3vw, 48px); }
   .home .ig .head { display: flex; flex-direction: column; align-items: start; justify-content: space-between; gap: 24px; margin: 0; }
 }
-.iggrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(8px, 1vw, 14px); margin: 0; padding: 0; list-style: none; }
-.iggrid li { aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: var(--panel); }
-.iggrid a, .iggrid img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.iggrid .igkosong { background: url(assets/logo.svg) center / clamp(36px, 3.6vw, 52px) no-repeat var(--panel); }
+.iggrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(8px, 1vw, 14px); margin: 0; padding: 0; list-style: none; }
+.iggrid li { aspect-ratio: 9 / 16; border-radius: 8px; overflow: hidden; background: var(--panel); }
+.iggrid a, .iggrid img { display: block; width: 100%; height: 100%; object-fit: contain; }
 
 /* 6. The closing band is a solid ABHITEK yellow; the light that follows the pointer is a brighter yellow on it. */
 .bandbox { align-items: end; padding: clamp(28px, 5vw, 72px) clamp(22px, 5vw, 72px); color: #0B0B0C; background:
@@ -1819,7 +1818,7 @@ h1, h2, h3, .h3-say, .home .stepgrid i, .home .jobs dt { font-feature-settings: 
   .home .audlist { gap: 8px; }
   .home .audlist li, .home .audlist li + li { column-gap: 12px; grid-template-columns: 28px minmax(0, 1fr); align-content: start; min-height: 0; padding: 18px; border: 0; border-radius: 8px; background: var(--surface-2); font-size: 15px; }
   .audkit { grid-template: repeat(2, minmax(0, 1fr)) / repeat(2, minmax(0, 1fr)); aspect-ratio: 16 / 11; }
-  .home .typegrid, .iggrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home .typegrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .home .typetile .mpic { aspect-ratio: 1 / 0.86; }
   .home .stepgrid li { column-gap: 10px; }
   .home .jobs > div, .home .jobs > div:first-child { grid-template-columns: minmax(0, 1fr); }

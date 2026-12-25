@@ -220,8 +220,8 @@ window.ABHITEK_KONTEN = (() => {
     instagram(lembut)
   }
 
-  // Instagram (K646): the server fetches the four newest posts of @abhitek.id every hour. A place without a post keeps
-  // the mark; only instagram.com links and pictures from the API's own address go in.
+  // Instagram (K646): once the console holds a key, the server fetches the newest posts of @abhitek.id every hour and they
+  // take the places of the posts the page was built with; only instagram.com links and pictures from the API's own address go in.
   function instagram(lembut) {
     const ig = API && document.querySelector('.iggrid')
     if (!ig) return
@@ -235,7 +235,7 @@ window.ABHITEK_KONTEN = (() => {
         li.className = ''; li.removeAttribute('aria-hidden'); li.replaceChildren(a); baru.push(li)
       }
       lembut(baru)
-    }).catch(() => { /* the marks stay */ })
+    }).catch(() => { /* the built posts stay */ })
   }
   return { mulai, pasang, lang }
 })()

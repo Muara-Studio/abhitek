@@ -1,4 +1,4 @@
-{"hash":"991df5a541e7",
+{"hash":"e332e069995f",
 "pages":[
  {
   "id": "situs",
@@ -401,7 +401,10 @@
     "slots": [
      "index/instagram.judul-1",
      "index/instagram.paragraf-1",
-     "index/instagram.tombol-1"
+     "index/instagram.tombol-1",
+     "index/instagram.gambar-1",
+     "index/instagram.gambar-2",
+     "index/instagram.gambar-3"
     ]
    },
    {
@@ -1913,8 +1916,11 @@
 "index/tugas.butir-9":{"type":"tombol","text":{"en":"Reports","id":"Laporan","ko":"보고서","ja":"レポート","ar":"التقارير"}},
 "index/tugas.butir-10":{"type":"butir","text":{"en":"What is due, what is damaged, what it costs. Export to Excel.","id":"Yang jatuh tempo, yang rusak, dan biayanya. Ekspor ke Excel.","ko":"기한이 된 것, 파손된 것, 드는 비용을 보여 줍니다. Excel로 내보낼 수 있습니다.","ja":"期限が来たもの、破損したもの、かかる費用がわかります。Excel にエクスポートできます。","ar":"ما المستحق، وما التالف، وكم التكلفة. تصدير إلى Excel."}},
 "index/instagram.judul-1":{"type":"judul","text":{"en":"ABHITEK on Instagram.","id":"ABHITEK di Instagram.","ko":"인스타그램의 ABHITEK.","ja":"InstagramのABHITEK。","ar":"ABHITEK على إنستغرام."}},
-"index/instagram.paragraf-1":{"type":"paragraf","text":{"en":"New posts from @abhitek.id will show here.","id":"Unggahan baru dari @abhitek.id akan tampil di sini.","ko":"@abhitek.id의 새 게시물이 이곳에 표시됩니다.","ja":"@abhitek.id の新しい投稿がここに表示されます。","ar":"ستظهر هنا المنشورات الجديدة من ‎@abhitek.id."}},
+"index/instagram.paragraf-1":{"type":"paragraf","text":{"en":"Recent posts from @abhitek.id.","id":"Unggahan terbaru dari @abhitek.id.","ko":"@abhitek.id의 최근 게시물.","ja":"@abhitek.id の最近の投稿。","ar":"أحدث المنشورات من ‎@abhitek.id."}},
 "index/instagram.tombol-1":{"type":"tombol","text":{"en":"Open Instagram","id":"Buka Instagram","ko":"인스타그램 열기","ja":"Instagramを開く","ar":"فتح إنستغرام"},"link":"https://www.instagram.com/abhitek.id/"},
+"index/instagram.gambar-1":{"type":"gambar","src":"/assets/ig/karabiner.webp","alt":{"en":"Video: The gear costs millions of rupiah. Carabiner.","id":"Video: Alatnya jutaan rupiah. Karabiner.","ko":"영상: 장비는 수백만 루피아. 카라비너.","ja":"動画：機材は数百万ルピア。カラビナ。","ar":"فيديو: المعدّات بملايين الروبيات. حلقة تسلّق (كارابينر)."},"width":720,"height":1280},
+"index/instagram.gambar-2":{"type":"gambar","src":"/assets/ig/ratusan-juta.webp","alt":{"en":"Carousel: Many teams think an NFC system for workplace safety costs hundreds of millions of rupiah.","id":"Carousel: Banyak tim mengira sistem NFC untuk K3 itu butuh ratusan juta.","ko":"캐러셀: 많은 팀이 산업안전용 NFC 시스템에 수억 루피아가 든다고 생각합니다.","ja":"カルーセル：多くのチームは、労働安全向けのNFCシステムに数億ルピアかかると考えています。","ar":"منشور متعدد الصور: تظن فرق كثيرة أن نظام NFC للسلامة المهنية يكلّف مئات الملايين من الروبيات."},"width":720,"height":1280},
+"index/instagram.gambar-3":{"type":"gambar","src":"/assets/ig/audit-k3.webp","alt":{"en":"Video: The night before the safety audit. A laptop with the item list and the audit date.","id":"Video: Malam sebelum audit K3. Laptop dengan daftar barang dan kalender audit.","ko":"영상: 안전 감사 전날 밤. 물품 목록이 열린 노트북과 감사 날짜.","ja":"動画：安全監査の前夜。物品リストを開いたノートPCと監査日。","ar":"فيديو: الليلة التي تسبق تدقيق السلامة. حاسوب محمول عليه قائمة المعدّات وموعد التدقيق."},"width":720,"height":1280},
 "situs/penutup.judul":{"type":"judul","text":{"en":"Start free in your browser.","id":"Mulai gratis di browser.","ko":"브라우저에서 무료로 시작하세요.","ja":"ブラウザーで無料で始められます。","ar":"ابدأ مجانًا من متصفحك."}},
 "situs/penutup.paragraf":{"type":"paragraf","text":{"en":"Sign up with your email and use the app free for up to 100 active items. When it fits, start with a Pilot Pack: 80 chips, fitting included, Rp3,000,000.","id":"Daftar dengan email Anda dan pakai aplikasinya gratis sampai 100 barang aktif. Kalau cocok, mulai dengan Paket Pilot: 80 chip, sudah termasuk pemasangan, Rp3,000,000.","ko":"이메일로 가입하면 활성 장비 100개까지 앱을 무료로 쓸 수 있습니다. 잘 맞는다면 파일럿 팩으로 시작하세요. 칩 80개와 부착 작업이 포함되며 Rp3,000,000입니다.","ja":"メールアドレスで登録すると、有効な品目100点までアプリを無料で使えます。合うと感じたら、パイロットパックから始めてください。チップ80個と取り付け作業を含めて Rp3,000,000 です。","ar":"سجّل ببريدك الإلكتروني واستخدم التطبيق مجانًا حتى 100 عنصر نشط. إذا ناسبك، فابدأ بباقة التجربة الأولية: 80 شريحة مع التركيب، بسعر Rp3,000,000."}},
 "situs/kaki.paragraf-1":{"type":"paragraf","text":{"en":"A digital identity for safety equipment and office inventory: one NFC chip locked to each item.","id":"Identitas digital untuk alat keselamatan dan inventaris kantor: satu chip NFC yang dikunci ke tiap barang.","ko":"안전 장비와 사무실 비품을 위한 디지털 ID: 물품마다 NFC 칩 하나를 잠급니다.","ja":"安全用具とオフィス備品のためのデジタル ID：物品ごとに NFC チップを1枚ロックします。","ar":"هوية رقمية لمعدات السلامة وموجودات المكتب: شريحة NFC واحدة مقفلة على كل عنصر."}},
